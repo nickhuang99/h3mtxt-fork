@@ -57,6 +57,26 @@ namespace h3m
     };
   }
 
+  namespace Detail_NS
+  {
+    // The size of the inline storage (in bytes).
+    inline constexpr std::size_t kInlineStorageSize = sizeof(void*);
+
+    // \return true if ObjectProperties<T> should be stored inline (similar to Small String
+    // Optimization), false if it should be stored on the heap.
+    //
+    // This is a NAMESPACE-SCOPE consteval function rather than a member template of
+    // ObjectPropertiesVariant because GCC 13 rejects a member consteval function used in
+    // an alias template of the same (still incomplete) class with
+    // "'isInline' used before its definition" (two-phase lookup is stricter there).
+    template<ObjectPropertiesType T>
+    consteval bool isInlineObjectProperties()
+    {
+      return (sizeof(ObjectProperties<T>) <= kInlineStorageSize) &&
+             (alignof(ObjectProperties<T>) <= alignof(void*));
+    }
+  }
+
   // Eldritch abomination capable of storing any ObjectProperties<T>.
   //
   // This is similar to std::variant, but, unlike std::variant, it stores the data on heap
@@ -69,21 +89,13 @@ namespace h3m
   class ObjectPropertiesVariant
   {
     // The size of the inline storage (in bytes).
-    static constexpr std::size_t kInlineStorageSize = sizeof(void*);
-
-    // \return true if ObjectProperties<T> should be inline, false otherwise.
-    template<ObjectPropertiesType T>
-    static consteval bool isInline()
-    {
-      return (sizeof(ObjectProperties<T>) <= kInlineStorageSize) &&
-             (alignof(ObjectProperties<T>) <= alignof(void*));
-    }
+    static constexpr std::size_t kInlineStorageSize = Detail_NS::kInlineStorageSize;
 
     // Alias template storing ObjectProperties<T> for types that should be inline,
     // NonInlineAlternative<ObjectProperties<T>> otherwise.
     template<ObjectPropertiesType T>
-    using AlternativeImpl = std::conditional_t<isInline<T>(), ObjectProperties<T>,
-                                                              Detail_NS::NonInlineAlternative<ObjectProperties<T>>>;
+    using AlternativeImpl = std::conditional_t<Detail_NS::isInlineObjectProperties<T>(), ObjectProperties<T>,
+                                               Detail_NS::NonInlineAlternative<ObjectProperties<T>>>;
 
     template<class T>
     struct Traits;
@@ -100,7 +112,7 @@ namespace h3m
   public:
     // This is so that we can guarantee that ObjectPropertiesVariant never stores a null pointer
     // for some non-inline alternative.
-    static_assert(isInline<ObjectPropertiesType::NONE>(),
+    static_assert(Detail_NS::isInlineObjectProperties<ObjectPropertiesType::NONE>(),
                   "ObjectProperties<ObjectPropertiesType::NONE> must be stored in the inline storage.");
     static_assert(std::is_nothrow_default_constructible_v<ObjectProperties<ObjectPropertiesType::NONE>>,
                   "ObjectProperties<ObjectPropertiesType::NONE> must have a non-throwing default constructor");

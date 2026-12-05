@@ -51,13 +51,29 @@ namespace h3json
     out = readField<T>(value, field_name);
   }
 
+  // Explicit specializations are declared as WHOLE CLASS specializations (not as bare
+  // member declarations) because GCC 13 instantiates the primary template as soon as the
+  // name JsonReader2<bool> is written in a member-specialization declaration
+  // ("partial specialization ... after instantiation of 'struct h3json::JsonReader2<bool>'").
+  // Declaring the class up front makes the specialization visible before any use.
+
   // Full specialization for bool.
   template<>
-  bool JsonReader2<bool>::operator()() const;
+  struct JsonReader2<bool> : JsonReader2Base
+  {
+    using JsonReader2Base::JsonReader2Base;
+
+    bool operator()() const;
+  };
 
   // Full specialization for std::string.
   template<>
-  std::string JsonReader2<std::string>::operator()() const;
+  struct JsonReader2<std::string> : JsonReader2Base
+  {
+    using JsonReader2Base::JsonReader2Base;
+
+    std::string operator()() const;
+  };
 
   // Partial specialization for integer types.
   template<class T>

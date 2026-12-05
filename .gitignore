@@ -1,3 +1,9 @@
 /bin/
 /build/
 /lib/
+/build-native/
+__pycache__/
+/tests/tmp/*.h3m
+/tests/tmp/*.json
+/tests/tmp/*.raw
+/tests/tmp/*.txt

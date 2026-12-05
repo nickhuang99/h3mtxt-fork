@@ -203,7 +203,8 @@ namespace Medea_NS
       }
       else
       {
-        static_assert(false, "Invalid kJsonDataTypeFor<T>.");
+        // dependent false: 只有真正实例化到未知 T 时才触发，避免 C++20 下非取分支也被 eager 求值
+        static_assert(!std::is_same_v<T, T>, "Invalid kJsonDataTypeFor<T>.");
       }
       // Append a comment for enum values, if needed.
       if constexpr (std::is_enum_v<std::remove_cvref_t<T>>)
