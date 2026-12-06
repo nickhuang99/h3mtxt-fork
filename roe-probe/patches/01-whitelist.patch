@@ -1,0 +1,26 @@
+--- a/src/h3mtxt/H3Reader/H3MReader/H3MReader.cpp
++++ b/src/h3mtxt/H3Reader/H3MReader/H3MReader.cpp
+@@ -7,7 +7,8 @@ namespace h3m
+   H3MReader::H3MReader(std::istream& stream, MapFormat map_format):
+     H3ReaderBase{ stream },
+     map_format_{ map_format }
+   {
+-    if (map_format != MapFormat::ArmageddonsBlade &&
++    if (map_format != MapFormat::RestorationOfErathia &&
++        map_format != MapFormat::ArmageddonsBlade &&
+         map_format != MapFormat::ShadowOfDeath)
+     {
+       throw std::invalid_argument("H3MReader: invalid MapFormat");
+--- a/src/h3mtxt/H3Writer/H3MWriter/H3MWriter.cpp
++++ b/src/h3mtxt/H3Writer/H3MWriter/H3MWriter.cpp
+@@ -12,7 +12,8 @@ namespace h3m
+   H3MWriter::H3MWriter(std::ostream& stream, MapFormat map_format):
+     H3WriterBase{ stream },
+     map_format_{ map_format }
+   {
+-    if (map_format != MapFormat::ArmageddonsBlade &&
++    if (map_format != MapFormat::RestorationOfErathia &&
++        map_format != MapFormat::ArmageddonsBlade &&
+         map_format != MapFormat::ShadowOfDeath)
+     {
+       throw std::invalid_argument("H3MWriter: invalid MapFormat");

@@ -1,0 +1,10 @@
+# Verify the three probe-target source files in the SHARED checkout are pristine.
+# Run from the shared checkout root, e.g.:
+#   cd /home/nick/workspace/h3m-i18n/h3mtxt-fork
+#   sha256sum -c /home/nick/workspace/01a248f4-4cee-7e29-9b88-c81ee6fc26d5/roe-probe/shared-checkout.sha256
+#
+# These hashes are identical in working tree, shared HEAD (1b915cf) and the
+# branch cut point bf3d55b: this probe changed NONE of them in the shared tree.
+0982a5298fef13affae2dca23b69e7c6a2f30ff1fb3b6aded1e62b8a73979f53  src/h3mtxt/H3Reader/H3MReader/H3MReader.cpp
+4ce69eedbe1ab92b80345f294b65340062b8e5e5fde2b7c98342f2463a13a787  src/h3mtxt/H3Writer/H3MWriter/H3MWriter.cpp
+83ab3155436160e9e7913da8a8784590fe3f5c39c22c85b26abd4032a0b868b8  src/h3mtxt/H3Reader/H3ReaderBase/H3ReaderBase.cpp
