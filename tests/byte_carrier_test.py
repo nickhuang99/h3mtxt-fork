@@ -101,6 +101,51 @@ def bytes_to_carrier(raw):
     return raw.decode("utf-8", "surrogateescape")
 
 
+# The carrier's BOUNDARY: every row is (label, JSON value, the bytes the .h3m
+# field must hold). Both halves are pinned — a genuine UTF-8 character has to pass
+# THROUGH untouched, and each escape shape has to land as its own byte — because
+# an implementation that "just escapes everything >= 0x80" would corrupt a
+# document authored in UTF-8, and one that passes everything through is the bug
+# this file exists for.
+BOUNDARY_TABLE = [
+    ("valid-utf8-2byte", "\u00d7", b"\xc3\x97"),          # 'x' with a diaeresis-less multiplication sign
+    ("valid-utf8-3byte-cjk", "\u82f1\u96c4", b"\xe8\x8b\xb1\xe9\x9b\x84"),
+    ("carrier-single", "\udccb", b"\xcb"),
+    ("control-0x01", "\u0001", b"\x01"),
+    ("mixed", "A\udcd3B\u00e9", b"A\xd3B\xc3\xa9"),
+    ("empty", "", b""),
+]
+
+
+def boundary_table_holds(binary, base, work, failures):
+    """Each row: the JSON value must produce exactly those bytes, and re-reading
+    that map must give the same JSON value back."""
+    ok = True
+    for label, value, want in BOUNDARY_TABLE:
+        document = json.loads(json.dumps(base))
+        document["basic_info"]["name"] = value
+        json_path = os.path.join(work, "bound-%s.json" % label)
+        map_path = os.path.join(work, "bound-%s.h3m" % label)
+        back_json = os.path.join(work, "bound-%s-back.json" % label)
+        with open(json_path, "w", encoding="utf-8") as fp:
+            json.dump(document, fp, ensure_ascii=True)
+        run(binary, json_path, map_path)
+        got = read_name(payload_of(map_path))
+        run(binary, back_json and map_path, back_json, [NO_COMMENTS])
+        back = json.loads(open(back_json, "rb").read().decode("utf-8"))["basic_info"]["name"]
+        back_bytes = carrier_to_bytes(back)
+        if got != want or back_bytes != want:
+            print("FAIL  boundary %-20s wrote %s (want %s), re-read %s"
+                  % (label, got.hex(" ") or "(empty)", want.hex(" ") or "(empty)",
+                     back_bytes.hex(" ") or "(empty)"))
+            ok = False
+    if ok:
+        print("ok    boundary table: %d row(s) — genuine UTF-8 passes through, "
+              "each escape lands as its own byte, all re-read identically"
+              % len(BOUNDARY_TABLE))
+    return ok
+
+
 def genuine_char_is_not_aliased(binary, base, work, failures):
     """A real U+00CB must stay C3 8B; a carrier 0xCB must stay the byte CB.
 
@@ -248,6 +293,11 @@ def main(argv=None):
         else:
             failures += fail("a raw non-UTF-8 byte in the JSON was NOT refused "
                              "(rc=%d): %s" % (proc.returncode, proc.stderr.strip()))
+
+        # ---- 4. BOUNDARY TABLE -----------------------------------------
+        if document is not None:
+            if not boundary_table_holds(binary, document, work, failures):
+                failures += 1
 
     finally:
         shutil.rmtree(work, ignore_errors=True)
