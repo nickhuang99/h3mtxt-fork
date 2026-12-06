@@ -2,6 +2,7 @@
 #include <h3mtxt/H3JsonWriter/H3CJsonWriter/writeH3cJson.h>
 #include <h3mtxt/H3JsonWriter/H3MJsonWriter/writeH3mJson.h>
 #include <h3mtxt/H3Reader/parseh3.h>
+#include <h3mtxt/Medea/Medea.h>
 #include <h3mtxt/H3Writer/H3CWriter/writeh3c.h>
 #include <h3mtxt/H3Writer/H3MWriter/writeh3m.h>
 #include <h3mtxt/Map/Constants/MapFormat.h>
@@ -11,8 +12,23 @@
 #include <fstream>
 #include <iostream>
 #include <stdexcept>
+#include <string>
+#include <string_view>
 
 namespace fs = std::filesystem;
+
+// Command-line flags accepted alongside the two positional paths. They exist so
+// that a consumer needing strict JSON does not have to post-process h3mtxt's
+// output: --no-comments drops the `// ...` annotations (RFC 8259 has no
+// comments, so any standard JSON parser rejects them), and --help prints the
+// usage text.
+namespace
+{
+  constexpr std::string_view kFlagNoComments = "--no-comments";
+  constexpr std::string_view kFlagHelp = "--help";
+  constexpr std::string_view kFlagHelpShort = "-h";
+  constexpr std::string_view kFlagVersion = "--version";
+}
 
 namespace
 {
@@ -116,13 +132,57 @@ namespace
 
 int main(int argc, char** argv)
 {
-  if (argc != 3)
+  // Split the command line into flags and the two positional paths. A flag may
+  // appear before, between or after them.
+  bool no_comments = false;
+  bool want_help = false;
+  bool want_version = false;
+  std::string_view paths[2];
+  int path_count = 0;
+  for (int i = 1; i < argc; ++i)
+  {
+    const std::string_view arg = argv[i];
+    if (arg == kFlagNoComments)
+    {
+      no_comments = true;
+    }
+    else if (arg == kFlagHelp || arg == kFlagHelpShort)
+    {
+      want_help = true;
+    }
+    else if (arg == kFlagVersion)
+    {
+      want_version = true;
+    }
+    else if (arg.starts_with("--"))
+    {
+      std::cerr << "h3mtxt: unknown flag: " << arg << std::endl;
+      return EXIT_FAILURE;
+    }
+    else if (path_count < 2)
+    {
+      paths[path_count++] = arg;
+    }
+    else
+    {
+      std::cerr << "h3mtxt: too many positional arguments (expected 2)" << std::endl;
+      return EXIT_FAILURE;
+    }
+  }
+
+  if (want_version)
+  {
+    std::cout << kProgramVersion << std::endl;
+    return EXIT_SUCCESS;
+  }
+
+  if (want_help || path_count != 2)
   {
     std::cout << "h3mtxt " << kProgramVersion << "\n"
                  "Copyright (c) 2025-2026 Alexander Belous\n"
                  "https://github.com/alexanderbelous/h3mtxt\n"
                  "\n"
-                 "Usage: h3mtxt <input_path> <output_path>\n"
+                 "Usage: h3mtxt [--no-comments] <input_path> <output_path>\n"
                  "\n"
                  "If <input_path> is a .h3m / .h3c file, the program will read it and write it as\n"
                  "a JSON document to <output_path>.\n"
@@ -130,13 +190,23 @@ int main(int argc, char** argv)
                  "and then write it as a .h3m / .h3c file to <output_path>.\n"
                  "\n"
                  "The filename extension in <input_path> is not important - the program will\n"
-                 "determine the format from the file data." << std::endl;
-    return (argc <= 1) ? EXIT_SUCCESS : EXIT_FAILURE;
+                 "determine the format from the file data.\n"
+                 "\n"
+                 "String fields of a map are BYTE-TRANSPARENT slots holding text in a\n"
+                 "single-byte ANSI code page. In JSON such bytes are carried as the lone-low-\n"
+                 "surrogate escape \\udcNN (Python: UTF-8 'surrogateescape'), so the document stays\n"
+                 "valid UTF-8 and the round trip is byte-for-byte. No code page is guessed.\n"
+                 "\n"
+                 "  --no-comments   omit the `// ...` annotations (RFC 8259 has no comments, so a\n"
+                 "                  standard JSON parser rejects a document that carries them)\n"
+                 "  --help, -h      print this text" << std::endl;
+    return (want_help || path_count == 2) ? EXIT_SUCCESS : EXIT_FAILURE;
   }
 
   try
   {
-    runProgram(argv[1], argv[2]);
+    Medea_NS::setCommentsEnabled(!no_comments);
+    runProgram(fs::path(std::string(paths[0])), fs::path(std::string(paths[1])));
   }
   catch (const std::exception& error)
   {

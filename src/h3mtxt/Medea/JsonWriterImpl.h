@@ -11,6 +11,19 @@
 
 namespace Medea_NS
 {
+  // Enables or disables the `// ...` comments h3mtxt prints next to enum values
+  // (e.g. `"format": 28, // Shadow of Death`). The comments make the document
+  // unreadable by a strict JSON parser — RFC 8259 has no comments — so
+  // `python3 -c "import json; json.load(open(p))"` fails on EVERY document
+  // h3mtxt writes, an obstacle independent of the byte-carrier work. They stay
+  // ENABLED by default (existing consumers keep the same bytes); the
+  // `h3mtxt --no-comments` flag turns them off for a document a standard JSON
+  // library has to consume.
+  void setCommentsEnabled(bool enabled) noexcept;
+
+  // Whether the `// ...` comments are currently enabled.
+  bool commentsEnabled() noexcept;
+
   namespace Detail_NS
   {
     // Internal class for writing formatted JSON.

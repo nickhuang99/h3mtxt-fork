@@ -30,11 +30,45 @@ h3mtxt my_campaign.h3c.json my_campaign_new.h3c
 ```
 The filename extensions are not important - the program will detect the file type by inspecting the data.
 
+Flags:
+
+```
+--no-comments   omit the `// ...` annotations h3mtxt writes next to enum values
+--help, -h      print the usage text
+--version       print the version
+```
+
+`--no-comments` exists because RFC 8259 has no comments: a document carrying them
+is rejected by every standard JSON parser (`python3 -c 'import json;
+json.load(open(p))'` fails). The annotations stay enabled by default so a human
+reading the JSON keeps them.
+
+## Non-ASCII text
+
+A string field of a `.h3m`/`.h3c` file is a byte-transparent slot holding text in
+**one single-byte ANSI code page** (GBK, CP1251, CP1250, CP1252, ...), and those
+bytes are generally not valid UTF-8. *h3mtxt* carries them through JSON as the
+lone-low-surrogate escape `\udcNN` (exactly Python's `surrogateescape`), so the
+document stays valid UTF-8 and the round trip is byte-for-byte:
+
+```python
+import json
+document = json.loads(open("my_map.h3m.json", "rb").read().decode("utf-8"))
+raw = document["basic_info"]["name"].encode("utf-8", "surrogateescape")
+print(raw.decode("gbk"))    # the name as the game shows it
+```
+
+No code page is guessed and nothing is dropped: see
+[How h3mtxt encodes strings in JSON](doc/json_encoding.MD) for the full rule and
+the equivalent loop in any other language.
+
 See the [tutorial](doc/tutorial) for more details.
 
 # File formats
 * [Specification of the H3M file format](doc/h3m_specification.MD)
 * [Specification of the H3C file format](doc/h3c_specification.MD)
+* [How h3mtxt encodes strings in JSON](doc/json_encoding.MD) — the byte-transparent
+  carrier for text in a single-byte ANSI code page
 
 # Undocumented features
 

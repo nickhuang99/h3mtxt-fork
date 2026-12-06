@@ -1,5 +1,7 @@
 #include <h3mtxt/H3JsonReader/H3JsonReaderBase/H3JsonReaderBase.h>
 
+#include <h3mtxt/JsonCommon/JsonByteString.h>
+
 #include <json/json.h>
 
 #include <stdexcept>
@@ -67,6 +69,12 @@ namespace h3json
     {
       throw std::runtime_error("JsonReader: expected std::string, got " + value().toStyledString());
     }
-    return value().asString();
+    // The JSON text carries H3M string fields through the byte-transparent
+    // carrier defined in h3mtxt/JsonCommon/JsonByteString.h: a lone low
+    // surrogate \udcNN stands for the raw byte 0xNN, and every other byte is
+    // the byte itself. Decoding here (rather than keeping jsoncpp's UTF-8) is
+    // what makes the JSON <-> .h3m round trip byte-for-byte; a byte that
+    // cannot be represented is an error naming its offset and hex value.
+    return JsonByteString_NS::decodeFromJson(value().asString());
   }
 }

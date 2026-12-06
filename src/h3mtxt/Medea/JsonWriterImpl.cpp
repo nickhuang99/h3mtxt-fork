@@ -1,11 +1,17 @@
 #include <h3mtxt/Medea/JsonWriterImpl.h>
 #include <h3mtxt/Medea/ArrayElementsWriter.h>
 #include <h3mtxt/Medea/FieldsWriter.h>
+#include <h3mtxt/JsonCommon/JsonByteString.h>
 
 #include <algorithm>
 #include <iterator>
 #include <ostream>
 #include <ranges>
+
+// Process-wide switch for the `// ...` comments (see setCommentsEnabled in the
+// header). A file-scope flag rather than a member: the writer object is built
+// per document, while the choice is a whole-run decision made by main().
+static bool g_comments_enabled = true;
 
 namespace Medea_NS::Detail_NS
 {
@@ -84,27 +90,50 @@ namespace Medea_NS::Detail_NS
   void JsonWriterImpl::writeString(std::string_view value)
   {
     stream_.put('"');
-    const char* iter = value.data();
-    const char* const last = iter + value.size();
-    while (iter != last)
+    // Byte-transparent carrier (see h3mtxt/JsonCommon/JsonByteString.h): the
+    // document must be valid UTF-8 even when the raw bytes behind it are text
+    // in a single-byte ANSI code page. Every byte that cannot take part in a
+    // valid UTF-8 sequence is written as the lone-low-surrogate escape
+    // \udcNN, which the reader maps back to exactly that byte; control bytes
+    // without a short escape are written as \u00NN. Nothing is ever dropped
+    // or replaced, and the round trip is byte-for-byte.
+    std::size_t index = 0;
+    const std::size_t size = value.size();
+    while (index < size)
     {
-      // Check if *iter a special character.
-      const std::string_view escape_seq = getEscapeSequence(*iter);
-      if (!escape_seq.empty())
+      const unsigned char byte = static_cast<unsigned char>(value[index]);
+      if (byte < 0x80)
       {
-        stream_.write(escape_seq.data(), escape_seq.size());
-        ++iter;
+        const std::string_view escape_seq = getEscapeSequence(static_cast<char>(byte));
+        if (!escape_seq.empty())
+        {
+          stream_.write(escape_seq.data(), escape_seq.size());
+        }
+        else if (byte < 0x20)
+        {
+          std::string control_escape = "\\u00";
+          control_escape += JsonByteString_NS::hexDigit(byte >> 4);
+          control_escape += JsonByteString_NS::hexDigit(byte);
+          stream_.write(control_escape.data(), control_escape.size());
+        }
+        else
+        {
+          stream_.put(static_cast<char>(byte));
+        }
+        ++index;
         continue;
       }
-      else
+      const std::size_t sequence_length = JsonByteString_NS::utf8SequenceLength(value, index);
+      if (sequence_length == 0)
       {
-        // Find the next special character.
-        const char* const iter_next_special =
-          std::find_if(iter, last, [](char c) { return !getEscapeSequence(c).empty(); });
-        // Write [iter; iter_next_special).
-        stream_.write(iter, std::distance(iter, iter_next_special));
-        iter = iter_next_special;
+        std::string byte_escape(1, '\\');
+        JsonByteString_NS::appendByteEscape(byte, byte_escape);
+        stream_.write(byte_escape.data(), byte_escape.size());
+        ++index;
+        continue;
       }
+      stream_.write(value.data() + index, sequence_length);
+      index += sequence_length;
     }
     stream_.put('"');
     has_members_in_scope_ = true;
@@ -159,7 +188,7 @@ namespace Medea_NS::Detail_NS
 
   void JsonWriterImpl::writeComment(std::string_view comment, bool newline)
   {
-    if (comment.empty())
+    if (!g_comments_enabled || comment.empty())
     {
       return;
     }
@@ -230,5 +259,19 @@ namespace Medea_NS::Detail_NS
     }
     endAggregate('}');
     is_single_line_ = was_single_line;
+  }
+
+}
+
+namespace Medea_NS
+{
+  void setCommentsEnabled(bool enabled) noexcept
+  {
+    g_comments_enabled = enabled;
+  }
+
+  bool commentsEnabled() noexcept
+  {
+    return g_comments_enabled;
   }
 }

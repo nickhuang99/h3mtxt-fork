@@ -27,8 +27,26 @@ Usage
                            that must stay a string with `--option k="123"`.
   --keep-json PATH         copy the edited JSON here (for inspection / diffing).
 
+  --codepage CODEC         the ANSI code page the map's string fields are
+                           written in (gbk / cp1251 / cp1252 / cp1250 / ...).
+                           REQUIRED for any non-ASCII value: a .h3m string field
+                           is a byte-transparent slot, so the tool must know how
+                           to turn your text into bytes.  Without it a non-ASCII
+                           value is REFUSED (exit 3) instead of being written as
+                           UTF-8 -- the failure mode that produced mojibake in
+                           the game while reporting "verified".
+
 Exit codes: 0 = changes applied and verified; 1 = h3mtxt failed; 2 = a change
-did not survive the round trip (the JSON and the .h3m disagree).
+did not survive the round trip (the JSON and the .h3m disagree); 3 = the value
+cannot be represented in the declared code page (or no code page was declared).
+
+WHAT "VERIFIED" MEANS HERE
+--------------------------
+The re-read check compares the ORIGINAL BYTES of every string field you changed,
+not a re-decoded Python string: the JSON is read back, each value turned into
+bytes through the carrier (UTF-8 'surrogateescape'), and compared with the bytes
+your value should produce under --codepage.  A check that compares two
+decodings of the same wrong bytes is the闭环自洽地错 this tool used to have.
 """
 
 import argparse
@@ -167,11 +185,98 @@ def typed(raw):
     return raw
 
 
+# ------------------------------------------------------- code page / carrier
+#
+# A .h3m string field is BYTE-TRANSPARENT: h3mtxt's readString16/writeString16
+# copy a length prefix and the raw bytes, and transcode nothing.  The bytes are
+# normally text in ONE single-byte ANSI code page (GBK/cp936, CP1251, CP1250,
+# CP1252, ...), so "which bytes do I write" is a decision only the caller can
+# make.  Guessing it is how maps got mangled.
+#
+# h3mtxt's JSON carries those bytes as lone low surrogates: byte 0xNN (>= 0x80)
+# is written as \\udcNN, which is exactly Python's 'surrogateescape'.  So:
+#   text --encode(codepage)--> bytes --carrier--> JSON str (surrogates)
+#   JSON str --surrogateescape--> bytes --decode(codepage)--> text
+
+# UTF-8 surrogateescape round-trips lone surrogates to the original bytes and
+# back, which is the carrier h3mtxt implements on both sides.
+CARRIER_ERRORS = "surrogateescape"
+
+# h3mtxt >= this build accepts --no-comments, which drops the `// ...` enum
+# annotations. Without it the JSON is not strict JSON (RFC 8259 has no
+# comments) and python's json.load refuses it. Probed once per run rather than
+# assumed, so an older binary still works.
+NO_COMMENTS_FLAG = "--no-comments"
+
+SUPPORTED_CODEPAGES_NOTE = (
+    "any Python codec name works (gbk, gb18030, cp1251, cp1250, cp1252, ...)")
+
+
+def looks_ascii(text):
+    """True when every character is 7-bit, so no code page is needed."""
+    return all(ord(c) < 0x80 for c in text)
+
+
+def text_to_carrier(text, codepage):
+    """Unicode text -> the JSON string Python stores for it.
+
+    Returns (json_str, raw_bytes).  The bytes are what a .h3m field must hold;
+    the string is those bytes in h3mtxt's carrier form, ready to be json.dumps'd
+    (ensure_ascii=True writes every surrogate as \\udcNN, which is what the
+    reader decodes back).
+
+    Raises ValueError naming the offending character when the codepage cannot
+    represent it -- never a silent '?' or drop.
+    """
+    try:
+        raw = text.encode(codepage)
+    except UnicodeEncodeError as exc:
+        bad = text[exc.start:exc.end]
+        raise ValueError(
+            "cannot encode %r to code page %r: character(s) %s are not "
+            "representable there (offset %d). Pick a different --codepage "
+            "(e.g. gb18030, which is a superset of gbk) or a different value; "
+            "this tool will not substitute '?' for them."
+            % (text, codepage, " ".join("U+%04X" % ord(c) for c in bad),
+               exc.start))
+    return carrier_from_bytes(raw), raw
+
+
+def carrier_from_bytes(raw):
+    """Bytes -> the Python str the JSON text holds (lone surrogates for >= 0x80)."""
+    return raw.decode("utf-8", CARRIER_ERRORS)
+
+
+def carrier_to_bytes(value):
+    """Inverse of carrier_from_bytes; also the inverse of h3mtxt's reader."""
+    return value.encode("utf-8", CARRIER_ERRORS)
+
+
 # ---------------------------------------------------------------- h3mtxt driver
 
 
-def run_h3mtxt(binary, src, dst):
-    proc = subprocess.run([binary, src, dst], capture_output=True, text=True)
+_no_comments_support = {}
+
+
+def supports_no_comments(binary):
+    """Does this h3mtxt accept --no-comments?  Probed from its own help text."""
+    if binary not in _no_comments_support:
+        try:
+            proc = subprocess.run([binary, "-h"], capture_output=True, text=True)
+            _no_comments_support[binary] = NO_COMMENTS_FLAG in (proc.stdout + proc.stderr)
+        except OSError:
+            _no_comments_support[binary] = False
+    return _no_comments_support[binary]
+
+
+def output_flags(binary):
+    """Extra flags for a .h3m -> JSON call on this binary."""
+    return [NO_COMMENTS_FLAG] if supports_no_comments(binary) else []
+
+
+def run_h3mtxt(binary, src, dst, extra=()):
+    cmd = [binary] + list(extra) + [src, dst]
+    proc = subprocess.run(cmd, capture_output=True, text=True)
     if proc.returncode != 0 or not os.path.exists(dst):
         sys.stderr.write("[edit_map] h3mtxt failed (%s -> %s), rc=%d\n%s%s\n"
                          % (src, dst, proc.returncode, proc.stdout, proc.stderr))
@@ -212,6 +317,12 @@ def main(argv=None):
     ap.add_argument("--h3mtxt", default=None,
                     help="path to the native h3mtxt binary "
                          "(default: $H3MTXT or build-native/src/h3mtxt/h3mtxt)")
+    ap.add_argument("--codepage", default=None, metavar="CODEC",
+                    help="ANSI code page the map's string fields use, e.g. gbk, "
+                         "cp1251, cp1252.  REQUIRED for any non-ASCII value: a .h3m "
+                         "string field is a byte-transparent slot, so the tool must "
+                         "know how to turn your text into bytes.  " +
+                         SUPPORTED_CODEPAGES_NOTE)
     ap.add_argument("--keep-json", default=None,
                     help="copy the edited JSON here")
     args = ap.parse_args(argv)
@@ -228,25 +339,66 @@ def main(argv=None):
         sys.stderr.write("[edit_map] refusing to overwrite the input; pass a different output path\n")
         return 1
 
-    changes = []  # (path, value)
+    raw_changes = []  # (path, value-as-given)
     if args.name is not None:
-        changes.append(("basic_info.name", args.name))
+        raw_changes.append(("basic_info.name", args.name))
     if args.description is not None:
-        changes.append(("basic_info.description", args.description))
+        raw_changes.append(("basic_info.description", args.description))
     for spec in args.option:
         if "=" not in spec:
             sys.stderr.write("[edit_map] --option needs PATH=VALUE, got %r\n" % spec)
             return 1
         path, raw = spec.split("=", 1)
-        changes.append((path.strip(), typed(raw)))
-    if not changes:
+        raw_changes.append((path.strip(), typed(raw)))
+    if not raw_changes:
         sys.stderr.write("[edit_map] nothing to do: pass --name, --description or --option\n")
         return 1
+
+    # Turn every STRING value into the byte carrier.  A non-ASCII value is
+    # REFUSED unless a code page was declared: writing UTF-8 into a single-byte
+    # ANSI slot is exactly the bug that showed mojibake in the game while this
+    # tool reported "verified".  Strings that are pure ASCII need no code page —
+    # they are the same bytes in every code page and in UTF-8.
+    changes = []          # (path, carrier_str)
+    expected_bytes = {}   # path -> the bytes the field must hold afterwards
+    for path, value in raw_changes:
+        if not isinstance(value, str):
+            changes.append((path, value))
+            continue
+        if looks_ascii(value):
+            changes.append((path, value))
+            expected_bytes[path] = value.encode("ascii")
+            continue
+        if not args.codepage:
+            sys.stderr.write(
+                "[edit_map] REFUSED: %s has a non-ASCII value %r and no --codepage "
+                "was declared.\n" % (path, value))
+            sys.stderr.write(
+                "[edit_map] A .h3m string field is a byte-transparent slot: it holds "
+                "text in ONE single-byte ANSI code page, never UTF-8.\n")
+            sys.stderr.write(
+                "[edit_map] Declare the code page the map uses, e.g. "
+                "--codepage gbk (Chinese), --codepage cp1251 (Russian), "
+                "--codepage cp1252 (Western).\n")
+            sys.stderr.write(
+                "[edit_map] Nothing was written. " + SUPPORTED_CODEPAGES_NOTE + "\n")
+            return 3
+        try:
+            carrier, raw_bytes = text_to_carrier(value, args.codepage)
+        except (LookupError, ValueError) as exc:
+            sys.stderr.write("[edit_map] REFUSED: %s\n" % exc)
+            sys.stderr.write("[edit_map] Nothing was written.\n")
+            return 3
+        changes.append((path, carrier))
+        expected_bytes[path] = raw_bytes
 
     workdir = tempfile.mkdtemp(prefix="editmap-")
     try:
         json_path = os.path.join(workdir, "map.json")
-        run_h3mtxt(binary, args.input, json_path)
+        # --no-comments: h3mtxt annotates enum values with `// Name`, and RFC 8259
+        # has no comments, so a standard parser (python's json.load) rejects the
+        # document. Asking for none keeps the JSON we hand back strict.
+        run_h3mtxt(binary, args.input, json_path, output_flags(binary))
         with open(json_path, "r", encoding="utf-8") as fp:
             text = fp.read()
 
@@ -261,7 +413,12 @@ def main(argv=None):
                                  % ", ".join(sorted({k.split(".")[0] for k in spans if k})))
                 return 1
             start, end = spans[path]
-            splices.append((start, end, json.dumps(value, ensure_ascii=False), path))
+            # ensure_ascii=True is REQUIRED, not cosmetic: a carrier value holds
+            # lone surrogates (U+DC80..U+DCFF), and a lone surrogate cannot be
+            # encoded to UTF-8 at all. Escaping it produces the 6 ASCII bytes
+            # `\udcCA`, which is both valid UTF-8 and exactly what h3mtxt's
+            # reader decodes back to the raw byte.
+            splices.append((start, end, json.dumps(value, ensure_ascii=True), path))
         splices.sort(reverse=True)
         for start, end, literal, _path in splices:
             text = text[:start] + literal + text[end:]
@@ -280,35 +437,32 @@ def main(argv=None):
 
         # Verify: re-read the produced .h3m and check every change landed.
         reread = os.path.join(workdir, "reread.json")
-        run_h3mtxt(binary, args.output, reread)
+        run_h3mtxt(binary, args.output, reread, output_flags(binary))
         with open(reread, "r", encoding="utf-8") as fp:
             back = json.loads(strip_comments(fp.read()))
 
+        # Verify BY BYTES.  The old check compared Python strings produced by
+        # the same wrong writer, so a UTF-8 value written into a GBK slot
+        # "verified" perfectly while the game showed mojibake.  What has to hold
+        # is: the bytes in the produced .h3m == the bytes this change meant to
+        # put there (text.encode(--codepage), or ASCII).
         failures = []
-        for path, value in changes:
-            got = back
-            ok = True
-            for part in path.split("."):
-                if isinstance(got, list):
-                    try:
-                        got = got[int(part)]
-                    except (ValueError, IndexError):
-                        ok = False
-                        break
-                elif isinstance(got, dict) and part in got:
-                    got = got[part]
-                else:
-                    ok = False
-                    break
-            if not ok or got != value:
-                failures.append((path, value, got if ok else "<absent>"))
+        for path in expected_bytes:
+            got_value = lookup(back, path)
+            if got_value is None:
+                failures.append((path, expected_bytes[path], "<absent>"))
+                continue
+            got_bytes = carrier_to_bytes(got_value)
+            if got_bytes != expected_bytes[path]:
+                failures.append((path, expected_bytes[path], got_bytes))
 
-        for path, value, got in failures:
-            sys.stderr.write("[edit_map] MISS %s: wanted %r, re-read %r\n"
-                             % (path, value, got))
+        for path, want, got in failures:
+            sys.stderr.write("[edit_map] MISS %s: wanted bytes %s, re-read %s\n"
+                             % (path, want.hex(" "),
+                                got if isinstance(got, str) else got.hex(" ")))
         if failures:
             sys.stderr.write("[edit_map] %d of %d change(s) did not survive the round trip\n"
-                             % (len(failures), len(changes)))
+                             % (len(failures), len(expected_bytes)))
             return 2
 
         src_bytes = decode_h3m(args.input, workdir)
@@ -316,12 +470,33 @@ def main(argv=None):
         print("[edit_map] input   %s (%d bytes payload)" % (args.input, len(src_bytes)))
         print("[edit_map] output  %s (%d bytes payload)" % (args.output, len(dst_bytes)))
         for path, value in changes:
-            print("[edit_map] APPLIED %s = %r" % (path, value))
-        print("[edit_map] %d/%d change(s) verified in the re-read JSON"
-              % (len(changes), len(changes)))
+            if isinstance(value, str) and path in expected_bytes:
+                print("[edit_map] APPLIED %s = %s bytes: %s"
+                      % (path, args.codepage or "ascii",
+                         expected_bytes[path].hex(" ")))
+            else:
+                print("[edit_map] APPLIED %s = %r" % (path, value))
+        print("[edit_map] %d/%d change(s) verified BY BYTES in the re-read map"
+              % (len(expected_bytes), len(expected_bytes)))
         return 0
     finally:
         shutil.rmtree(workdir, ignore_errors=True)
+
+
+def lookup(document, dotted_path):
+    """Fetch the value at a dotted path, or None when any part is missing."""
+    got = document
+    for part in dotted_path.split("."):
+        if isinstance(got, list):
+            try:
+                got = got[int(part)]
+            except (ValueError, IndexError):
+                return None
+        elif isinstance(got, dict) and part in got:
+            got = got[part]
+        else:
+            return None
+    return got
 
 
 def strip_comments(text):
