@@ -2,6 +2,21 @@
 
 #include <h3mtxt/H3Reader/H3ReaderBase/H3ReaderBase.h>
 #include <h3mtxt/Map/MapFwd.h>
+
+// [roe-patch 2/4] MSVC tolerates a non-dependent static_assert(false) in a template body;
+// GCC/Clang reject it eagerly. The previous workaround (std::is_same_v<T, T>) is ill-formed
+// here because T is a NON-TYPE template parameter (an enumerator). A dependent-but-always-
+// false variable template keeps the intent and compiles on MSVC, GCC and Clang.
+namespace h3m
+{
+  namespace Detail_NS
+  {
+    template<auto>
+    inline constexpr bool kDependentFalse = false;
+  }
+}
+#include <h3mtxt/Map/Constants/CreatureType.h>
+#include <h3mtxt/Map/Constants/ArtifactType.h>
 #include <h3mtxt/Map/Constants/LossConditionType.h>
 #include <h3mtxt/Map/Constants/MapFormat.h>
 #include <h3mtxt/Map/Constants/ObjectPropertiesType.h>
@@ -36,6 +51,15 @@ namespace h3m
     constexpr MapFormat format() const noexcept;
 
     Army readArmy() const;
+
+    // [roe-patch] Artifact identifiers are 1 byte in RoE and 2 bytes in AB/SoD
+    // (VCMI MapReaderH3M::readArtifact(): levelAB ? readUInt16 : readUInt8).
+    ArtifactType readArtifactId() const;
+
+    // [roe-patch] Creature identifiers are 1 byte in RoE, 2 bytes in AB/SoD
+    // (VCMI MapReaderH3M::readCreature(): levelAB ? readUInt16 : readUInt8).
+    template<class Quantity>
+    TypedQuantity<CreatureType, Quantity> readCreature() const;
 
     Coordinates readCoordinates() const;
 
@@ -148,7 +172,7 @@ namespace h3m
   template<ObjectPropertiesType T>
   ObjectProperties<T> H3MReader::readObjectProperties() const
   {
-    static_assert(false, "Invalid ObjectPropertiesType.");
+    static_assert(Detail_NS::kDependentFalse<T>, "Invalid ObjectPropertiesType.");
     return {};
   }
 
@@ -201,7 +225,7 @@ namespace h3m
   template<QuestType T>
   QuestDetails<T> H3MReader::readQuestDetails() const
   {
-    static_assert(false, "Invalid QuestType.");
+    static_assert(Detail_NS::kDependentFalse<T>, "Invalid QuestType.");
     return {};
   }
 
@@ -228,7 +252,7 @@ namespace h3m
   template<RewardType T>
   RewardDetails<T> H3MReader::readRewardDetails() const
   {
-    static_assert(false, "Invalid RewardType.");
+    static_assert(Detail_NS::kDependentFalse<T>, "Invalid RewardType.");
     return {};
   }
 
@@ -295,4 +319,16 @@ namespace h3m
 
   template<>
   VictoryConditionDetails<VictoryConditionType::Normal> H3MReader::readVictoryConditionDetails() const;
+
+  // [roe-patch] Creature identifiers are 1 byte in RoE, 2 bytes in AB/SoD.
+  template<class Quantity>
+  TypedQuantity<CreatureType, Quantity> H3MReader::readCreature() const
+  {
+    TypedQuantity<CreatureType, Quantity> result;
+    result.type = (map_format_ == MapFormat::RestorationOfErathia)
+      ? static_cast<CreatureType>(readInt<std::uint8_t>())
+      : readEnum<CreatureType>();
+    result.quantity = readInt<Quantity>();
+    return result;
+  }
 }

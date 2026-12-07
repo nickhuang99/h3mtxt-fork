@@ -57,6 +57,20 @@ namespace h3m
     };
   }
 
+  namespace Detail_NS
+  {
+    // [roe-patch 3/4] Was a static member function of ObjectPropertiesVariant, whose body is
+    // not parsed yet when the in-class alias template AlternativeImpl needs it as a constant
+    // expression (MSVC accepts; GCC/Clang: "undefined function ... cannot be used in a
+    // constant expression"). A namespace-scope consteval function has no such ordering.
+    template<ObjectPropertiesType T>
+    static consteval bool isInlineObjectProperties()
+    {
+      return (sizeof(ObjectProperties<T>) <= sizeof(void*)) &&
+             (alignof(ObjectProperties<T>) <= alignof(void*));
+    }
+  }
+
   // Eldritch abomination capable of storing any ObjectProperties<T>.
   //
   // This is similar to std::variant, but, unlike std::variant, it stores the data on heap
@@ -71,18 +85,10 @@ namespace h3m
     // The size of the inline storage (in bytes).
     static constexpr std::size_t kInlineStorageSize = sizeof(void*);
 
-    // \return true if ObjectProperties<T> should be inline, false otherwise.
-    template<ObjectPropertiesType T>
-    static consteval bool isInline()
-    {
-      return (sizeof(ObjectProperties<T>) <= kInlineStorageSize) &&
-             (alignof(ObjectProperties<T>) <= alignof(void*));
-    }
-
     // Alias template storing ObjectProperties<T> for types that should be inline,
     // NonInlineAlternative<ObjectProperties<T>> otherwise.
     template<ObjectPropertiesType T>
-    using AlternativeImpl = std::conditional_t<isInline<T>(), ObjectProperties<T>,
+    using AlternativeImpl = std::conditional_t<Detail_NS::isInlineObjectProperties<T>(), ObjectProperties<T>,
                                                               Detail_NS::NonInlineAlternative<ObjectProperties<T>>>;
 
     template<class T>
@@ -100,7 +106,7 @@ namespace h3m
   public:
     // This is so that we can guarantee that ObjectPropertiesVariant never stores a null pointer
     // for some non-inline alternative.
-    static_assert(isInline<ObjectPropertiesType::NONE>(),
+    static_assert(Detail_NS::isInlineObjectProperties<ObjectPropertiesType::NONE>(),
                   "ObjectProperties<ObjectPropertiesType::NONE> must be stored in the inline storage.");
     static_assert(std::is_nothrow_default_constructible_v<ObjectProperties<ObjectPropertiesType::NONE>>,
                   "ObjectProperties<ObjectPropertiesType::NONE> must have a non-throwing default constructor");

@@ -47,6 +47,16 @@ namespace h3json
     h3m::PlayerSpecs player;
     readField(Fields::kCanBeHuman, player.can_be_human);
     readField(Fields::kCanBeComputer, player.can_be_computer);
+    // [roe-patch] Preserve the unused block of unplayable players for byte-exact round-trip.
+    if (player.can_be_human == h3m::Bool{0} && player.can_be_computer == h3m::Bool{0})
+    {
+      readField(Fields::kUnusedIfUnplayableCount, player.num_unused_if_unplayable);
+      if (player.num_unused_if_unplayable != 0)
+      {
+        readField(Fields::kUnusedIfUnplayable, player.unused_if_unplayable);
+      }
+      return player;
+    }
     readField(Fields::kBehavior, player.behavior);
     readField(Fields::kHasCustomizedAlignments, player.has_customized_alignments);
     readField(Fields::kAllowedAlignments, player.allowed_alignments);

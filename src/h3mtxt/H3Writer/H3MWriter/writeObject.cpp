@@ -35,11 +35,18 @@ namespace h3m
     writeData(safeCastVectorSize<std::uint8_t>(event.secondary_skills.size()));
     writeSpan(std::span{ event.secondary_skills });
     writeData(safeCastVectorSize<std::uint8_t>(event.artifacts.size()));
-    writeSpan(std::span{ event.artifacts });
+    for (const ArtifactType artifact : event.artifacts)
+    {
+      writeArtifactId(artifact);
+    }
     writeData(safeCastVectorSize<std::uint8_t>(event.spells.size()));
     writeSpan(std::span{ event.spells });
     writeData(safeCastVectorSize<std::uint8_t>(event.creatures.size()));
-    writeSpan(std::span{ event.creatures });
+    // [roe-patch] creature ids are 1 byte in RoE.
+    for (const auto& creature : event.creatures)
+    {
+      writeCreature(creature);
+    }
     writeData(event.unknown);
   }
 
@@ -54,7 +61,7 @@ namespace h3m
   {
     writeData(value.message);
     writeData(value.resources);
-    writeData(value.artifact);
+    writeArtifactId(value.artifact);
   }
 
   void H3MWriter::writeData(const TownBuildings& town_buildings) const
@@ -100,7 +107,11 @@ namespace h3m
     writeData(garrison.owner);
     writeData(garrison.unknown);
     writeData(garrison.creatures);
-    writeData(garrison.can_remove_units);
+    // [roe-patch] RoE Garrison has no removableUnits flag.
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      writeData(garrison.can_remove_units);
+    }
     writeData(garrison.unknown2);
   }
 
@@ -119,7 +130,11 @@ namespace h3m
   template<>
   void H3MWriter::writeData(const ObjectProperties<ObjectPropertiesType::HERO>& hero) const
   {
-    writeData(hero.absod_id);
+    // [roe-patch] RoE has no hero absod_id (levelAB only).
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      writeData(hero.absod_id);
+    }
     writeData(hero.owner);
     writeData(hero.type);
     writeData(hero.name);
@@ -142,8 +157,12 @@ namespace h3m
     writeData(hero.formation);
     writeData(hero.artifacts);
     writeData(hero.patrol_radius);
-    writeData(hero.biography);
-    writeData(hero.gender);
+    // [roe-patch] RoE has no biography or gender (levelAB only).
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      writeData(hero.biography);
+      writeData(hero.gender);
+    }
     switch (map_format_)
     {
     case MapFormat::ShadowOfDeath:
@@ -178,7 +197,11 @@ namespace h3m
   template<>
   void H3MWriter::writeData(const ObjectProperties<ObjectPropertiesType::MONSTER>& monster) const
   {
-    writeData(monster.absod_id);
+    // [roe-patch] RoE has no monster absod_id (VCMI readMonster: levelAB only).
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      writeData(monster.absod_id);
+    }
     writeData(monster.quantity);
     writeData(monster.disposition);
     writeData(monster.message_and_treasure);
@@ -268,8 +291,32 @@ namespace h3m
   template<>
   void H3MWriter::writeData(const ObjectProperties<ObjectPropertiesType::SEERS_HUT>& seers_hut) const
   {
-    writeData(seers_hut.quest);
-    writeData(seers_hut.reward);
+    if (map_format_ == MapFormat::RestorationOfErathia)
+    {
+      // [roe-patch] VCMI readSeerHutQuest(): RoE writes a single quest artifact id
+      // (no QuestType/deadline/strings), then the reward, then skipZero(2).
+      if (const auto* details = std::get_if<QuestDetails<QuestType::Artifacts>>(&seers_hut.quest.details))
+      {
+        if (!details->artifacts.empty())
+        {
+          writeArtifactId(details->artifacts.front());
+        }
+        else
+        {
+          writeArtifactId(ArtifactType::None);
+        }
+      }
+      else
+      {
+        writeArtifactId(ArtifactType::None);
+      }
+      writeData(seers_hut.reward);
+    }
+    else
+    {
+      writeData(seers_hut.quest);
+      writeData(seers_hut.reward);
+    }
     writeData(seers_hut.unknown);
   }
 
@@ -298,7 +345,11 @@ namespace h3m
   template<>
   void H3MWriter::writeData(const ObjectProperties<ObjectPropertiesType::TOWN>& town) const
   {
-    writeData(town.absod_id);
+    // [roe-patch] RoE has no absod_id (VCMI readTown: levelAB only).
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      writeData(town.absod_id);
+    }
     writeData(town.owner);
     writeData(town.name);
     writeData(town.garrison);
@@ -308,7 +359,11 @@ namespace h3m
     {
       writeData(town.has_fort);
     }
-    writeData(town.must_have_spell);
+    // [roe-patch] RoE has no must_have_spell bitmask (VCMI readTown: levelAB only).
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      writeData(town.must_have_spell);
+    }
     writeData(town.may_not_have_spell);
     writeData(safeCastVectorSize<std::uint32_t>(town.events.size()));
     writeSpan(std::span{ town.events });
@@ -329,7 +384,11 @@ namespace h3m
   template<>
   void H3MWriter::writeData(const ObjectProperties<ObjectPropertiesType::WITCH_HUT>& witch_hut) const
   {
-    writeData(witch_hut.potential_skills);
+    // [roe-patch] RoE Witch Huts have no allowed-skills bitmask.
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      writeData(witch_hut.potential_skills);
+    }
   }
 
   void H3MWriter::writeData(const Object& object) const

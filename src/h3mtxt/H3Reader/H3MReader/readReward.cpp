@@ -86,7 +86,7 @@ namespace h3m
   RewardDetails<RewardType::Artifact> H3MReader::readRewardDetails<RewardType::Artifact>() const
   {
     RewardDetails<RewardType::Artifact> details;
-    details.artifact = readEnum<ArtifactType>();
+    details.artifact = readArtifactId();
     return details;
   }
 
@@ -102,7 +102,7 @@ namespace h3m
   RewardDetails<RewardType::Creatures> H3MReader::readRewardDetails<RewardType::Creatures>() const
   {
     return RewardDetails<RewardType::Creatures> {
-      .creatures = readTypedQuantity<CreatureType, std::int16_t>()
+      .creatures = readCreature<std::int16_t>()
     };
   }
 

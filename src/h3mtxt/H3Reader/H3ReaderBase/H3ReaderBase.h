@@ -102,8 +102,13 @@ namespace h3m
     WidestUInt readUintImpl(std::size_t width) const;
 
   protected:
+    // [roe-patch debug] running byte counter; public read-out for stage traces.
+    std::uintmax_t bytesReadNow() const noexcept { return bytes_read_; }
+
     // Stream to read the data from.
     std::istream& stream_;
+    // [roe-patch debug] running byte counter: tellg() returns -1 once failbit is set.
+    mutable std::uintmax_t bytes_read_ = 0;
   };
 
   template<std::size_t N>

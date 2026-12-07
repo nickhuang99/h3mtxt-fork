@@ -1,6 +1,13 @@
 #pragma once
 
-#include <h3mtxt/H3JsonReader/H3JsonReaderBase/H3JsonReaderBaseFwd.h>
+// #include <h3mtxt/H3JsonReader/H3JsonReaderBase/H3JsonReaderBaseFwd.h>
+// [roe-patch] GCC needs ALL JsonReader2 partial specializations (including EnumBitmask)
+// declared before this header's explicit specializations instantiate them. The forward
+// header alone leaves e.g. JsonReader2<TerrainsBitmask> = JsonReader2<EnumBitmask<...>>
+// instantiated before the EnumBitmask partial specialization is seen ("partial
+// specialization after instantiation"). Including the full base header here is safe: it
+// does not include this or any other reader header.
+#include <h3mtxt/H3JsonReader/H3JsonReaderBase/H3JsonReaderBase.h>
 #include <h3mtxt/Map/MapFwd.h>
 #include <h3mtxt/Map/Constants/ObjectPropertiesType.h>
 

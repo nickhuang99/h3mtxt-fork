@@ -65,7 +65,7 @@ namespace h3m
     details.artifacts.reserve(num_artifacts);
     for (std::uint8_t i = 0; i < num_artifacts; ++i)
     {
-      details.artifacts.push_back(readEnum<ArtifactType>());
+      details.artifacts.push_back(readArtifactId());
     }
     return details;
   }
@@ -78,7 +78,7 @@ namespace h3m
     details.creatures.reserve(num_creatures);
     for (std::uint8_t i = 0; i < num_creatures; ++i)
     {
-      details.creatures.push_back(readTypedQuantity<CreatureType, std::uint16_t>());
+      details.creatures.push_back(readCreature<std::uint16_t>());
     }
     return details;
   }

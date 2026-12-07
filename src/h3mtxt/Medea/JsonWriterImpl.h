@@ -203,7 +203,9 @@ namespace Medea_NS
       }
       else
       {
-        static_assert(false, "Invalid kJsonDataTypeFor<T>.");
+        // [roe-patch 5/5] non-dependent static_assert(false) in a discarded constexpr-else
+        // branch: MSVC accepts, GCC/Clang reject eagerly. Make it dependent on T.
+        static_assert(!std::is_same_v<T, T>, "Invalid kJsonDataTypeFor<T>.");
       }
       // Append a comment for enum values, if needed.
       if constexpr (std::is_enum_v<std::remove_cvref_t<T>>)

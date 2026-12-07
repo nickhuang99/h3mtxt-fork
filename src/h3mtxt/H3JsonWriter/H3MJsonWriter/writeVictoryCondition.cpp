@@ -1,4 +1,5 @@
 #include <h3mtxt/H3JsonWriter/H3MJsonWriter/H3MJsonWriter.h>
+#include <h3mtxt/Map/Utils/DependentFalse.h>
 
 #include <h3mtxt/H3JsonWriter/H3MJsonWriter/Utils.h>
 #include <h3mtxt/JsonCommon/FieldNamesH3M.h>
@@ -79,7 +80,7 @@ namespace Medea_NS
       }
       else
       {
-        static_assert(false, "Invalid VictoryConditionType.");
+        static_assert(h3m::Detail_NS::kDependentFalse<T>, "Invalid VictoryConditionType.");
       }
     }
   }

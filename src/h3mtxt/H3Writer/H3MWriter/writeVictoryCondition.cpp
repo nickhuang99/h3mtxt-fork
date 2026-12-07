@@ -17,7 +17,7 @@ namespace h3m
                       const VictoryConditionDetails<VictoryConditionType::AcquireArtifact>& details) const
       {
         writer.writeData(static_cast<const SpecialVictoryConditionBase&>(details));
-        writer.writeData(details.artifact_type);
+        writer.writeArtifactId(details.artifact_type);
       }
     };
 
@@ -28,7 +28,7 @@ namespace h3m
                       const VictoryConditionDetails<VictoryConditionType::AccumulateCreatures>& details) const
       {
         writer.writeData(static_cast<const SpecialVictoryConditionBase&>(details));
-        writer.writeData(details.creatures);
+        writer.writeCreature(details.creatures);
       }
     };
 

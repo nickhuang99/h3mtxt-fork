@@ -4,6 +4,7 @@
 #include <h3mtxt/Map/MapFwd.h>
 #include <h3mtxt/Map/Constants/LossConditionType.h>
 #include <h3mtxt/Map/Constants/MapFormat.h>
+#include <h3mtxt/Map/Constants/CreatureType.h>
 #include <h3mtxt/Map/Constants/ObjectPropertiesType.h>
 #include <h3mtxt/Map/Constants/RewardType.h>
 #include <h3mtxt/Map/Constants/QuestType.h>
@@ -30,6 +31,14 @@ namespace h3m
 
     // Reintroduce writeData() from the base class, so that the new overloads in H3MWriter don't hide it.
     using H3WriterBase::writeData;
+
+    // [roe-patch] Artifact identifiers are 1 byte in RoE, 2 bytes in AB/SoD.
+    void writeArtifactId(ArtifactType value) const;
+
+    // [roe-patch] Creature identifiers are 1 byte in RoE, 2 bytes in AB/SoD
+    // (VCMI MapReaderH3M::readCreature(): levelAB ? readUInt16 : readUInt8).
+    template<class Quantity>
+    void writeCreature(const TypedQuantity<CreatureType, Quantity>& value) const;
 
     void writeData(const Army& value) const;
 
@@ -293,5 +302,20 @@ namespace h3m
     {
       writeData(*value);
     }
+  }
+
+  // [roe-patch] Creature identifiers are 1 byte in RoE, 2 bytes in AB/SoD.
+  template<class Quantity>
+  void H3MWriter::writeCreature(const TypedQuantity<CreatureType, Quantity>& value) const
+  {
+    if (map_format_ == MapFormat::RestorationOfErathia)
+    {
+      writeData(static_cast<std::uint8_t>(value.type));
+    }
+    else
+    {
+      writeData(value.type);
+    }
+    writeData(value.quantity);
   }
 }

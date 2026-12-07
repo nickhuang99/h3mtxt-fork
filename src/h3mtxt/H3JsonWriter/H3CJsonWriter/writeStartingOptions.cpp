@@ -1,4 +1,5 @@
 #include <h3mtxt/H3JsonWriter/H3CJsonWriter/H3CJsonWriter.h>
+#include <h3mtxt/Map/Utils/DependentFalse.h>
 
 #include <h3mtxt/Campaign/StartingOptions.h>
 #include <h3mtxt/H3JsonWriter/H3MJsonWriter/H3MJsonWriter.h>
@@ -76,7 +77,7 @@ namespace Medea_NS
     }
     else
     {
-      static_assert(false, "Invalid StartingOptionsType.");
+      static_assert(h3m::Detail_NS::kDependentFalse<T>, "Invalid StartingOptionsType.");
     }
   }
 

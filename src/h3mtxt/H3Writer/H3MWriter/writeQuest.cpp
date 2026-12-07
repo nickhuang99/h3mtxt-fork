@@ -36,14 +36,21 @@ namespace h3m
   void H3MWriter::writeData(const QuestDetails<QuestType::Artifacts>& data) const
   {
     writeData(safeCastVectorSize<std::uint8_t>(data.artifacts.size()));
-    writeSpan(std::span{ data.artifacts });
+    for (const ArtifactType artifact : data.artifacts)
+    {
+      writeArtifactId(artifact);
+    }
   }
 
   template<>
   void H3MWriter::writeData(const QuestDetails<QuestType::Creatures>& data) const
   {
     writeData(safeCastVectorSize<std::uint8_t>(data.creatures.size()));
-    writeSpan(std::span{ data.creatures });
+    // [roe-patch] creature ids are 1 byte in RoE.
+    for (const auto& creature : data.creatures)
+    {
+      writeCreature(creature);
+    }
   }
 
   template<>
