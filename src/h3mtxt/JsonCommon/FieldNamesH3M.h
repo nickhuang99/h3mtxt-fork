@@ -939,6 +939,8 @@ namespace h3json
   {
     static constexpr std::string_view kCanBeHuman = "can_be_human";
     static constexpr std::string_view kCanBeComputer = "can_be_computer";
+    static constexpr std::string_view kUnusedIfUnplayable = "unused_if_unplayable";
+    static constexpr std::string_view kUnusedIfUnplayableCount = "unused_if_unplayable_count";
     static constexpr std::string_view kBehavior = "behavior";
     static constexpr std::string_view kHasCustomizedAlignments = "has_customized_alignments";
     static constexpr std::string_view kAllowedAlignments = "allowed_alignments";

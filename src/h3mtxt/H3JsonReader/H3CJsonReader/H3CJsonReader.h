@@ -1,7 +1,9 @@
 #pragma once
 
 #include <h3mtxt/Campaign/CampaignFwd.h>
-#include <h3mtxt/H3JsonReader/H3JsonReaderBase/H3JsonReaderBaseFwd.h>
+// [roe-patch] See H3MJsonReader.h: include every JsonReader2 partial specialization
+// before this header's explicit specializations instantiate them (GCC requirement).
+#include <h3mtxt/H3JsonReader/H3JsonReaderBase/H3JsonReaderBase.h>
 
 // API for deserializing H3C data from JSON.
 namespace h3json

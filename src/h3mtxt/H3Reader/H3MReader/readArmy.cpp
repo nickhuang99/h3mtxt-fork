@@ -8,7 +8,7 @@ namespace h3m
     Army army;
     for (auto& slot : army.slots)
     {
-      slot = readTypedQuantity<CreatureType, std::int16_t>();
+      slot = readCreature<std::int16_t>();
     }
     return army;
   }

@@ -78,13 +78,40 @@ namespace h3m
     additional_info.victory_condition = readVictoryCondition();
     additional_info.loss_condition = readLossCondition();
     additional_info.teams = readTeams();
-    additional_info.heroes_availability = readEnumBitmask<HeroType, 20>();
-    // Read placeholder heroes.
-    const std::uint32_t num_placeholder_heroes = readInt<std::uint32_t>();
-    additional_info.placeholder_heroes.reserve(num_placeholder_heroes);
-    for (std::uint32_t i = 0; i < num_placeholder_heroes; ++i)
+    // [roe-patch] RoE has 128 heroes => 16-bitmask bytes; AB/SoD have 156 => 20.
+    // Reading 20 bytes on RoE consumes the first 4 bytes of the placeholder-heroes
+    // count, which desynchronises everything downstream (bad_alloc on rumors).
+    // VCMI: features.heroesBytes = 16 for ROE, 20 for AB/SOD (MapFeaturesH3M.cpp).
+    if (map_format_ == MapFormat::RestorationOfErathia)
     {
-      additional_info.placeholder_heroes.push_back(readEnum<HeroType>());
+      const std::span<std::uint8_t> hero_bytes =
+        std::span<std::uint8_t>{ additional_info.heroes_availability.bitset.data }.first(16);
+      if constexpr (std::is_same_v<std::uint8_t, unsigned char>)
+      {
+        readBytes(std::as_writable_bytes(hero_bytes));
+      }
+      else
+      {
+        for (std::uint8_t& byte : hero_bytes)
+        {
+          byte = readInt<std::uint8_t>();
+        }
+      }
+    }
+    else
+    {
+      additional_info.heroes_availability = readEnumBitmask<HeroType, 20>();
+    }
+    // Read placeholder heroes. Only present from AB onwards (VCMI readAllowedHeroes:
+    // `if (features.levelAB) { uint32 placeholdersQty; ... }`). RoE has no such block.
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      const std::uint32_t num_placeholder_heroes = readInt<std::uint32_t>();
+      additional_info.placeholder_heroes.reserve(num_placeholder_heroes);
+      for (std::uint32_t i = 0; i < num_placeholder_heroes; ++i)
+      {
+        additional_info.placeholder_heroes.push_back(readEnum<HeroType>());
+      }
     }
     // Read custom heroes.
     if (MapAdditionalInfo::supportsCustomHeroes(map_format_))

@@ -53,7 +53,7 @@ namespace h3m
     event.artifacts.reserve(num_artifacts);
     for (std::uint8_t i = 0; i < num_artifacts; ++i)
     {
-      event.artifacts.push_back(readEnum<ArtifactType>());
+      event.artifacts.push_back(readArtifactId());
     }
     const std::uint8_t num_spells = readInt<std::uint8_t>();
     event.spells.reserve(num_spells);
@@ -65,7 +65,7 @@ namespace h3m
     event.creatures.reserve(num_creatures);
     for (std::uint8_t i = 0; i < num_creatures; ++i)
     {
-      event.creatures.push_back(readTypedQuantity<CreatureType, std::int16_t>());
+      event.creatures.push_back(readCreature<std::int16_t>());
     }
     event.unknown = readReservedData<8>();
     return event;
@@ -89,7 +89,7 @@ namespace h3m
     MessageAndTreasure data;
     data.message = readString32();
     data.resources = readResources();
-    data.artifact = readEnum<ArtifactType>();
+    data.artifact = readArtifactId();
     return data;
   }
 
@@ -148,7 +148,11 @@ namespace h3m
     data.owner = readEnum<PlayerColor>();
     data.unknown = readReservedData<3>();
     data.creatures = readArmy();
-    data.can_remove_units = readBool();
+    // [roe-patch] VCMI readGarrison(): removableUnits only when levelAB.
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      data.can_remove_units = readBool();
+    }
     data.unknown2 = readReservedData<8>();
     return data;
   }
@@ -175,7 +179,11 @@ namespace h3m
   H3MReader::readObjectProperties<ObjectPropertiesType::HERO>() const
   {
     ObjectProperties<ObjectPropertiesType::HERO> data;
-    data.absod_id = readInt<std::uint32_t>();
+    // [roe-patch] VCMI readHero(): absod_id only when levelAB.
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      data.absod_id = readInt<std::uint32_t>();
+    }
     data.owner = readEnum<PlayerColor>();
     data.type = readEnum<HeroType>();
     const Bool has_name = readBool();
@@ -211,12 +219,16 @@ namespace h3m
       data.artifacts = readHeroArtifacts();
     }
     data.patrol_radius = readInt<std::int8_t>();
-    const Bool has_biography = readBool();
-    if (has_biography)
+    // [roe-patch] VCMI readHero(): biography/gender only when levelAB, spell only SoD/AB.
+    if (map_format_ != MapFormat::RestorationOfErathia)
     {
-      data.biography = readString32();
+      const Bool has_biography = readBool();
+      if (has_biography)
+      {
+        data.biography = readString32();
+      }
+      data.gender = readEnum<Gender>();
     }
-    data.gender = readEnum<Gender>();
     if (map_format_ == MapFormat::ShadowOfDeath)
     {
       const Bool has_spells = readBool();
@@ -225,7 +237,7 @@ namespace h3m
         data.spells = readEnumBitmask<SpellType, 9>();
       }
     }
-    else
+    else if (map_format_ == MapFormat::ArmageddonsBlade)
     {
       const SpellType spell = readEnum<SpellType>();
       if (spell != SpellType::Default)
@@ -270,7 +282,12 @@ namespace h3m
   H3MReader::readObjectProperties<ObjectPropertiesType::MONSTER>() const
   {
     ObjectProperties<ObjectPropertiesType::MONSTER> monster;
-    monster.absod_id = readInt<std::uint32_t>();
+    // [roe-patch] VCMI readMonster(): the quest identifier (absod_id) is read
+    // only inside `if (features.levelAB)`. RoE has no such 4 bytes.
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      monster.absod_id = readInt<std::uint32_t>();
+    }
     monster.quantity = readInt<std::uint16_t>();
     monster.disposition = readEnum<Disposition>();
     const Bool has_message_and_treasure = readBool();
@@ -391,8 +408,25 @@ namespace h3m
   H3MReader::readObjectProperties<ObjectPropertiesType::SEERS_HUT>() const
   {
     ObjectProperties<ObjectPropertiesType::SEERS_HUT> data;
-    data.quest = readQuest();
-    data.reward = readReward();
+    if (map_format_ == MapFormat::RestorationOfErathia)
+    {
+      // [roe-patch] VCMI readSeerHutQuest(): RoE uses a completely different
+      // quest layout: a single artifact id (no QuestType, no deadline/strings),
+      // followed by a reward (type + details), then skipZero(2).
+      const ArtifactType quest_artifact = readArtifactId();
+      if (quest_artifact != ArtifactType::None)
+      {
+        QuestDetails<QuestType::Artifacts> details;
+        details.artifacts.push_back(quest_artifact);
+        data.quest.details = std::move(details);
+      }
+      data.reward = readReward();
+    }
+    else
+    {
+      data.quest = readQuest();
+      data.reward = readReward();
+    }
     data.unknown = readReservedData<2>();
     return data;
   }
@@ -437,7 +471,13 @@ namespace h3m
   H3MReader::readObjectProperties<ObjectPropertiesType::TOWN>() const
   {
     ObjectProperties<ObjectPropertiesType::TOWN> town;
-    town.absod_id = readInt<std::uint32_t>();
+    // [roe-patch] VCMI readTown(): the object identifier (absod_id) is read only
+    // inside `if (features.levelAB)`. RoE has no such 4 bytes; reading it shifts
+    // every town field by 4 and desynchronises the whole object stream.
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      town.absod_id = readInt<std::uint32_t>();
+    }
     town.owner = readEnum<PlayerColor>();
     const Bool has_name = readBool();
     if (has_name)
@@ -461,7 +501,13 @@ namespace h3m
     {
       town.has_fort = readBool();
     }
-    town.must_have_spell = readEnumBitmask<SpellType, 9>();
+    // [roe-patch] VCMI readTown(): the "must_have_spell" bitmask is inside
+    // `if (features.levelAB)`. RoE only serialises "may_not_have_spell". Reading
+    // both on RoE consumes 9 extra bytes and desynchronises all following objects.
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      town.must_have_spell = readEnumBitmask<SpellType, 9>();
+    }
     town.may_not_have_spell = readEnumBitmask<SpellType, 9>();
     const std::uint32_t num_events = readInt<std::uint32_t>();
     town.events.reserve(num_events);
@@ -492,7 +538,12 @@ namespace h3m
   H3MReader::readObjectProperties<ObjectPropertiesType::WITCH_HUT>() const
   {
     ObjectProperties<ObjectPropertiesType::WITCH_HUT> data;
-    data.potential_skills = readEnumBitmask<SecondarySkillType, 4>();
+    // [roe-patch] VCMI readWitchHut(): the allowed-skills bitmask is only read
+    // for levelAB and later; RoE Witch Huts have no such field.
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      data.potential_skills = readEnumBitmask<SecondarySkillType, 4>();
+    }
     return data;
   }
 

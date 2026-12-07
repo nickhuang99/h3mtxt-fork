@@ -31,9 +31,18 @@ namespace h3m
     writeData(value.victory_condition);
     writeData(value.loss_condition);
     writeData(value.teams);
-    writeData(value.heroes_availability);
-    writeData(safeCastVectorSize<std::uint32_t>(value.placeholder_heroes.size()));
-    writeSpan(std::span{ value.placeholder_heroes });
+    {
+      const std::span<const std::uint8_t> heroes_availability_bytes =
+        std::span{ value.heroes_availability.bitset.data }.first(
+          map_format_ == MapFormat::RestorationOfErathia ? 16u : 20u);
+      writeSpan(heroes_availability_bytes);
+    }
+    // [roe-patch] Placeholder-heroes block exists only from AB (VCMI readAllowedHeroes).
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      writeData(safeCastVectorSize<std::uint32_t>(value.placeholder_heroes.size()));
+      writeSpan(std::span{ value.placeholder_heroes });
+    }
     if (MapAdditionalInfo::supportsCustomHeroes(map_format_))
     {
       writeData(safeCastVectorSize<std::uint8_t>(value.custom_heroes.size()));

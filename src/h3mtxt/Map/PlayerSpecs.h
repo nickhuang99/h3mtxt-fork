@@ -91,6 +91,13 @@ namespace h3m
 
     constexpr bool operator==(const PlayerSpecs& other) const noexcept = default;
 
+    // [roe-patch] For an unplayable player (both can_be_* == 0) the map stores a
+    // fixed unused block instead of the normal fields. VCMI readPlayerInfo skips
+    // 6 bytes (RoE), 12 (AB) or 13 (SoD). We keep the raw bytes so a no-op
+    // round-trip is byte-identical. Only meaningful when both can_be_* are 0.
+    ReservedData<13> unused_if_unplayable;
+    std::uint8_t num_unused_if_unplayable = 0;
+
     Bool can_be_human {};
     // The Editor doesn't allow unchecking "Can be Computer".
     // Even if can_be_computer == 0 but can_be_human != 0, this player can be controlled by AI.

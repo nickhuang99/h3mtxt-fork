@@ -50,6 +50,16 @@ namespace Medea_NS
     using Fields = h3json::FieldNames<h3m::PlayerSpecs>;
     out.writeField(Fields::kCanBeHuman, value.can_be_human);
     out.writeField(Fields::kCanBeComputer, value.can_be_computer);
+    // [roe-patch] Preserve the unused block of unplayable players for byte-exact round-trip.
+    if (value.can_be_human == h3m::Bool{0} && value.can_be_computer == h3m::Bool{0})
+    {
+      out.writeField(Fields::kUnusedIfUnplayableCount, value.num_unused_if_unplayable);
+      if (value.num_unused_if_unplayable != 0)
+      {
+        out.writeField(Fields::kUnusedIfUnplayable, value.unused_if_unplayable);
+      }
+      return;
+    }
     out.writeField(Fields::kBehavior, value.behavior);
     out.writeField(Fields::kHasCustomizedAlignments, value.has_customized_alignments);
     out.writeField(Fields::kAllowedAlignments, value.allowed_alignments);

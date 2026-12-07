@@ -54,7 +54,7 @@ namespace h3m
   template<>
   void H3MWriter::writeData(const RewardDetails<RewardType::Artifact>& data) const
   {
-    writeData(data.artifact);
+    writeArtifactId(data.artifact);
   }
 
   template<>
@@ -66,7 +66,8 @@ namespace h3m
   template<>
   void H3MWriter::writeData(const RewardDetails<RewardType::Creatures>& data) const
   {
-    writeData(data.creatures);
+    // [roe-patch] creature ids are 1 byte in RoE.
+    writeCreature(data.creatures);
   }
 
   void H3MWriter::writeData(const Reward& reward) const

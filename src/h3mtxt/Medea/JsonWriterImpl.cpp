@@ -189,7 +189,7 @@ namespace Medea_NS::Detail_NS
     }
     bool needs_newline = !is_inline_comment_;
 
-    for (auto part : std::views::split(comment_, '\n'))
+    for (auto part : std::views::split(comment_, std::string_view("\n")))  // [roe-patch 4/4] libstdc++12 has no views::split over a plain char
     {
       const std::string_view part_str(part.begin(), part.end());
       if (needs_newline)

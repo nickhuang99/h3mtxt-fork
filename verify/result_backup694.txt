@@ -1,0 +1,35 @@
+progress 50/694
+progress 100/694
+progress 150/694
+progress 200/694
+progress 250/694
+progress 300/694
+progress 350/694
+progress 400/694
+progress 450/694
+progress 500/694
+progress 550/694
+progress 600/694
+progress 650/694
+=== RESULT ===
+TOTAL 694
+read1_ok 682
+json1_ok 682
+write_h3m_ok 682
+read2_ok 682
+json2_ok 682
+byte_identical 682
+semantic_equal 682
+=== FORMATS ===
+format 14 682
+=== FAILURES ===
+1 parse1:Failed to read an array of bytes at offset 1634 (requested 1090519040 bytes).
+1 parse1:Failed to read an array of bytes at offset 2026 (requested 1409286144 bytes).
+1 parse1:Failed to read an array of bytes at offset 26283 (requested 3211776 bytes).
+1 parse1:Failed to read an array of bytes at offset 26291 (requested 33751040 bytes).
+1 parse1:Failed to read an array of bytes at offset 485 (requested 1224736768 bytes).
+1 parse1:Failed to read an array of bytes at offset 498714 (requested 65902 bytes).
+1 parse1:Failed to read an array of bytes at offset 989 (requested 1746957414 bytes).
+1 parse1:SwitchStatement: invalid condition value.
+3 parse1:readObject(): invalid template_idx.
+1 parse1:std::bad_alloc

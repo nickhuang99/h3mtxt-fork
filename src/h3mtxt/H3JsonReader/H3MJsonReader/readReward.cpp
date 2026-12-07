@@ -1,4 +1,5 @@
 #include <h3mtxt/H3JsonReader/H3MJsonReader/H3MJsonReader.h>
+#include <h3mtxt/Map/Utils/DependentFalse.h>
 
 #include <h3mtxt/H3JsonReader/H3JsonReaderBase/H3JsonReaderBase.h>
 #include <h3mtxt/H3JsonReader/H3JsonReaderBase/VariantJsonReader.h>
@@ -63,7 +64,7 @@ namespace h3json
     }
     else
     {
-      static_assert(false, "Invalid RewardType.");
+      static_assert(h3m::Detail_NS::kDependentFalse<T>, "Invalid RewardType.");
     }
     return details;
   }

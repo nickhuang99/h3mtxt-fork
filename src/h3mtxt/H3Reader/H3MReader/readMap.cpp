@@ -12,7 +12,12 @@ namespace h3m
     basic_info.name = readString32();
     basic_info.description = readString32();
     basic_info.difficulty = readEnum<MapDifficulty>();
-    basic_info.max_hero_level = readInt<std::uint8_t>();
+    // [roe-patch 4/4] The hero level cap is AB/SoD only; RoE writes no such byte
+    // (h3m-The-Corpus.txt: "[uint8] hero mastery level cap  #only if AB/SoD").
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      basic_info.max_hero_level = readInt<std::uint8_t>();
+    }
     return basic_info;
   }
 

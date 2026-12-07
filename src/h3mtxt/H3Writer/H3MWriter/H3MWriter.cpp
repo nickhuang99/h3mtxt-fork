@@ -13,10 +13,24 @@ namespace h3m
     H3WriterBase{ stream },
     map_format_{ map_format }
   {
-    if (map_format != MapFormat::ArmageddonsBlade &&
+    if (map_format != MapFormat::RestorationOfErathia &&
+        map_format != MapFormat::ArmageddonsBlade &&
         map_format != MapFormat::ShadowOfDeath)
     {
       throw std::invalid_argument("H3MWriter: invalid MapFormat");
+    }
+  }
+
+  // [roe-patch] Artifact identifiers are 1 byte in RoE and 2 bytes in AB/SoD.
+  void H3MWriter::writeArtifactId(ArtifactType value) const
+  {
+    if (map_format_ == MapFormat::RestorationOfErathia)
+    {
+      writeData(static_cast<std::uint8_t>(value));
+    }
+    else
+    {
+      writeData(static_cast<std::int16_t>(value));
     }
   }
 
@@ -27,7 +41,12 @@ namespace h3m
 
   void H3MWriter::writeData(const Army& value) const
   {
-    writeData(value.slots);
+    // [roe-patch] RoE creature ids are 1 byte; write each slot explicitly so
+    // the format-aware writeCreature() is used instead of the base template.
+    for (const auto& slot : value.slots)
+    {
+      writeCreature(slot);
+    }
   }
 
   void H3MWriter::writeData(const Coordinates& value) const
@@ -40,9 +59,30 @@ namespace h3m
   void H3MWriter::writeData(const HeroArtifacts& value) const
   {
     // Misc5 is ignored for MapFormat::RestorationOfErathia and MapFormat::ArmageddonsBlade.
-    writeSpan(std::span{ value.equipped.data }.first(countArtifactSlots(map_format_)));
+    // [roe-patch] Artifact slots are 1 byte in RoE (2 in AB/SoD).
+    if (map_format_ == MapFormat::RestorationOfErathia)
+    {
+      for (std::size_t i = 0; i < countArtifactSlots(map_format_); ++i)
+      {
+        writeArtifactId(value.equipped.data[i]);
+      }
+    }
+    else
+    {
+      writeSpan(std::span{ value.equipped.data }.first(countArtifactSlots(map_format_)));
+    }
     writeData(safeCastVectorSize<std::uint16_t>(value.backpack.size()));
-    writeSpan(std::span{ value.backpack });
+    if (map_format_ == MapFormat::RestorationOfErathia)
+    {
+      for (const ArtifactType artifact : value.backpack)
+      {
+        writeArtifactId(artifact);
+      }
+    }
+    else
+    {
+      writeSpan(std::span{ value.backpack });
+    }
   }
 
   void H3MWriter::writeData(const SecondarySkill& secondary_skill) const

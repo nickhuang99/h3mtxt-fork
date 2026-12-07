@@ -11,6 +11,10 @@ namespace h3m
     writeData(value.name);
     writeData(value.description);
     writeData(value.difficulty);
-    writeData(value.max_hero_level);
+    // [roe-patch 4/4] The hero level cap is AB/SoD only; RoE writes no such byte.
+    if (map_format_ != MapFormat::RestorationOfErathia)
+    {
+      writeData(value.max_hero_level);
+    }
   }
 }

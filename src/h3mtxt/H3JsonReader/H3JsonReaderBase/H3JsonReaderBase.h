@@ -51,14 +51,6 @@ namespace h3json
     out = readField<T>(value, field_name);
   }
 
-  // Full specialization for bool.
-  template<>
-  bool JsonReader2<bool>::operator()() const;
-
-  // Full specialization for std::string.
-  template<>
-  std::string JsonReader2<std::string>::operator()() const;
-
   // Partial specialization for integer types.
   template<class T>
   struct JsonReader2<T, std::enable_if_t<std::is_integral_v<T>>> : JsonReader2Base
@@ -76,6 +68,19 @@ namespace h3json
 
     T operator()() const;
   };
+
+  // [roe-patch] These two full specializations used to be declared BEFORE the partial
+  // specializations for integral/enum types above. Naming JsonReader2<bool> instantiates the
+  // PRIMARY template, so GCC then rejects the integral partial specialization as
+  // "partial specialization ... after instantiation" (MSVC is lenient). Declaring them after
+  // the partial specializations keeps the same behaviour and compiles everywhere.
+  // Full specialization for bool.
+  template<>
+  bool JsonReader2<bool>::operator()() const;
+
+  // Full specialization for std::string.
+  template<>
+  std::string JsonReader2<std::string>::operator()() const;
 
   // Partial specialization for std::array.
   template<class T, std::size_t N>

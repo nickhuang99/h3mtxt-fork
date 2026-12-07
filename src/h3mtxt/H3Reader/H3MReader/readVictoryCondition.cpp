@@ -30,7 +30,7 @@ namespace h3m
   VictoryConditionDetails<VictoryConditionType::AcquireArtifact> H3MReader::readVictoryConditionDetails() const
   {
     VictoryConditionDetails<VictoryConditionType::AcquireArtifact> details{ readSpecialVictoryConditionBase() };
-    details.artifact_type = readEnum<ArtifactType>();
+    details.artifact_type = readArtifactId();
     return details;
   }
 
@@ -38,7 +38,7 @@ namespace h3m
   VictoryConditionDetails<VictoryConditionType::AccumulateCreatures> H3MReader::readVictoryConditionDetails() const
   {
     VictoryConditionDetails<VictoryConditionType::AccumulateCreatures> details{ readSpecialVictoryConditionBase() };
-    details.creatures = readTypedQuantity<CreatureType, std::int32_t>();
+    details.creatures = readCreature<std::int32_t>();
     return details;
   }
 

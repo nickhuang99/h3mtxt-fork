@@ -1,6 +1,7 @@
 #include <h3mtxt/H3Reader/H3ReaderBase/H3ReaderBase.h>
 
 #include <istream>
+#include <sstream>
 #include <stdexcept>
 
 namespace h3m
@@ -15,17 +16,24 @@ namespace h3m
     const Traits::int_type character = stream_.get();
     if (character == Traits::eof())
     {
-      throw std::runtime_error("Unexpected end of stream.");
+      throw std::runtime_error("Unexpected end of stream at offset " + std::to_string(bytes_read_) + ".");
     }
+    ++bytes_read_;
     return static_cast<std::byte>(character);
   }
 
   void H3ReaderBase::readBytes(std::span<std::byte> data) const
   {
+    const std::streamsize before = bytes_read_;
     if (!stream_ || !stream_.read(reinterpret_cast<char*>(data.data()), data.size()))
     {
-      throw std::runtime_error("Failed to read an array of bytes.");
+      // [roe-patch debug] report the offset so a format divergence is locatable.
+      std::ostringstream oss;
+      oss << "Failed to read an array of bytes at offset " << bytes_read_
+          << " (requested " << data.size() << " bytes).";
+      throw std::runtime_error(oss.str());
     }
+    bytes_read_ = static_cast<std::uintmax_t>(before) + static_cast<std::uintmax_t>(data.size());
   }
 
   H3ReaderBase::WidestUInt H3ReaderBase::readUintImpl(std::size_t width) const
