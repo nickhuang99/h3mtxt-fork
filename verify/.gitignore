@@ -1,0 +1,4 @@
+# Built verification binaries are regenerated, never committed.
+batch_verify
+batch_verify_mine
+h3mtxt
