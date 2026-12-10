@@ -1,0 +1,6 @@
+# 可再生的重编码中间产物（pipeline.encode_doc 生成的 .h3m/.json）
+scratch/
+repro-products/
+# 完整管线复现的较大中间样本（日志与脚本已足以复现，report 有 md5 佐证）
+minimal-full-en.h3m
+minimal-name-en.h3m

@@ -1,0 +1,22 @@
+h3mtxt = /home/nick/workspace/h3m-i18n/mapgen-research/h3mtxt-src/verify/h3mtxt md5 = 4a77b5dc58bd9d33d338c6deff85716e
+targets (any byte>=0x80) = 12
+  b0 b2 ca b7 d6 ae c2 d2 -> 'An Lushan Rebellion'
+  cc c6 d0 fe d7 da -> 'Emperor Xuanzong of Tang'
+  cc c6 d0 fe d7 da -> 'Emperor Xuanzong of Tang'
+  cc c6 d0 fe d7 da -> 'Emperor Xuanzong of Tang'
+  c1 e9 ce e4 -> 'Lingwu'
+  bb d8 e6 fc -> 'Uyghur'
+  b3 a4 b0 b2 -> "Chang'an"
+  e4 fc b9 d8 -> 'Tongguan'
+  c2 e5 d1 f4 -> 'Luoyang'
+  d3 c4 d6 dd -> 'Youzhou'
+  b3 a3 c9 bd -> 'Changshan'
+  ce ba d6 dd -> 'Weizhou'
+patched doc bytes = 655110 orig doc bytes = 655019
+encode rc = 0 
+mine payload = 20839 crash payload = 20839
+PAYLOAD BYTE-IDENTICAL = True
+mine md5   = fd66142ae79197592a37a818e9c3b77b
+crash md5  = fd66142ae79197592a37a818e9c3b77b
+G1 readback rc = 0  re-encode rc = 0
+G1 encode stable (doc equal) = True

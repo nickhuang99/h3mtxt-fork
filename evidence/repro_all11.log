@@ -1,0 +1,15 @@
+h3mtxt md5 = 4a77b5dc58bd9d33d338c6deff85716e
+stem              targets    origB     crashB identical
+Gantasillusion        105    30081      32762 YES
+Kglx                  335   427236     435702 YES
+五百年后                   91   423708     429951 YES
+人在清华                  231   448103     454048 YES
+反恐大决战                  29    78649      78932 YES
+地大屠魔记                 297   252676     257935 YES
+地狱之吼(JD)              134   466355     469031 YES
+地狱之吼                  133   466049     468719 YES
+安史之乱                   12    20748      20839 YES
+特种兵训练场                 29    56248      56863 YES
+dwutuh                 87   367340     369518 YES
+
+ALL_11_BYTE_IDENTICAL = True

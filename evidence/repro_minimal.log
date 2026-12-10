@@ -1,0 +1,16 @@
+h3mtxt = /home/nick/workspace/h3m-i18n/mapgen-research/h3mtxt-src/verify/h3mtxt md5 = 4a77b5dc58bd9d33d338c6deff85716e
+name json body raw bytes = b0 b2 ca b7 d6 ae c2 d2
+name decoded text        = '安史之乱'
+name translated ascii    = 'An Lushan Rebellion' len = 19
+name escaped json bytes  = 41 6e 20 4c 75 73 68 61 6e 20 52 65 62 65 6c 6c 69 6f 6e
+patched doc bytes        = 655030 orig doc bytes = 655019
+encode rc                = 0 
+mine payload bytes       = 20759
+crash payload bytes      = 20839
+PAYLOAD BYTE-IDENTICAL   = False
+mine payload md5         = 27a19f8d893474b7a0970acc9844c359
+crash payload md5        = fd66142ae79197592a37a818e9c3b77b
+first differing payload offset = 152 mine = 0x6 crash = 0x18
+ORIG name length field   = 524288 (GBK bytes: b0 b2 ca b7 d6 ae c2 d2 = 8 bytes)
+MINE name length field   = 1245184 (ASCII bytes: 41 6e 20 4c 75 73 68 61 6e 20 52 65 62 65 6c 6c 69 6f 6e = 19 bytes)
+reproduced product readback rc = 0 
