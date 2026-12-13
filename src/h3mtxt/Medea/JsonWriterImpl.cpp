@@ -11,7 +11,7 @@ namespace Medea_NS::Detail_NS
 {
   namespace
   {
-    constexpr std::string_view getEscapeSequence(char c) noexcept
+    std::string_view getEscapeSequence(char c) noexcept
     {
       switch (c)
       {
@@ -32,6 +32,22 @@ namespace Medea_NS::Detail_NS
       case '\t':
         return "\\t";
       default:
+        // Any OTHER control character (U+0000..U+001F) must be escaped too.
+        // A raw byte below 0x20 inside a JSON string is forbidden by RFC 8259
+        // and is rejected by this project's own reader ("Control character in
+        // string", jsoncpp json_reader.cpp), so a writer that passes such a
+        // byte through verbatim emits a document this project cannot read
+        // back.  H3M maps carry NUL-padded fixed-size string fields, which is
+        // exactly how a NUL reaches this function.
+        if (static_cast<unsigned char>(c) < 0x20)
+        {
+          thread_local char escape_buf[7] = "\\u0000";
+          static constexpr char kHex[] = "0123456789abcdef";
+          const unsigned value = static_cast<unsigned char>(c);
+          escape_buf[4] = kHex[(value >> 4) & 0xF];
+          escape_buf[5] = kHex[value & 0xF];
+          return std::string_view(escape_buf, 6);
+        }
         return {};
       }
     }
