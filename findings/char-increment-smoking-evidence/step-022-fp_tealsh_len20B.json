@@ -1,0 +1,54 @@
+{
+ "step": 22,
+ "label": "fp_tealsh_len20B",
+ "test_name": "fp_tealsh_len20B.h3m",
+ "src": "/home/nick/.gopi/sessions/01a27630-82aa-7d0c-a4f9-0cb414c363bb/work/ladders/fp_tealsh/fp_tealsh_20B.h3m",
+ "src_md5": "685a9911e6c11477d07346862f34a6a2",
+ "src_bytes": 48234,
+ "ts": "2026-12-15T04:40:33+0800",
+ "elapsed_s": 54.9,
+ "prefix": "/home/nick/.wine32-h3m-gate99",
+ "display": ":99",
+ "result": "NO_CRASH",
+ "why": "",
+ "in_list": true,
+ "alive": true,
+ "log": {
+  "exists": false,
+  "size": 0,
+  "mapfile": "",
+  "address": "",
+  "read": "",
+  "mtime": null
+ },
+ "named_test": false,
+ "crash_criterion_met": false,
+ "evidence": {
+  "shots": [],
+  "menu": {
+   "hit": true,
+   "wait": 0.1,
+   "md5": "1b5687ca1893a5a6b6076215aeded4dd",
+   "size": 1451798,
+   "shot": "/tmp/v4g-X-22-menu.png"
+  },
+  "sub": {
+   "hit": true,
+   "wait": 0.1,
+   "md5": "ac65677cc7224f507d6033a521d94bb8",
+   "size": 1449997,
+   "shot": "/tmp/v4g-X-22-sub.png"
+  },
+  "list": {
+   "md5": "21729d3987568536c9b69c1fa643aed5",
+   "size": 1497452,
+   "shot": "/tmp/v4g-X-22-list.png"
+  }
+ },
+ "meta": {
+  "field_ladder": "fp_tealsh",
+  "length": 20,
+  "json_md5": "fd5bf710ba2a5c63a9810d6513199dba",
+  "enc_rc": 0
+ }
+}
