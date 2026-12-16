@@ -1,3 +1,11 @@
+> **⚠ 撤回 / RETRACTED（2026-12-14，行 01a27184-6df5-7d43-aa38-0e5da749b554）**
+>
+> 本文的「starting_hero/name >=21 字节必崩 / 20 字节硬限制」结论**已被 486 张全量实测推翻**：
+> CRASH 组 19 张该字段全部 ≤20 字节（多数 5-7），PASS 组 14 张 >20 字节（最长 85，
+> Final_Fantasy5_world1.h3m 85B 不崩 vs Freeport 5B 崩）。「加 20 字节硬限制」不是修复。
+> 崩溃根因：**未查明**。证据：`/home/nick/.gopi/sessions/01a27184-6df5-7d43-aa38-0e5da749b554/artifacts/scan-recount.txt`
+> 账本行 01a26ee2 的 briefing 已前置本撤回块（payload_revised，2026-12-14 20:01）。
+
 | # | map | field | before | bytes | after | bytes |
 |---|---|---|---|---|---|---|
 | 1 | `Freeport.h3m` | `players.teal.starting_hero.name` | `Sui Zha Long Xi Qiong` | 21 | `Sui Zha Long` | 12 |
