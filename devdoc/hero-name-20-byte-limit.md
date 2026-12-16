@@ -4,6 +4,47 @@
 
 **Task** `01a26ee2-d6ab-790e-8838-384e96df21a8` · measured 2026-12-13 on nick-sager.
 
+> **2026-12-17 UPDATE — the enforced limit is now `<= 19` bytes (`NAME_MAX_BYTES = 19`).**
+>
+> Task `01a27cad-7874-744c-b41c-3281c1bb8864`. The 12-13 reading below
+> (`<= 20` loads, 21 crashes) was a **single-map** measurement (Freeport alone).
+> Engine bisection on 2026-12-17 (isolated prefix `.wine32-h3m-gate97` +
+> Xvfb `:97`, never touching the operator's `.wine32` / `:0`) found a **second
+> trigger condition** and tightened the safe boundary by one byte:
+>
+> - **Paired-map condition (12-17, 322d8f8a / b54886f1 / b662d2a2):** a map whose
+>   `players/<color>/starting_hero/name` is **exactly 20 bytes**
+>   (`Mage of the Mountain`, `Shu Dan Qi Sheng Hui`, `Master of the Forest`)
+>   loads **NO_CRASH alone** (6/6) but **CRASHES** (3/3, `0x0045D61D`, log names
+>   the map) when a partner translation map (`2e7c806a5b69449a9c735b01978f4b01-en.h3m`, Purge) is on
+>   the SINGLE SCENARIO list. Field bisection (48 changed text fields) converged
+>   on the single field `players/blue/starting_hero/name` (idx 4).
+>   Length ladder `'A'*N`: 8 / 12 / 16 / 19 -> NO_CRASH; **20 -> CRASH**;
+>   21 -> CRASH. Content-independent (`'A'*20`, digits, trailing space all crash;
+>   an 8-byte value does not). 11/11 crash maps that had passed the old `<= 20`
+>   guard carried a `starting_hero.name` of exactly 20 bytes.
+> - **Single-map condition (12-13 / 12-14, Freeport alone):** re-tested 12-17 on
+>   the Freeport `translated.h3m` ladder: 19 -> NO_CRASH, **20 -> NO_CRASH**,
+>   21 -> CRASH (`0x0045D613`). Unchanged.
+>
+> **Can the two conditions be unified? Not from the evidence so far.** They are
+> both real, measured, and differ in the partner presence and the crash signature/
+> boundary. What IS unified is the *guard*: the strictest boundary that is safe
+> under BOTH conditions is **`<= 19` bytes** — so `name_length_guard.py` now sets
+> `NAME_MAX_BYTES = 19`, `NAME_TERMINATOR_BYTES = 0` (the 20-byte buffer holds the
+> NUL terminator). The exact "20 bytes, single map alone" case remains an OPEN
+> question (it did not crash on Freeport; whether another single-map partner
+> could make 20 crash is unmeasured) — the guard refuses it as the conservative
+> side, not as a claim that 20 alone always crashes. Recommended policy:
+> **enforce `<= 19` for `starting_hero.name` everywhere**, report `heroes[]` /
+> `custom_heroes[]` only (unchanged), and re-run the paired-map gate on any map
+> 19 bytes or shorter if a crash still occurs.
+>
+> Evidence: `/home/nick/workspace/h3m-i18n/crash-bisect-20261217/REPORT.md` and
+> `bis/` (55 variants + orig/tr JSON). Regression test:
+> `translated-508-v2/pipeline/test_name_length_guard.py` covers
+> 19 pass / 20 refuse / 21 refuse.
+
 ## The finding, in one paragraph
 
 The HoMM3 **HD** engine copies a map's hero name into a **20-byte fixed buffer**.
@@ -30,7 +71,8 @@ Raw evidence: `$HOME/.gopi/sessions/01a26ee2-d6ab-790e-8838-384e96df21a8/evidenc
 
 ## Is the 20 inclusive of a NUL terminator? — measured, and the answer is nuanced
 
-**The payload boundary is `<= 20`, not `<= 19`.** One PASS map
+**SUPERSEDED 2026-12-17: the enforced payload boundary is `<= 19` — see the update
+block at the top.** The 12-13 text below records the earlier single-map reading. One PASS map
 (`1937-1945.h3m`) carries a `starting_hero.name` of exactly **20** bytes and loads
 into the scenario list; no PASS map reaches 21.
 
@@ -45,11 +87,10 @@ into the scenario list; no PASS map reaches 21.
 
 So the honest statement is: **length ≥21 is sufficient to explain the
 `0x0045D613` family, and 20 bytes is a payload limit that loads.** The gate
-therefore uses `<= 20` and leaves the other crash families to their own causes;
-it does not claim to make a 20-byte name safe against every failure path.
-
-`NAME_TERMINATOR_BYTES` exists so a caller can tighten to 19 without editing code
-(`H3M_NAME_TERMINATOR_BYTES=1`), and the default is 0 on this measurement.
+therefore used `<= 20` until 2026-12-17, when the paired-map condition above
+showed a 20-byte payload crashing and the enforced limit became `<= 19`
+(`NAME_MAX_BYTES = 19`); it does not claim to make a 19-byte name safe against
+every failure path.
 
 ## The unit is BYTES
 

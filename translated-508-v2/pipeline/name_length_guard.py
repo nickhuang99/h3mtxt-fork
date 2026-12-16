@@ -1,15 +1,31 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""name_length_guard.py -- the 20-BYTE hard limit on hero-name fields.
+"""name_length_guard.py -- the 19-BYTE hard limit on hero-name fields.
 
 WHY THIS EXISTS (measured, not assumed)
 ---------------------------------------
-The HoMM3 **HD** engine copies a map's hero names -- `players.*.starting_hero.name`,
-`players.*.heroes[].name`, `players.*.custom_heroes[].name` -- into a **20-byte
-fixed buffer**.  A name of 21 bytes or more makes the engine read past the end of
-that buffer and crash at `0x0045D613` (read of an address built out of the string
-body itself: the `Kesh` / `hao ` fragments in the crash registers are 4-byte chunks
+The HoMM3 **HD** engine copies a map's hero name (`players.*.starting_hero.name`)
+into a **20-byte fixed buffer** that must hold the NUL terminator, so the usable
+payload is **19 bytes** and a name of **20 bytes or more** overruns it and crashes
+at `0x0045D613` / `0x0045D61D` (read of an address built out of the string body
+itself: the `Kesh` / `hao ` fragments in the crash registers are 4-byte chunks
 of the translated hero name "Lieutenant General Zhao Keshi").
+
+TWO MEASURED TRIGGER CONDITIONS -- WHY THE LIMIT IS 19, NOT 20
+-------------------------------------------------------------
+The 12-13 measurement said "21+ crashes, 20 loads" (single-map Freeport ladder,
+one map alone on the SINGLE SCENARIO list).  The 12-17 engine bisection (isolated
+prefix, Xvfb :97) found a second condition: a map whose `starting_hero.name` is
+exactly 20 bytes (`Mage of the Mountain`, `Shu Dan Qi Sheng Hui`, `Master of the
+Forest`) NO_CRASH alone, but CRASHES when a partner translation map (Purge,
+2e7c806a) is present on the list; the length ladder 8/12/16/19 -> NO_CRASH,
+20 -> CRASH, 21 -> CRASH; content-independent.  Re-testing Freeport alone gave
+19/20 -> NO_CRASH, 21 -> CRASH.  Both conditions are real and NOT unified by the
+evidence to date: the single-map (Freeport) type crashes at 21, the paired
+(12-17 An-island) type crashes at 20.  The strictest boundary that is SAFE under
+BOTH conditions is **<= 19 bytes**; the guard therefore enforces 19 and the
+status of the exact "20 bytes single-map" case is recorded in
+devdoc/hero-name-20-byte-limit.md as an open question, not a claim of safety.
 
 The unit is BYTES, not characters.  A CJK character is 2 bytes in GBK (and 3 in
 UTF-8); a CP1251 Russian letter is 1 byte.  So `len(s)` in Python is the WRONG
@@ -17,7 +33,7 @@ instrument for a non-ASCII string -- this module measures `len(encoded bytes)`.
 
 WHAT IS FORBIDDEN (two fake fixes this module exists to prevent)
 ---------------------------------------------------------------
-A. TRUNCATION.  Cutting a name to 20 bytes yields half a word ("Dragon's La")
+A. TRUNCATION.  Cutting a name to 19 bytes yields half a word ("Dragon's La")
    and, worse, cutting a UTF-8 multi-byte sequence mid-character produces an
    illegal byte sequence -- a second crash source.  A too-long name is REFUSED
    and must be RE-TRANSLATED under the length budget, never sliced.
@@ -43,16 +59,19 @@ sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'census'))
 import catalog as CAT            # the byte-level JSONC scanner (string spans)
 
 # ---------------------------------------------------------------- the limit
-# The HD engine's buffer is 20 bytes.  Whether that 20 INCLUDES a NUL terminator
-# is measured, not guessed -- see devdoc/hero-name-20-byte-limit.md.  The
-# measured answer on the delivered corpus is that every PASS map's longest hero
-# name is 20 bytes, i.e. a 20-byte name loads and a 21-byte name crashes, so the
-# boundary is `<= 20` for the payload.  `NAME_TERMINATOR_BYTES` documents the
-# conservative alternative (19) so a caller can tighten without editing code.
-NAME_MAX_BYTES = int(os.environ.get('H3M_NAME_MAX_BYTES') or 20)
+# The HD engine's buffer is 20 bytes INCLUDING the NUL terminator, so the payload
+# boundary is `<= 19` bytes (measured 2026-12-17, isolated prefix .wine32-h3m-
+# gate97: 8/12/16/19 bytes -> NO_CRASH, 20 -> CRASH, 21 -> CRASH; 11/11 crash
+# maps that passed the old <=20 guard carried a starting_hero.name of exactly
+# 20 bytes).  The earlier `<= 20` reading (12-13 single-map Freeport ladder: 21
+# crashes, 20 loads) is the SECOND, weaker trigger condition (Freeport single-map
+# type crashes at 21; paired-map type crashes at 20) -- the two are not unified
+# yet, so the guard takes the strict bound both conditions satisfy and the
+# devdoc (devdoc/hero-name-20-byte-limit.md) records both lines of evidence.
+NAME_MAX_BYTES = int(os.environ.get('H3M_NAME_MAX_BYTES') or 19)
 NAME_TERMINATOR_BYTES = int(os.environ.get('H3M_NAME_TERMINATOR_BYTES') or 0)
 
-# The containers that reach the engine's 20-byte fixed buffer.
+# The containers that reach the engine's 20-byte fixed buffer (19 usable bytes).
 #
 # MEASURED (evidence/container-vs-verdict.tsv, 507 delivered maps cross-tabbed
 # against manifest.tsv's own `game_verified` verdict, which was produced by
@@ -68,7 +87,7 @@ NAME_TERMINATOR_BYTES = int(os.environ.get('H3M_NAME_TERMINATOR_BYTES') or 0)
 # `starting_hero.name` is the ONE container with a one-directional discriminator:
 # NO PASS map reaches 21 bytes, and 16 of the 22 CRASH maps do.  The other two
 # containers carry 36- and 41-byte values in maps that load perfectly, so the
-# 20-byte buffer does NOT back them: enforcing there would refuse 21 delivered
+# fixed buffer does NOT back them: enforcing there would refuse 21 delivered
 # maps that the engine demonstrably accepts, which is a rule nobody could obey.
 # They are therefore reported, never enforced -- see HERO_NAME_FREE_PARENTS.
 HERO_NAME_PARENTS = ('starting_hero',)

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Regression test for the 20-byte hero-name limit (Rule: every fix ships a
-minimal repro).
+"""Regression test for the 19-byte hero-name payload limit (Rule: every fix
+ships a minimal repro).
 
-RED -> GREEN is the shape: `test_21_byte_name_is_refused` FAILS without the gate
-(the writeback path would have accepted the value) and PASSES with it, and
-`test_20_byte_name_passes` pins the boundary one byte below so a gate that
-refuses everything cannot pass this file.
+The HD engine's 20-byte fixed buffer holds the NUL terminator, so the usable
+payload is 19 bytes (measured 2026-12-17: 19 -> NO_CRASH, 20 -> CRASH, 21 ->
+CRASH; 11/11 crash maps carried a 20-byte starting_hero.name).  This file pins
+all three points: 19 passes, 20 refused, 21 refused.
 
 Run:  python3 -m pytest test_name_length_guard.py -q      (or: python3 test_name_length_guard.py)
 """
@@ -51,11 +51,24 @@ class NameLengthGate(unittest.TestCase):
         self.assertIn('Freeport.h3m', ctx.exception.render())
         self.assertIn('players.red.starting_hero.name', ctx.exception.render())
 
-    # ---- GREEN: one byte below the boundary must pass ---------------------
-    def test_20_byte_name_passes(self):
-        value = 'X' * 20
+    # ---- GREEN: the boundary byte (19) must pass -------------------------
+    def test_19_byte_name_passes(self):
+        value = 'X' * 19
+        self.assertEqual(len(value.encode('ascii')), 19)
         self.assertEqual(G.check_document(doc(value), 'ok.h3m'), [])
         G.enforce(doc(value), 'ok.h3m')          # must not raise
+
+    # ---- the 20-byte name MUST be refused (second trigger condition) -----
+    def test_20_byte_name_is_refused(self):
+        """Exactly 20 bytes: the 12-17 paired-map crash value; MUST refuse."""
+        for value in ('Mage of the Mountain', 'Shu Dan Qi Sheng Hui',
+                      'Master of the Forest', 'X' * 20):
+            self.assertEqual(len(value.encode('ascii')), 20)
+            bad = G.check_document(doc(value), 'pair.h3m')
+            self.assertEqual(len(bad), 1, value)
+            self.assertEqual(bad[0]['bytes'], 20)
+            with self.assertRaises(G.NameTooLong, msg=value):
+                G.enforce(doc(value), 'pair.h3m')
 
     # ---- the unit is BYTES, not characters -------------------------------
     def test_multibyte_name_is_measured_in_bytes(self):
@@ -119,10 +132,10 @@ class NameLengthGate(unittest.TestCase):
         self.assertEqual(got[0]['scope'], 'enforced')
         self.assertIn('starting_hero', got[0]['field'])
 
-    # ---- the boundary is <= 20, and the message says what to DO ----------
+    # ---- the boundary is <= 19, and the message says what to DO ----------
     def test_refusal_text_names_the_remedy(self):
         with self.assertRaises(G.NameTooLong) as ctx:
-            G.enforce(doc('Y' * 21), 'm.h3m')
+            G.enforce(doc('Y' * 20), 'm.h3m')
         text = ctx.exception.render()
         self.assertIn('RE-TRANSLATED', text)
         self.assertIn('truncating', text)

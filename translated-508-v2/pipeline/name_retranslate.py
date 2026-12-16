@@ -4,8 +4,9 @@
 
 WHY NOT TRUNCATE
 ----------------
-The HD engine's hero-name buffer is 20 bytes.  Cutting "Imperial Japanese
-Expeditionary Force" to 20 bytes gives "Imperial Japanese Ex" -- half a word --
+The HD engine's hero-name buffer is 20 bytes INCLUDING the NUL terminator, so
+the usable payload is 19 bytes (measured 2026-12-17).  Cutting "Imperial Japanese
+Expeditionary Force" to 19 bytes gives "Imperial Japanese Ex" -- half a word --
 and for a CJK source a mid-character slice yields an illegal byte sequence, a
 second crash source.  So an over-long name is RE-DERIVED from the source under a
 byte budget: the translator is told the budget, and a rendering that does not fit
@@ -34,7 +35,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'census'))
-import name_length_guard as G          # the ONE 20-byte criterion
+import name_length_guard as G          # the ONE 19-byte payload criterion
 import catalog as CAT                  # the one byte-level JSONC scanner
 
 SETTINGS = '/home/nick/.gopi/settings.json'

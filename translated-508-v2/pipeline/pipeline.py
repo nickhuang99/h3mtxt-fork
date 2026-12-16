@@ -67,7 +67,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CENSUS_DIR = os.path.join(os.path.dirname(HERE), 'census')
 sys.path.insert(0, CENSUS_DIR)
 import catalog as CAT            # byte-level JSONC scanner (census_v9 criterion)
-import name_length_guard as NLG  # the 20-byte hero-name limit (HD engine buffer)
+import name_length_guard as NLG  # the 19-byte hero-name payload limit (HD engine 20-byte buffer incl. NUL)
 
 GROUND = os.path.dirname(os.path.dirname(HERE))
 MAPS = os.path.join(GROUND, 'maps')
@@ -120,10 +120,11 @@ SYS_PROMPT = (
     "5. Keep the output compact: aim for at most ~1.6x the input length so a "
     "long Chinese sentence does not become an essay.\n"
     "6. HERO NAMES ARE BYTE-LIMITED. The HD engine copies a player's "
-    "starting-hero name into a 20-byte buffer; 21 bytes or more crashes it. "
-    "ASCII is 1 byte per character, so a hero name must be at most 20 "
+    "starting-hero name into a 20-byte buffer that includes the NUL terminator, "
+    "so the usable payload is 19 bytes; 20 bytes or more crashes it. "
+    "ASCII is 1 byte per character, so a hero name must be at most 19 "
     "characters, spelled with COMPLETE words (abbreviate: Lt. Gen., Cmdr., "
-    "St.; drop filler). Never answer a name longer than 20 characters and "
+    "St.; drop filler). Never answer a name longer than 19 characters and "
     "never clip a word mid-way -- the pipeline REFUSES such a map instead of "
     "writing it."
 )
@@ -875,11 +876,12 @@ def process_one(name, md5_expect, translator, log, no_translate=False):
         # writer proves instead of one every downstream reader re-checks.
         rec['verdict'] = 'NAME_NOT_ASCII %r' % tag
         return rec
-    # THE 20-BYTE HERO-NAME GATE.  It runs on the document ABOUT TO BE ENCODED,
+    # THE 19-BYTE HERO-NAME GATE.  It runs on the document ABOUT TO BE ENCODED,
     # before any byte reaches disk: the HD engine copies `starting_hero.name`
-    # into a 20-byte fixed buffer, and a 21st byte makes it read past the end and
-    # crash at 0x0045D613 (measured: 0 of 485 PASS maps carry a name of 21+; 16 of
-    # 22 CRASH-ISOLATED maps do).  A refusal names the map and the field and
+    # into a 20-byte fixed buffer that holds the NUL terminator, so a 20-byte
+    # payload overruns it and crashes at 0x0045D613 / 0x0045D61D (measured
+    # 2026-12-17: 19 -> NO_CRASH, 20 -> CRASH, 21 -> CRASH; 11/11 crash maps had
+    # exactly 20 bytes).  A refusal names the map and the field and
     # writes NOTHING -- truncating the name or dropping the map is not a fix, so
     # the remedy the refusal prints is a constrained re-translation.
     try:
