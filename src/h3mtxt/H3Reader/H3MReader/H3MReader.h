@@ -10,6 +10,7 @@
 #include <h3mtxt/Map/Constants/VictoryConditionType.h>
 
 #include <cstddef>
+#include <type_traits>
 
 namespace h3m
 {
@@ -148,7 +149,7 @@ namespace h3m
   template<ObjectPropertiesType T>
   ObjectProperties<T> H3MReader::readObjectProperties() const
   {
-    static_assert(false, "Invalid ObjectPropertiesType.");
+    static_assert(!std::is_same_v<T, T>, "Invalid ObjectPropertiesType.");
     return {};
   }
 
@@ -201,7 +202,7 @@ namespace h3m
   template<QuestType T>
   QuestDetails<T> H3MReader::readQuestDetails() const
   {
-    static_assert(false, "Invalid QuestType.");
+    static_assert(!std::is_same_v<T, T>, "Invalid QuestType.");
     return {};
   }
 
@@ -228,7 +229,7 @@ namespace h3m
   template<RewardType T>
   RewardDetails<T> H3MReader::readRewardDetails() const
   {
-    static_assert(false, "Invalid RewardType.");
+    static_assert(!std::is_same_v<T, T>, "Invalid RewardType.");
     return {};
   }
 

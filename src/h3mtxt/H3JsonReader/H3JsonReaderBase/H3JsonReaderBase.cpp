@@ -49,7 +49,9 @@ namespace h3json
     return getJsonField(value_, field_name);
   }
 
-  template<>
+  // NOTE: these two are whole-class specializations, so their members are ordinary
+  // (non-template) member functions -- the `template<>` prefix the upstream code used is
+  // only valid when JsonReader2<bool> is merely an explicit member specialization.
   bool JsonReader2<bool>::operator()() const
   {
     if (!value().isBool())
@@ -59,7 +61,6 @@ namespace h3json
     return value().asBool();
   }
 
-  template<>
   std::string JsonReader2<std::string>::operator()() const
   {
     if (!value().isString())

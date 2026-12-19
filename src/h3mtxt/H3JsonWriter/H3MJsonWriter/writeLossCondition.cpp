@@ -1,4 +1,5 @@
 #include <h3mtxt/H3JsonWriter/H3MJsonWriter/H3MJsonWriter.h>
+#include <h3mtxt/Map/Utils/DependentFalse.h>
 
 #include <h3mtxt/H3JsonWriter/H3MJsonWriter/DateUtils.h>
 #include <h3mtxt/H3JsonWriter/H3MJsonWriter/Utils.h>
@@ -44,7 +45,7 @@ namespace Medea_NS
     }
     else
     {
-      static_assert(false, "Invalid LossConditionType.");
+      static_assert(h3m::Detail_NS::kDependentFalse<T>, "Invalid LossConditionType.");
     }
   }
 
