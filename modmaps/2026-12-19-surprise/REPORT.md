@@ -101,3 +101,35 @@ rumors: 3 条（"The old war" / "Stipends of the alliance" / "The guarded boxes"
 - 脚本: `modmaps/2026-12-19-surprise/scripts/build_mod.py`、`scripts/gate_mod.py`
 - 报告 JSON: `modmaps/2026-12-19-surprise/build-report-surprise.json`、`gate-result-surprise.json`
 - 截图/log: `modmaps/2026-12-19-surprise/gate-shots/`
+
+## Completed
+
+- 3 张 XL 经典地图「意外之喜」改图完成并提交（`aa9d250`）：每张 +6 guardian Pandora、+8 奖励 EVENT、+6 SIGN、+3 timed_events、+3 rumors，旧 objects 前缀逐项不变。
+- 修复 clone 通道交付 build 门被挡的问题（commit `9012529`）：
+  - 根因：delivery 的声明 build 命令是 `cmake -S . -B build-native && cmake --build build-native --target h3mtxt`，host 是 `/usr/bin/cmake` 3.22.1 / g++ 12.3；ground 的 master 与 `origin/master`（`9079975`）一致，其 `CMakeLists.txt:1` 为 `cmake_minimum_required(VERSION 4.0)`，且缺 GCC 12/13 兼容补丁（`static_assert(false)` 非依赖型、成员 `consteval` 先用后定义、成员特化顺序）。
+  - 修法：把 fork 既有 GCC-13 提交 `4267fe2` + `69694f7` 的源码补丁原样应用到 ground 并提交（CMake 4.0→3.22；`ObjectPropertiesVariant.h` 移到命名空间级 `consteval`；`H3JsonReaderBase.h/.cpp`、`H3MJsonReader.h`、`H3MReader.h` 顺序/依赖断言；12 个 reader/writer 文件用新增的 `Map/Utils/DependentFalse.h`；并带入 `tools/edit_map.py`、`tests/native_roundtrip.sh`、`.gitignore`）。
+  - ground 工作树中 `src/h3mtxt/thirdparty/{jsoncpp,zlib,zstr}` 已从 fork 工作树补齐（gitlink 路径，不提交内容）。
+  - 验证：在 ground 实测 `cmake -S . -B build-native` 配置成功、`cmake --build build-native --target h3mtxt -j8` exit=0，产出 `build-native/src/h3mtxt/h3mtxt`（5297424 bytes）。
+
+## Files
+
+- `modmaps/2026-12-19-surprise/Avalon-The-Holy-Grail-surprise.h3m`
+- `modmaps/2026-12-19-surprise/Battles-of-Arcana-surprise.h3m`
+- `modmaps/2026-12-19-surprise/The-Lost-Treasure-surprise.h3m`
+- `modmaps/2026-12-19-surprise/REPORT.md`、`build-report-surprise.json`、`gate-result-surprise.json`
+- `modmaps/2026-12-19-surprise/scripts/build_mod.py`、`scripts/gate_mod.py`
+- `modmaps/2026-12-19-surprise/gate-shots/`（列表与 BEGIN 截图、gwine/gate log）
+- 构建修复（commit `9012529`）：`CMakeLists.txt`、`src/h3mtxt/Map/ObjectPropertiesVariant.h`、`src/h3mtxt/Map/Utils/DependentFalse.h`、`src/h3mtxt/H3JsonReader/...`（H3JsonReaderBase.h/.cpp、H3MJsonReader.h、readStartingBonus.cpp、readStartingOptions.cpp、readLossCondition.cpp、readQuest.cpp、readReward.cpp、readVictoryCondition.cpp）、`src/h3mtxt/H3JsonWriter/...`（writeStartingBonus.cpp、writeStartingOptions.cpp、writeLossCondition.cpp、writeQuest.cpp、writeReward.cpp、writeVictoryCondition.cpp）、`src/h3mtxt/H3Reader/H3MReader/H3MReader.h`、`src/h3mtxt/Medea/JsonWriterImpl.h`、`.gitignore`、`tools/edit_map.py`、`tools/README.md`、`tests/native_roundtrip.sh`
+
+## Verification
+
+- 3 张图 h3mtxt 回读 rc=0、往返 payload md5 一致 ×3；旧 objects 前缀 JSON 全等 ×3；main_town ±1 撞位 0。
+- 私有门控（`:91` + `/home/nick/.wine32-h3m-gate91`）：3 张图列表段无 crash、BEGIN 进图不崩、进程存活；正控崩溃复现；收尾已清 maps、wineserver -k。
+- 构建门实测（ground `/home/nick/workspace/01a28c8e-201c-7873-bf49-69047e21e586`，CMake 3.22.1 + g++ 12.3.0）：`cmake -S . -B build-native` → Configuring done / Generating done；`cmake --build build-native --target h3mtxt -j8` → exit 0；`build-native/src/h3mtxt/h3mtxt` 生成（5297424 bytes）。
+- `git status --porcelain` 干净（build-native 已 gitignore）。
+
+## Not Done
+
+- 未在游戏内实玩验证 Pandora 盒守卫战斗/奖励数值与 EVENT 触发效果（只证明列表与 BEGIN 进图不崩）。
+- thirdparty 子模块内容未提交进仓库（仍是 gitlink）；ground 工作树磁盘上已补齐，若交付换到不含这些内容的目录，build 仍需先补齐子模块。
+- `tests/thirdparty/Catch2`、`examples/Minimap/src/thirdparty/lodepng` 未初始化（build 门只构建 `h3mtxt` 目标，不需要它们）。
