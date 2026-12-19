@@ -1,0 +1,53 @@
+{
+ "display": ":91",
+ "prefix": "/home/nick/.wine32-h3m-gate91",
+ "ts": "2026-12-19 12:34:33",
+ "ctrl": {
+  "label": "ctrl",
+  "wid": "12582913",
+  "list_crash": {
+   "size": 9373,
+   "mapfile": "Map file = NEW_heroesportal_xied.h3m"
+  },
+  "list_alive": true
+ },
+ "maps": {
+  "Avalon-The-Holy-Grail-surprise.h3m": {
+   "label": "Avalon-The-Holy-Grail-surprise",
+   "wid": "12582913",
+   "list_crash": null,
+   "list_alive": true,
+   "begin_crash": null,
+   "begin_alive": true,
+   "begin2_crash": null,
+   "begin2_alive": true
+  },
+  "Battles-of-Arcana-surprise.h3m": {
+   "label": "Battles-of-Arcana-surprise",
+   "wid": "12582913",
+   "list_crash": null,
+   "list_alive": true,
+   "begin_crash": null,
+   "begin_alive": true,
+   "begin2_crash": null,
+   "begin2_alive": true
+  },
+  "The-Lost-Treasure-surprise.h3m": {
+   "label": "The-Lost-Treasure-surprise",
+   "wid": "12582913",
+   "list_crash": null,
+   "list_alive": true,
+   "begin_crash": null,
+   "begin_alive": true,
+   "begin2_crash": null,
+   "begin2_alive": true
+  }
+ },
+ "ctrl_ok": true,
+ "no_crash": {
+  "Avalon-The-Holy-Grail-surprise.h3m": true,
+  "Battles-of-Arcana-surprise.h3m": true,
+  "The-Lost-Treasure-surprise.h3m": true
+ },
+ "all_ok": true
+}

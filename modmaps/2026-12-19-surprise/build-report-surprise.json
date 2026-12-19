@@ -1,0 +1,1342 @@
+{
+ "method": "happy-surprises transplant (build_mod.py, adapted from feature-transplant/build_trans.py)",
+ "h3mtxt_md5": "4a77b5dc58bd9d33d338c6deff85716e",
+ "builds": [
+  {
+   "file": "Avalon-The-Holy-Grail-surprise.h3m",
+   "out_path": "/home/nick/.gopi/sessions/01a28c8e-201c-7873-bf49-69047e21e586/artifacts/modmaps/Avalon-The-Holy-Grail-surprise.h3m",
+   "md5": "165b32897fab8448556668d5fc113e81",
+   "bytes": 78005,
+   "title": "Avalon - The Holy Grail (Surprise edition)",
+   "base": "Avalon - The Holy Grail.h3m",
+   "base_md5": "37382ffc314e66e7ab5c125cf2746bc4",
+   "h3mtxt_md5": "4a77b5dc58bd9d33d338c6deff85716e",
+   "counts": {
+    "objects": 3448,
+    "old_objects": 3428,
+    "pandora_class6": 6,
+    "event_class26": 14,
+    "sign_class91": 8,
+    "timed_events": 5,
+    "rumors": 4
+   },
+   "added_counts": {
+    "pandora": 6,
+    "event": 8,
+    "sign": 6,
+    "timed_events": 3,
+    "rumors": 3
+   },
+   "checks": {
+    "ok": true,
+    "roundtrip_md5_identical": true,
+    "old_objects_prefix_unchanged": true,
+    "main_town_collisions": []
+   },
+   "base_counts": {
+    "pandora_class6": 0,
+    "event_class26": 6,
+    "sign_class91": 2,
+    "timed_events": 2,
+    "rumors": 1
+   },
+   "delta": {
+    "pandora": 6,
+    "event": 8,
+    "sign": 6,
+    "timed_events": 3,
+    "rumors": 3
+   },
+   "added": {
+    "pandora": [
+     {
+      "coord": [
+       125,
+       24,
+       0
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        41,
+        5
+       ],
+       [
+        27,
+        6
+       ],
+       [
+        41,
+        5
+       ]
+      ],
+      "artifact": [
+       36
+      ],
+      "creature": [
+       112,
+       12
+      ]
+     },
+     {
+      "coord": [
+       45,
+       62,
+       0
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        9,
+        5
+       ],
+       [
+        37,
+        5
+       ],
+       [
+        51,
+        5
+       ]
+      ],
+      "artifact": [
+       98
+      ],
+      "creature": [
+       41,
+       8
+      ]
+     },
+     {
+      "coord": [
+       54,
+       62,
+       0
+      ],
+      "exp": 6000,
+      "gold": 3000,
+      "guard": [
+       [
+        25,
+        5
+       ],
+       [
+        25,
+        3
+       ]
+      ],
+      "artifact": [],
+      "creature": [
+       114,
+       10
+      ]
+     },
+     {
+      "coord": [
+       47,
+       66,
+       0
+      ],
+      "exp": 12000,
+      "gold": 6000,
+      "guard": [
+       [
+        79,
+        5
+       ],
+       [
+        65,
+        5
+       ]
+      ],
+      "artifact": [
+       123
+      ],
+      "creature": [
+       79,
+       6
+      ]
+     },
+     {
+      "coord": [
+       66,
+       72,
+       0
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        93,
+        5
+       ],
+       [
+        103,
+        5
+       ]
+      ],
+      "artifact": [],
+      "creature": [
+       95,
+       8
+      ]
+     },
+     {
+      "coord": [
+       47,
+       73,
+       0
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        37,
+        4
+       ],
+       [
+        51,
+        4
+       ]
+      ],
+      "artifact": [
+       36
+      ],
+      "creature": [
+       37,
+       8
+      ]
+     }
+    ],
+    "event": [
+     {
+      "coord": [
+       62,
+       75,
+       0
+      ],
+      "name": "Roadside offer",
+      "gold": 1500,
+      "exp": 0,
+      "res": {
+       "gold": 1500
+      },
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       55,
+       76,
+       0
+      ],
+      "name": "Old battlefield",
+      "gold": 500,
+      "exp": 0,
+      "res": {
+       "ore": 5,
+       "wood": 5,
+       "gold": 500
+      },
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       56,
+       89,
+       0
+      ],
+      "name": "Mercenaries' bargain",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [],
+      "spells": [],
+      "creatures": [
+       [
+        112,
+        6
+       ]
+      ]
+     },
+     {
+      "coord": [
+       69,
+       100,
+       0
+      ],
+      "name": "Scroll of the watchtower",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [],
+      "spells": [
+       41
+      ],
+      "creatures": []
+     },
+     {
+      "coord": [
+       56,
+       103,
+       0
+      ],
+      "name": "Tactician's lesson",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [
+       {
+        "type": 7,
+        "level": 2
+       }
+      ],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       38,
+       105,
+       0
+      ],
+      "name": "Hidden shrine",
+      "gold": 0,
+      "exp": 4000,
+      "res": {},
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       57,
+       114,
+       0
+      ],
+      "name": "Grail's echo",
+      "gold": 2000,
+      "exp": 2000,
+      "res": {
+       "gold": 2000
+      },
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       70,
+       115,
+       0
+      ],
+      "name": "Pilgrim's blessing",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [],
+      "spells": [],
+      "creatures": [
+       [
+        27,
+        4
+       ]
+      ]
+     }
+    ],
+    "sign": [
+     {
+      "coord": [
+       36,
+       116,
+       0
+      ],
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
+     },
+     {
+      "coord": [
+       60,
+       120,
+       0
+      ],
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
+     },
+     {
+      "coord": [
+       73,
+       121,
+       0
+      ],
+      "msg": "Avalon The Holy Grail: the road forks toward the arcane towers. Scout before you commit."
+     },
+     {
+      "coord": [
+       109,
+       122,
+       0
+      ],
+      "msg": "The underground can be reached through the gates. Do not go alone."
+     },
+     {
+      "coord": [
+       57,
+       123,
+       0
+      ],
+      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+     },
+     {
+      "coord": [
+       53,
+       126,
+       0
+      ],
+      "msg": "Every road leads somewhere: some to treasure, some to a fight. Pick wisely."
+     }
+    ],
+    "timed_events": [
+     {
+      "name": "Alliance stipend I",
+      "gold": 500,
+      "day": 6,
+      "repeat": 7
+     },
+     {
+      "name": "Alliance stipend II",
+      "gold": 500,
+      "day": 13,
+      "repeat": 7
+     },
+     {
+      "name": "War chest",
+      "gold": 2000,
+      "day": 27,
+      "repeat": 0
+     }
+    ],
+    "rumors": 3
+   },
+   "players_human": [
+    "blue",
+    "green",
+    "orange",
+    "pink",
+    "purple",
+    "red",
+    "tan",
+    "teal"
+   ],
+   "main_towns": {
+    "red": {
+     "x": 78,
+     "y": 117,
+     "z": 0
+    },
+    "blue": {
+     "x": 133,
+     "y": 24,
+     "z": 0
+    },
+    "tan": {
+     "x": 114,
+     "y": 107,
+     "z": 0
+    },
+    "green": {
+     "x": 82,
+     "y": 141,
+     "z": 0
+    },
+    "orange": {
+     "x": 9,
+     "y": 112,
+     "z": 0
+    },
+    "purple": {
+     "x": 29,
+     "y": 78,
+     "z": 0
+    },
+    "teal": {
+     "x": 61,
+     "y": 47,
+     "z": 0
+    },
+    "pink": {
+     "x": 59,
+     "y": 5,
+     "z": 1
+    }
+   }
+  },
+  {
+   "file": "Battles-of-Arcana-surprise.h3m",
+   "out_path": "/home/nick/.gopi/sessions/01a28c8e-201c-7873-bf49-69047e21e586/artifacts/modmaps/Battles-of-Arcana-surprise.h3m",
+   "md5": "02ca3a6bd902fb355ff3e8206bfc0fee",
+   "bytes": 65977,
+   "title": "Battles of Arcana (Surprise edition)",
+   "base": "Battles of Arcana.h3m",
+   "base_md5": "b66d77f2d250354190f42e88e398676c",
+   "h3mtxt_md5": "4a77b5dc58bd9d33d338c6deff85716e",
+   "counts": {
+    "objects": 3585,
+    "old_objects": 3565,
+    "pandora_class6": 6,
+    "event_class26": 23,
+    "sign_class91": 8,
+    "timed_events": 7,
+    "rumors": 6
+   },
+   "added_counts": {
+    "pandora": 6,
+    "event": 8,
+    "sign": 6,
+    "timed_events": 3,
+    "rumors": 3
+   },
+   "checks": {
+    "ok": true,
+    "roundtrip_md5_identical": true,
+    "old_objects_prefix_unchanged": true,
+    "main_town_collisions": []
+   },
+   "base_counts": {
+    "pandora_class6": 0,
+    "event_class26": 15,
+    "sign_class91": 2,
+    "timed_events": 4,
+    "rumors": 3
+   },
+   "delta": {
+    "pandora": 6,
+    "event": 8,
+    "sign": 6,
+    "timed_events": 3,
+    "rumors": 3
+   },
+   "added": {
+    "pandora": [
+     {
+      "coord": [
+       13,
+       39,
+       0
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        41,
+        5
+       ],
+       [
+        27,
+        6
+       ],
+       [
+        41,
+        5
+       ]
+      ],
+      "artifact": [
+       36
+      ],
+      "creature": [
+       112,
+       12
+      ]
+     },
+     {
+      "coord": [
+       16,
+       42,
+       0
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        9,
+        5
+       ],
+       [
+        37,
+        5
+       ],
+       [
+        51,
+        5
+       ]
+      ],
+      "artifact": [
+       98
+      ],
+      "creature": [
+       41,
+       8
+      ]
+     },
+     {
+      "coord": [
+       16,
+       48,
+       0
+      ],
+      "exp": 6000,
+      "gold": 3000,
+      "guard": [
+       [
+        25,
+        5
+       ],
+       [
+        25,
+        3
+       ]
+      ],
+      "artifact": [],
+      "creature": [
+       114,
+       10
+      ]
+     },
+     {
+      "coord": [
+       23,
+       49,
+       0
+      ],
+      "exp": 12000,
+      "gold": 6000,
+      "guard": [
+       [
+        79,
+        5
+       ],
+       [
+        65,
+        5
+       ]
+      ],
+      "artifact": [
+       123
+      ],
+      "creature": [
+       79,
+       6
+      ]
+     },
+     {
+      "coord": [
+       25,
+       54,
+       0
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        93,
+        5
+       ],
+       [
+        103,
+        5
+       ]
+      ],
+      "artifact": [],
+      "creature": [
+       95,
+       8
+      ]
+     },
+     {
+      "coord": [
+       26,
+       59,
+       0
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        37,
+        4
+       ],
+       [
+        51,
+        4
+       ]
+      ],
+      "artifact": [
+       36
+      ],
+      "creature": [
+       37,
+       8
+      ]
+     }
+    ],
+    "event": [
+     {
+      "coord": [
+       86,
+       16,
+       0
+      ],
+      "name": "Roadside offer",
+      "gold": 1500,
+      "exp": 0,
+      "res": {
+       "gold": 1500
+      },
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       126,
+       17,
+       0
+      ],
+      "name": "Old battlefield",
+      "gold": 500,
+      "exp": 0,
+      "res": {
+       "ore": 5,
+       "wood": 5,
+       "gold": 500
+      },
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       137,
+       18,
+       0
+      ],
+      "name": "Mercenaries' bargain",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [],
+      "spells": [],
+      "creatures": [
+       [
+        112,
+        6
+       ]
+      ]
+     },
+     {
+      "coord": [
+       87,
+       22,
+       0
+      ],
+      "name": "Scroll of the watchtower",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [],
+      "spells": [
+       41
+      ],
+      "creatures": []
+     },
+     {
+      "coord": [
+       106,
+       23,
+       0
+      ],
+      "name": "Tactician's lesson",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [
+       {
+        "type": 7,
+        "level": 2
+       }
+      ],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       95,
+       27,
+       0
+      ],
+      "name": "Hidden shrine",
+      "gold": 0,
+      "exp": 4000,
+      "res": {},
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       103,
+       27,
+       0
+      ],
+      "name": "Grail's echo",
+      "gold": 2000,
+      "exp": 2000,
+      "res": {
+       "gold": 2000
+      },
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       34,
+       30,
+       0
+      ],
+      "name": "Pilgrim's blessing",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [],
+      "spells": [],
+      "creatures": [
+       [
+        27,
+        4
+       ]
+      ]
+     }
+    ],
+    "sign": [
+     {
+      "coord": [
+       9,
+       32,
+       0
+      ],
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
+     },
+     {
+      "coord": [
+       54,
+       33,
+       0
+      ],
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
+     },
+     {
+      "coord": [
+       4,
+       35,
+       0
+      ],
+      "msg": "Battles of Arcana: the road forks toward the arcane towers. Scout before you commit."
+     },
+     {
+      "coord": [
+       109,
+       39,
+       0
+      ],
+      "msg": "The underground can be reached through the gates. Do not go alone."
+     },
+     {
+      "coord": [
+       4,
+       42,
+       0
+      ],
+      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+     },
+     {
+      "coord": [
+       104,
+       45,
+       0
+      ],
+      "msg": "Every road leads somewhere: some to treasure, some to a fight. Pick wisely."
+     }
+    ],
+    "timed_events": [
+     {
+      "name": "Alliance stipend I",
+      "gold": 500,
+      "day": 6,
+      "repeat": 7
+     },
+     {
+      "name": "Alliance stipend II",
+      "gold": 500,
+      "day": 13,
+      "repeat": 7
+     },
+     {
+      "name": "War chest",
+      "gold": 2000,
+      "day": 27,
+      "repeat": 0
+     }
+    ],
+    "rumors": 3
+   },
+   "players_human": [
+    "blue",
+    "red",
+    "tan"
+   ],
+   "main_towns": {
+    "red": {
+     "x": 137,
+     "y": 7,
+     "z": 0
+    },
+    "blue": {
+     "x": 111,
+     "y": 101,
+     "z": 0
+    },
+    "tan": {
+     "x": 32,
+     "y": 6,
+     "z": 0
+    }
+   }
+  },
+  {
+   "file": "The-Lost-Treasure-surprise.h3m",
+   "out_path": "/home/nick/.gopi/sessions/01a28c8e-201c-7873-bf49-69047e21e586/artifacts/modmaps/The-Lost-Treasure-surprise.h3m",
+   "md5": "eefd2a6e603dee17e9e48aa0a1f39415",
+   "bytes": 103655,
+   "title": "The Lost Treasure (Surprise edition)",
+   "base": "The Lost Treasure.h3m",
+   "base_md5": "72329f1b3c7016d1e69f4e4544ec1c60",
+   "h3mtxt_md5": "4a77b5dc58bd9d33d338c6deff85716e",
+   "counts": {
+    "objects": 8543,
+    "old_objects": 8523,
+    "pandora_class6": 10,
+    "event_class26": 29,
+    "sign_class91": 11,
+    "timed_events": 17,
+    "rumors": 12
+   },
+   "added_counts": {
+    "pandora": 6,
+    "event": 8,
+    "sign": 6,
+    "timed_events": 3,
+    "rumors": 3
+   },
+   "checks": {
+    "ok": true,
+    "roundtrip_md5_identical": true,
+    "old_objects_prefix_unchanged": true,
+    "main_town_collisions": []
+   },
+   "base_counts": {
+    "pandora_class6": 4,
+    "event_class26": 21,
+    "sign_class91": 5,
+    "timed_events": 14,
+    "rumors": 9
+   },
+   "delta": {
+    "pandora": 6,
+    "event": 8,
+    "sign": 6,
+    "timed_events": 3,
+    "rumors": 3
+   },
+   "added": {
+    "pandora": [
+     {
+      "coord": [
+       45,
+       9,
+       0
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        41,
+        5
+       ],
+       [
+        27,
+        6
+       ],
+       [
+        41,
+        5
+       ]
+      ],
+      "artifact": [
+       36
+      ],
+      "creature": [
+       112,
+       12
+      ]
+     },
+     {
+      "coord": [
+       90,
+       66,
+       0
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        9,
+        5
+       ],
+       [
+        37,
+        5
+       ],
+       [
+        51,
+        5
+       ]
+      ],
+      "artifact": [
+       98
+      ],
+      "creature": [
+       41,
+       8
+      ]
+     },
+     {
+      "coord": [
+       37,
+       4,
+       1
+      ],
+      "exp": 6000,
+      "gold": 3000,
+      "guard": [
+       [
+        25,
+        5
+       ],
+       [
+        25,
+        3
+       ]
+      ],
+      "artifact": [],
+      "creature": [
+       114,
+       10
+      ]
+     },
+     {
+      "coord": [
+       122,
+       10,
+       1
+      ],
+      "exp": 12000,
+      "gold": 6000,
+      "guard": [
+       [
+        79,
+        5
+       ],
+       [
+        65,
+        5
+       ]
+      ],
+      "artifact": [
+       123
+      ],
+      "creature": [
+       79,
+       6
+      ]
+     },
+     {
+      "coord": [
+       118,
+       14,
+       1
+      ],
+      "exp": 10000,
+      "gold": 5000,
+      "guard": [
+       [
+        93,
+        5
+       ],
+       [
+        103,
+        5
+       ]
+      ],
+      "artifact": [],
+      "creature": [
+       95,
+       8
+      ]
+     },
+     {
+      "coord": [
+       14,
+       15,
+       1
+      ],
+      "exp": 8000,
+      "gold": 4000,
+      "guard": [
+       [
+        37,
+        4
+       ],
+       [
+        51,
+        4
+       ]
+      ],
+      "artifact": [
+       36
+      ],
+      "creature": [
+       37,
+       8
+      ]
+     }
+    ],
+    "event": [
+     {
+      "coord": [
+       94,
+       30,
+       1
+      ],
+      "name": "Roadside offer",
+      "gold": 1500,
+      "exp": 0,
+      "res": {
+       "gold": 1500
+      },
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       107,
+       34,
+       1
+      ],
+      "name": "Old battlefield",
+      "gold": 500,
+      "exp": 0,
+      "res": {
+       "ore": 5,
+       "wood": 5,
+       "gold": 500
+      },
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       23,
+       45,
+       1
+      ],
+      "name": "Mercenaries' bargain",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [],
+      "spells": [],
+      "creatures": [
+       [
+        112,
+        6
+       ]
+      ]
+     },
+     {
+      "coord": [
+       92,
+       48,
+       1
+      ],
+      "name": "Scroll of the watchtower",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [],
+      "spells": [
+       41
+      ],
+      "creatures": []
+     },
+     {
+      "coord": [
+       48,
+       49,
+       1
+      ],
+      "name": "Tactician's lesson",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [
+       {
+        "type": 7,
+        "level": 2
+       }
+      ],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       22,
+       52,
+       1
+      ],
+      "name": "Hidden shrine",
+      "gold": 0,
+      "exp": 4000,
+      "res": {},
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       44,
+       52,
+       1
+      ],
+      "name": "Grail's echo",
+      "gold": 2000,
+      "exp": 2000,
+      "res": {
+       "gold": 2000
+      },
+      "skills": [],
+      "spells": [],
+      "creatures": []
+     },
+     {
+      "coord": [
+       100,
+       61,
+       1
+      ],
+      "name": "Pilgrim's blessing",
+      "gold": 0,
+      "exp": 0,
+      "res": {},
+      "skills": [],
+      "spells": [],
+      "creatures": [
+       [
+        27,
+        4
+       ]
+      ]
+     }
+    ],
+    "sign": [
+     {
+      "coord": [
+       4,
+       77,
+       1
+      ],
+      "msg": "Guarded boxes on the roads hide experience, gold and relics. Break the guards to claim them."
+     },
+     {
+      "coord": [
+       111,
+       78,
+       1
+      ],
+      "msg": "Veteran seers give quests; their rewards are worth the detour."
+     },
+     {
+      "coord": [
+       7,
+       83,
+       1
+      ],
+      "msg": "The Lost Treasure: the road forks toward the arcane towers. Scout before you commit."
+     },
+     {
+      "coord": [
+       126,
+       83,
+       1
+      ],
+      "msg": "The underground can be reached through the gates. Do not go alone."
+     },
+     {
+      "coord": [
+       136,
+       86,
+       1
+      ],
+      "msg": "Beware the fortresses held by the AI teams. Scouting first saves armies."
+     },
+     {
+      "coord": [
+       50,
+       93,
+       1
+      ],
+      "msg": "Every road leads somewhere: some to treasure, some to a fight. Pick wisely."
+     }
+    ],
+    "timed_events": [
+     {
+      "name": "Alliance stipend I",
+      "gold": 500,
+      "day": 6,
+      "repeat": 7
+     },
+     {
+      "name": "Alliance stipend II",
+      "gold": 500,
+      "day": 13,
+      "repeat": 7
+     },
+     {
+      "name": "War chest",
+      "gold": 2000,
+      "day": 27,
+      "repeat": 0
+     }
+    ],
+    "rumors": 3
+   },
+   "players_human": [],
+   "main_towns": {}
+  }
+ ]
+}

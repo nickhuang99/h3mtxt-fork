@@ -1,0 +1,84 @@
+0024:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_PERFORMANCE_INFORMATION
+0024:fixme:heap:GetNumaHighestNodeNumber semi-stub: 0031EF90
+0120:fixme:ver:GetCurrentPackageId (01EFFF10 00000000): stub
+0124:fixme:ver:GetCurrentPackageId (020FFF10 00000000): stub
+0058:fixme:mountmgr:query_property Faking StorageDeviceProperty data
+0024:fixme:win:NtUserFlashWindowEx 0x31efc8 - semi-stub
+0024:fixme:win:NtUserFlashWindowEx 0x31e554 - semi-stub
+0024:err:ole:com_get_class_object class {5959df60-2911-11d1-b049-0020af30269a} not registered
+0024:err:ole:com_get_class_object no class object {5959df60-2911-11d1-b049-0020af30269a} could be created for context 0x1
+011c:fixme:dbghelp:elf_search_auxv can't find symbol in module
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "negate" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "missing_terminal_break" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "vip" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "atan2_mode" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "atan2_mode" (b)
+011c:fixme:dbghelp:elf_search_auxv can't find symbol in module
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "negate" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "missing_terminal_break" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "vip" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "progress" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "atan2_mode" (b)
+011c:fixme:dbghelp_dwarf:dwarf2_fill_in_variant Unexpected base type bt=a for form=b
+011c:fixme:dbghelp_dwarf:dwarf2_parse_variable Unsupported form for const value "atan2_mode" (b)
+01f0:fixme:dbghelp:elf_search_auxv can't find symbol in module
