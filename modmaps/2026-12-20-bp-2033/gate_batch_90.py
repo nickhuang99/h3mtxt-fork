@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+"""Start-stage gate (BEGIN -> in-game) for a list of maps, using gate90/:97 only."""
+import os, sys, json, time, shutil, subprocess
+G = '/home/nick/.wine32-h3m-gate90/drive_c/GOG Games/HoMM 3 Complete'
+MAPS = G + '/Maps'; HERE = os.path.dirname(os.path.abspath(__file__)); SHOTS = os.path.join(HERE, 'gate-shots')
+DISP = ':90'; PREFIX = '/home/nick/.wine32-h3m-gate90'
+def clear_log():
+    p=G+'/HD_CRASH_LOG.txt'
+    if os.path.exists(p): os.remove(p)
+def clear_maps():
+    for f in os.listdir(MAPS):
+        try: os.remove(os.path.join(MAPS,f))
+        except Exception: pass
+def kill_prefix():
+    subprocess.run(['wineserver','-k'],env={**os.environ,'WINEPREFIX':PREFIX},capture_output=True); time.sleep(2)
+def xdo(*a,timeout=10):
+    return subprocess.run(['xdotool',*a],env={**os.environ,'DISPLAY':DISP},capture_output=True,timeout=timeout)
+def shot(n):
+    subprocess.run(['import','-display',DISP,'-window','root',os.path.join(SHOTS,n)],capture_output=True,timeout=20)
+def crash_state():
+    p=G+'/HD_CRASH_LOG.txt'
+    if not os.path.exists(p): return None
+    raw=open(p,'rb').read(); txt=raw.decode('gbk','replace'); mf=''
+    for line in txt.splitlines():
+        if 'Map file' in line: mf=line.strip(); break
+    return {'size':len(raw),'mapfile':mf}
+def run(mapname):
+    clear_maps(); clear_log(); kill_prefix()
+    shutil.copy2(os.path.join(HERE,mapname), os.path.join(MAPS,mapname))
+    logf=open(os.path.join(SHOTS,'start2-%s.log'%mapname),'wb')
+    p=subprocess.Popen(['wine','Heroes3 HD.exe'],cwd=G,env={**os.environ,'DISPLAY':DISP,'WINEPREFIX':PREFIX,'WINEARCH':'win32'},stdout=logf,stderr=subprocess.STDOUT)
+    try:
+        wid=None
+        for _ in range(40):
+            time.sleep(1); r=xdo('search','--name','Heroes of Might and Magic III')
+            ids=[x for x in r.stdout.decode().split() if x.strip()]
+            if ids: wid=ids[-1]; break
+        if wid: xdo('windowactivate',wid)
+        time.sleep(18); xdo('windowfocus',wid) if wid else None
+        xdo('mousemove','838','165'); time.sleep(0.4); xdo('click','1'); time.sleep(4)
+        xdo('mousemove','850','156'); time.sleep(0.6); xdo('click','1'); time.sleep(12)
+        st_list=crash_state()
+        if st_list: return {'list':st_list}
+        xdo('mousemove','720','665'); time.sleep(0.5); xdo('click','1'); time.sleep(35)
+        shot('start2-after-%s.png'%mapname)
+        st=crash_state()
+        alive=p.poll() is None
+        if st:
+            shutil.copy2(G+'/HD_CRASH_LOG.txt', os.path.join(SHOTS,'start2-crash-%s.txt'%mapname))
+        return {'list':None,'after_begin':st,'alive':alive}
+    finally:
+        kill_prefix(); clear_maps(); clear_log(); logf.close()
+if __name__=='__main__':
+    res={}
+    for m in sys.argv[1:]:
+        res[m]=run(m); print(m, json.dumps(res[m]), flush=True)
+    json.dump(res, open(os.path.join(HERE,'gate-start-result.json'),'w'), indent=1)

@@ -1,0 +1,292 @@
+{
+ "src": "/home/nick/.gopi/sessions/01a28c8e-2033-78e8-b22a-4e8e8a754850/artifacts/modmaps/src/bp2v2.h3m",
+ "src_md5": "77661aa2cc66fd9489611e9abc727718",
+ "out": "BP-2v2v2v2-sea-ev.h3m",
+ "out_md5": "5af2944b98c3a57ba5f074ebe9e3684b",
+ "seed": 20261220,
+ "old_objects": 13071,
+ "new_objects": 318,
+ "added_counts": {
+  "flotsam": 120,
+  "mermaid": 30,
+  "wreck": 25,
+  "whirlpool": 4,
+  "buoy": 15,
+  "bottle": 15,
+  "resource": 60,
+  "chest": 20,
+  "monster": 25,
+  "event": 4
+ },
+ "coords_sample": {
+  "flotsam": [
+   [
+    67,
+    58,
+    1
+   ],
+   [
+    41,
+    56,
+    0
+   ],
+   [
+    86,
+    66,
+    0
+   ]
+  ],
+  "mermaid": [
+   [
+    58,
+    111,
+    0
+   ],
+   [
+    90,
+    68,
+    1
+   ],
+   [
+    40,
+    73,
+    1
+   ]
+  ],
+  "wreck": [
+   [
+    97,
+    39,
+    1
+   ],
+   [
+    50,
+    108,
+    0
+   ],
+   [
+    40,
+    87,
+    0
+   ]
+  ],
+  "whirlpool": [
+   [
+    99,
+    38,
+    1
+   ],
+   [
+    47,
+    106,
+    0
+   ],
+   [
+    80,
+    105,
+    0
+   ]
+  ],
+  "buoy": [
+   [
+    47,
+    109,
+    0
+   ],
+   [
+    102,
+    76,
+    0
+   ],
+   [
+    39,
+    69,
+    1
+   ]
+  ],
+  "bottle": [
+   [
+    98,
+    37,
+    1
+   ],
+   [
+    79,
+    90,
+    1
+   ],
+   [
+    42,
+    44,
+    0
+   ]
+  ],
+  "resource": [
+   [
+    97,
+    109,
+    0
+   ],
+   [
+    60,
+    28,
+    1
+   ],
+   [
+    33,
+    64,
+    1
+   ]
+  ],
+  "chest": [
+   [
+    62,
+    28,
+    1
+   ],
+   [
+    36,
+    79,
+    1
+   ],
+   [
+    68,
+    116,
+    0
+   ]
+  ],
+  "monster": [
+   [
+    37,
+    78,
+    1
+   ],
+   [
+    72,
+    53,
+    0
+   ],
+   [
+    54,
+    79,
+    1
+   ]
+  ],
+  "event": [
+   [
+    134,
+    111,
+    1
+   ],
+   [
+    42,
+    23,
+    1
+   ],
+   [
+    39,
+    20,
+    0
+   ]
+  ]
+ },
+ "events": [
+  {
+   "coord": [
+    134,
+    111,
+    1
+   ],
+   "name": "Pilgrims' Oath",
+   "exp": 1000,
+   "primary": {
+    "attack": 1
+   },
+   "creatures": [
+    [
+     14,
+     6
+    ]
+   ],
+   "guard": [
+    [
+     14,
+     8
+    ]
+   ]
+  },
+  {
+   "coord": [
+    42,
+    23,
+    1
+   ],
+   "name": "Old Siege Stores",
+   "exp": 1500,
+   "primary": {
+    "defense": 1
+   },
+   "creatures": [
+    [
+     18,
+     5
+    ]
+   ],
+   "guard": [
+    [
+     18,
+     6
+    ]
+   ]
+  },
+  {
+   "coord": [
+    39,
+    20,
+    0
+   ],
+   "name": "War College Lesson",
+   "exp": 2000,
+   "primary": {
+    "knowledge": 1
+   },
+   "creatures": [
+    [
+     12,
+     4
+    ]
+   ],
+   "guard": [
+    [
+     12,
+     5
+    ]
+   ]
+  },
+  {
+   "coord": [
+    120,
+    134,
+    1
+   ],
+   "name": "Mages' Circle Gift",
+   "exp": 2500,
+   "primary": {
+    "spell_power": 1
+   },
+   "creatures": [
+    [
+     16,
+     4
+    ]
+   ],
+   "guard": [
+    [
+     16,
+     5
+    ]
+   ]
+  }
+ ],
+ "roundtrip_payload_identical": true
+}
