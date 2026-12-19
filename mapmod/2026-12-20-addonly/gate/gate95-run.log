@@ -1,0 +1,7 @@
+total maps 9 ['Bath-of-Time_addonly.h3m', 'Egen-Heroe_addonly.h3m', 'In-Deeps-Of-Eternal-Darkness_addonly.h3m', 'Monster-Island-Ultra_addonly.h3m', 'True-Legions_addonly.h3m', 'Untergang_addonly.h3m', 'War-of-Legions_addonly.h3m', 'Wild-world_addonly.h3m', 'luodedao_addonly.h3m']
+CTRL0 {"label": "ctrl0", "crashed": true, "mapfile": "Map file = NEW_heroesportal_xied.h3m", "process_alive": true, "rc": null}
+B1 CTRL ok=True {"label": "b1-ctrl", "crashed": true, "mapfile": "Map file = NEW_heroesportal_xied.h3m", "process_alive": true, "rc": null}
+B1 r1 NO_CRASH mf='' pending=5
+B2 CTRL ok=True {"label": "b2-ctrl", "crashed": true, "mapfile": "Map file = NEW_heroesportal_xied.h3m", "process_alive": true, "rc": null}
+B2 r1 NO_CRASH mf='' pending=4
+DONE crashed=0 all_pass=True

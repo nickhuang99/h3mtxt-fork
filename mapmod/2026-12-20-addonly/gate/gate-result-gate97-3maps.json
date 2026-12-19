@@ -1,0 +1,40 @@
+{
+ "ts": "2026-12-19 20:03:03",
+ "names": [
+  "Egen-Heroe_addonly.h3m",
+  "Wild-world_addonly.h3m",
+  "luodedao_addonly.h3m"
+ ],
+ "batches": [
+  {
+   "batch": 1,
+   "n": 3,
+   "ctrl_ok": true,
+   "ctrl": {
+    "label": "b1-ctrl",
+    "crashed": true,
+    "mapfile": "Map file = NEW_heroesportal_xied.h3m",
+    "process_alive": true,
+    "rc": null
+   },
+   "rounds": [
+    {
+     "label": "b1-r1",
+     "crashed": false,
+     "mapfile": "",
+     "process_alive": true,
+     "rc": null
+    }
+   ]
+  }
+ ],
+ "crashed": [],
+ "all_pass": true,
+ "ctrl0": {
+  "label": "ctrl0",
+  "crashed": true,
+  "mapfile": "Map file = NEW_heroesportal_xied.h3m",
+  "process_alive": true,
+  "rc": null
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "ts": "2026-12-19 20:25:50",
+ "display": ":95",
+ "wineprefix": "/home/nick/.wine32-h3m-gate95",
+ "names": [
+  "Bath-of-Time_addonly.h3m",
+  "Egen-Heroe_addonly.h3m",
+  "In-Deeps-Of-Eternal-Darkness_addonly.h3m",
+  "Monster-Island-Ultra_addonly.h3m",
+  "True-Legions_addonly.h3m",
+  "Untergang_addonly.h3m",
+  "War-of-Legions_addonly.h3m",
+  "Wild-world_addonly.h3m",
+  "luodedao_addonly.h3m"
+ ],
+ "md5": {
+  "Bath-of-Time_addonly.h3m": "f16ff494e5b782ad117d6c55efbcfee8",
+  "Egen-Heroe_addonly.h3m": "6916a29075434c1022f06f30be4786ae",
+  "In-Deeps-Of-Eternal-Darkness_addonly.h3m": "6ce362a69e885188b3af10291a23af61",
+  "Monster-Island-Ultra_addonly.h3m": "03afba74fc20b2a2c07988ca81e13466",
+  "True-Legions_addonly.h3m": "1e06f88bdb5880a1504bdaef8cb7d260",
+  "Untergang_addonly.h3m": "816778f1403f39c69ce8911ea02c41e4",
+  "War-of-Legions_addonly.h3m": "4f6f7f5b8c64378392520a5bd5ac1c52",
+  "Wild-world_addonly.h3m": "cde6fabdd50479da4eb04b3a7c85c547",
+  "luodedao_addonly.h3m": "f21302e36d0e1d2dd8f40431aa9891a3"
+ },
+ "batches": [
+  {
+   "batch": 1,
+   "n": 5,
+   "maps": [
+    "Bath-of-Time_addonly.h3m",
+    "Egen-Heroe_addonly.h3m",
+    "In-Deeps-Of-Eternal-Darkness_addonly.h3m",
+    "Monster-Island-Ultra_addonly.h3m",
+    "True-Legions_addonly.h3m"
+   ],
+   "ctrl_ok": true,
+   "ctrl": {
+    "label": "b1-ctrl",
+    "crashed": true,
+    "mapfile": "Map file = NEW_heroesportal_xied.h3m",
+    "process_alive": true,
+    "rc": null
+   },
+   "rounds": [
+    {
+     "label": "b1-r1",
+     "crashed": false,
+     "mapfile": "",
+     "process_alive": true,
+     "rc": null
+    }
+   ]
+  },
+  {
+   "batch": 2,
+   "n": 4,
+   "maps": [
+    "Untergang_addonly.h3m",
+    "War-of-Legions_addonly.h3m",
+    "Wild-world_addonly.h3m",
+    "luodedao_addonly.h3m"
+   ],
+   "ctrl_ok": true,
+   "ctrl": {
+    "label": "b2-ctrl",
+    "crashed": true,
+    "mapfile": "Map file = NEW_heroesportal_xied.h3m",
+    "process_alive": true,
+    "rc": null
+   },
+   "rounds": [
+    {
+     "label": "b2-r1",
+     "crashed": false,
+     "mapfile": "",
+     "process_alive": true,
+     "rc": null
+    }
+   ]
+  }
+ ],
+ "crashed": [],
+ "all_pass": true,
+ "ctrl0": {
+  "label": "ctrl0",
+  "crashed": true,
+  "mapfile": "Map file = NEW_heroesportal_xied.h3m",
+  "process_alive": true,
+  "rc": null
+ }
+}
