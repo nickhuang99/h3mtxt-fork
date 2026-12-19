@@ -1,0 +1,931 @@
+{
+ "file": "Avalon_The_Holy_Grail_sea.h3m",
+ "src": "/home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/Avalon - The Holy Grail.h3m",
+ "src_md5": "37382ffc314e66e7ab5c125cf2746bc4",
+ "seed": 20261221,
+ "h3mtxt_rc": {
+  "to_json": 0,
+  "readback": 0,
+  "roundtrip": 0
+ },
+ "md5": "e38c70ffec72ff8e4294c13da6be09ba",
+ "md5_roundtrip": "e38c70ffec72ff8e4294c13da6be09ba",
+ "roundtrip_match": true,
+ "bytes": 77038,
+ "map_size": 144,
+ "levels": 2,
+ "water_tiles": 18217,
+ "objects_before": 3428,
+ "objects_after": 3532,
+ "objects_readback": 3532,
+ "orig_objects_intact": true,
+ "templates_used": {
+  "flotsam": 242,
+  "seachest": 264,
+  "mermaid": 263,
+  "shipwreck": 259,
+  "survivor": 258,
+  "whirlpool": 36,
+  "chest": 98,
+  "res": {
+   "wood": 272,
+   "ore": 271,
+   "gems": 211,
+   "crystal": 212,
+   "sulfur": 224
+  },
+  "monster": {
+   "AVWelmw0.def": 160,
+   "AVWelma0.def": 145,
+   "AVWelme0.def": 159,
+   "AVWelmf0.def": 164,
+   "AVWelfw0.def": 137
+  }
+ },
+ "added": {
+  "flotsam": 30,
+  "seachest": 12,
+  "mermaid": 8,
+  "survivor": 8,
+  "shipwreck": 8,
+  "whirlpool": 0,
+  "chest": 6,
+  "floating_resource": 12,
+  "floating_resource_coords": [
+   [
+    119,
+    69,
+    0
+   ],
+   [
+    38,
+    16,
+    0
+   ],
+   [
+    85,
+    7,
+    0
+   ],
+   [
+    80,
+    61,
+    0
+   ],
+   [
+    90,
+    90,
+    0
+   ],
+   [
+    90,
+    4,
+    0
+   ],
+   [
+    24,
+    139,
+    0
+   ],
+   [
+    72,
+    58,
+    0
+   ],
+   [
+    84,
+    53,
+    0
+   ],
+   [
+    73,
+    42,
+    0
+   ],
+   [
+    127,
+    70,
+    0
+   ],
+   [
+    121,
+    58,
+    0
+   ]
+  ],
+  "sea_monster": 20,
+  "sea_monster_spec": [
+   {
+    "def": "AVWelmw0.def",
+    "quantity": 2,
+    "disposition": 4,
+    "coords": [
+     36,
+     24,
+     0
+    ]
+   },
+   {
+    "def": "AVWelma0.def",
+    "quantity": 3,
+    "disposition": 4,
+    "coords": [
+     31,
+     19,
+     0
+    ]
+   },
+   {
+    "def": "AVWelme0.def",
+    "quantity": 4,
+    "disposition": 4,
+    "coords": [
+     25,
+     53,
+     0
+    ]
+   },
+   {
+    "def": "AVWelmf0.def",
+    "quantity": 5,
+    "disposition": 4,
+    "coords": [
+     25,
+     19,
+     0
+    ]
+   },
+   {
+    "def": "AVWelfw0.def",
+    "quantity": 6,
+    "disposition": 4,
+    "coords": [
+     90,
+     131,
+     0
+    ]
+   },
+   {
+    "def": "AVWelmw0.def",
+    "quantity": 4,
+    "disposition": 4,
+    "coords": [
+     30,
+     138,
+     0
+    ]
+   },
+   {
+    "def": "AVWelma0.def",
+    "quantity": 3,
+    "disposition": 4,
+    "coords": [
+     38,
+     123,
+     0
+    ]
+   },
+   {
+    "def": "AVWelme0.def",
+    "quantity": 5,
+    "disposition": 4,
+    "coords": [
+     101,
+     13,
+     0
+    ]
+   },
+   {
+    "def": "AVWelmf0.def",
+    "quantity": 2,
+    "disposition": 4,
+    "coords": [
+     120,
+     86,
+     0
+    ]
+   },
+   {
+    "def": "AVWelfw0.def",
+    "quantity": 3,
+    "disposition": 4,
+    "coords": [
+     2,
+     81,
+     1
+    ]
+   },
+   {
+    "def": "AVWelmw0.def",
+    "quantity": 4,
+    "disposition": 4,
+    "coords": [
+     7,
+     123,
+     0
+    ]
+   },
+   {
+    "def": "AVWelma0.def",
+    "quantity": 5,
+    "disposition": 4,
+    "coords": [
+     6,
+     73,
+     0
+    ]
+   },
+   {
+    "def": "AVWelme0.def",
+    "quantity": 6,
+    "disposition": 4,
+    "coords": [
+     120,
+     80,
+     0
+    ]
+   },
+   {
+    "def": "AVWelmf0.def",
+    "quantity": 4,
+    "disposition": 4,
+    "coords": [
+     26,
+     124,
+     0
+    ]
+   },
+   {
+    "def": "AVWelfw0.def",
+    "quantity": 3,
+    "disposition": 4,
+    "coords": [
+     31,
+     16,
+     0
+    ]
+   },
+   {
+    "def": "AVWelmw0.def",
+    "quantity": 5,
+    "disposition": 4,
+    "coords": [
+     71,
+     32,
+     1
+    ]
+   },
+   {
+    "def": "AVWelma0.def",
+    "quantity": 2,
+    "disposition": 4,
+    "coords": [
+     15,
+     118,
+     0
+    ]
+   },
+   {
+    "def": "AVWelme0.def",
+    "quantity": 3,
+    "disposition": 4,
+    "coords": [
+     46,
+     7,
+     0
+    ]
+   },
+   {
+    "def": "AVWelmf0.def",
+    "quantity": 4,
+    "disposition": 4,
+    "coords": [
+     4,
+     14,
+     0
+    ]
+   },
+   {
+    "def": "AVWelfw0.def",
+    "quantity": 5,
+    "disposition": 4,
+    "coords": [
+     16,
+     50,
+     0
+    ]
+   }
+  ]
+ },
+ "new_coords": {
+  "chest": [
+   [
+    105,
+    81,
+    0
+   ],
+   [
+    70,
+    31,
+    0
+   ],
+   [
+    127,
+    22,
+    1
+   ],
+   [
+    124,
+    44,
+    0
+   ],
+   [
+    117,
+    42,
+    0
+   ],
+   [
+    104,
+    25,
+    0
+   ]
+  ],
+  "floating_resource": [
+   [
+    119,
+    69,
+    0
+   ],
+   [
+    38,
+    16,
+    0
+   ],
+   [
+    85,
+    7,
+    0
+   ],
+   [
+    80,
+    61,
+    0
+   ],
+   [
+    90,
+    90,
+    0
+   ],
+   [
+    90,
+    4,
+    0
+   ],
+   [
+    24,
+    139,
+    0
+   ],
+   [
+    72,
+    58,
+    0
+   ],
+   [
+    84,
+    53,
+    0
+   ],
+   [
+    73,
+    42,
+    0
+   ],
+   [
+    127,
+    70,
+    0
+   ],
+   [
+    121,
+    58,
+    0
+   ]
+  ],
+  "flotsam": [
+   [
+    119,
+    9,
+    1
+   ],
+   [
+    127,
+    15,
+    1
+   ],
+   [
+    108,
+    68,
+    0
+   ],
+   [
+    101,
+    96,
+    0
+   ],
+   [
+    102,
+    36,
+    0
+   ],
+   [
+    75,
+    74,
+    0
+   ],
+   [
+    129,
+    53,
+    0
+   ],
+   [
+    114,
+    83,
+    0
+   ],
+   [
+    103,
+    71,
+    0
+   ],
+   [
+    108,
+    112,
+    0
+   ],
+   [
+    79,
+    131,
+    0
+   ],
+   [
+    110,
+    83,
+    0
+   ],
+   [
+    99,
+    108,
+    0
+   ],
+   [
+    79,
+    20,
+    0
+   ],
+   [
+    15,
+    139,
+    0
+   ],
+   [
+    95,
+    51,
+    0
+   ],
+   [
+    134,
+    63,
+    0
+   ],
+   [
+    14,
+    67,
+    0
+   ],
+   [
+    6,
+    20,
+    0
+   ],
+   [
+    2,
+    34,
+    0
+   ],
+   [
+    4,
+    51,
+    0
+   ],
+   [
+    9,
+    133,
+    0
+   ],
+   [
+    19,
+    28,
+    0
+   ],
+   [
+    100,
+    52,
+    0
+   ],
+   [
+    105,
+    89,
+    0
+   ],
+   [
+    82,
+    19,
+    0
+   ],
+   [
+    52,
+    4,
+    0
+   ],
+   [
+    81,
+    49,
+    0
+   ],
+   [
+    130,
+    81,
+    0
+   ],
+   [
+    84,
+    79,
+    0
+   ]
+  ],
+  "mermaid": [
+   [
+    33,
+    4,
+    0
+   ],
+   [
+    85,
+    72,
+    0
+   ],
+   [
+    90,
+    38,
+    0
+   ],
+   [
+    47,
+    22,
+    0
+   ],
+   [
+    22,
+    36,
+    0
+   ],
+   [
+    94,
+    91,
+    0
+   ],
+   [
+    84,
+    60,
+    0
+   ],
+   [
+    78,
+    43,
+    0
+   ]
+  ],
+  "sea_monster": [
+   [
+    36,
+    24,
+    0
+   ],
+   [
+    31,
+    19,
+    0
+   ],
+   [
+    25,
+    53,
+    0
+   ],
+   [
+    25,
+    19,
+    0
+   ],
+   [
+    90,
+    131,
+    0
+   ],
+   [
+    30,
+    138,
+    0
+   ],
+   [
+    38,
+    123,
+    0
+   ],
+   [
+    101,
+    13,
+    0
+   ],
+   [
+    120,
+    86,
+    0
+   ],
+   [
+    2,
+    81,
+    1
+   ],
+   [
+    7,
+    123,
+    0
+   ],
+   [
+    6,
+    73,
+    0
+   ],
+   [
+    120,
+    80,
+    0
+   ],
+   [
+    26,
+    124,
+    0
+   ],
+   [
+    31,
+    16,
+    0
+   ],
+   [
+    71,
+    32,
+    1
+   ],
+   [
+    15,
+    118,
+    0
+   ],
+   [
+    46,
+    7,
+    0
+   ],
+   [
+    4,
+    14,
+    0
+   ],
+   [
+    16,
+    50,
+    0
+   ]
+  ],
+  "seachest": [
+   [
+    53,
+    138,
+    0
+   ],
+   [
+    26,
+    60,
+    0
+   ],
+   [
+    21,
+    134,
+    0
+   ],
+   [
+    89,
+    18,
+    0
+   ],
+   [
+    106,
+    47,
+    0
+   ],
+   [
+    13,
+    25,
+    0
+   ],
+   [
+    59,
+    2,
+    0
+   ],
+   [
+    81,
+    25,
+    0
+   ],
+   [
+    91,
+    23,
+    0
+   ],
+   [
+    29,
+    25,
+    0
+   ],
+   [
+    94,
+    47,
+    0
+   ],
+   [
+    93,
+    28,
+    0
+   ]
+  ],
+  "shipwreck": [
+   [
+    86,
+    85,
+    0
+   ],
+   [
+    92,
+    69,
+    0
+   ],
+   [
+    58,
+    13,
+    0
+   ],
+   [
+    75,
+    32,
+    0
+   ],
+   [
+    99,
+    25,
+    0
+   ],
+   [
+    86,
+    2,
+    0
+   ],
+   [
+    95,
+    3,
+    0
+   ],
+   [
+    112,
+    52,
+    0
+   ]
+  ],
+  "survivor": [
+   [
+    75,
+    48,
+    0
+   ],
+   [
+    4,
+    141,
+    0
+   ],
+   [
+    83,
+    43,
+    0
+   ],
+   [
+    89,
+    45,
+    0
+   ],
+   [
+    38,
+    140,
+    0
+   ],
+   [
+    3,
+    25,
+    0
+   ],
+   [
+    46,
+    16,
+    0
+   ],
+   [
+    11,
+    39,
+    0
+   ]
+  ]
+ },
+ "main_towns": [
+  [
+   "red",
+   78,
+   117,
+   0
+  ],
+  [
+   "blue",
+   133,
+   24,
+   0
+  ],
+  [
+   "tan",
+   114,
+   107,
+   0
+  ],
+  [
+   "green",
+   82,
+   141,
+   0
+  ],
+  [
+   "orange",
+   9,
+   112,
+   0
+  ],
+  [
+   "purple",
+   29,
+   78,
+   0
+  ],
+  [
+   "teal",
+   61,
+   47,
+   0
+  ],
+  [
+   "pink",
+   59,
+   5,
+   1
+  ]
+ ],
+ "main_town_hits_in_added": [],
+ "before_sea_counts_on_water": {
+  "111": 2,
+  "79": 2,
+  "29": 299,
+  "86": 54,
+  "85": 26,
+  "52": 1,
+  "82": 94
+ },
+ "after_sea_counts_on_water": {
+  "111": 2,
+  "79": 14,
+  "29": 329,
+  "86": 62,
+  "85": 34,
+  "52": 9,
+  "82": 106,
+  "101": 6,
+  "54": 20
+ },
+ "before_density_per_1000": 26.24,
+ "after_density_per_1000": 31.95
+}

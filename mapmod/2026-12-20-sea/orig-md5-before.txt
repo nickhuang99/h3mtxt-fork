@@ -1,0 +1,3 @@
+e272602844c4b9b6f4ed4a91c7d048bd  /home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/La Guerre des Nations_1186.h3m
+a162750afc5488d25a91ec489b96a399  /home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/飞来的希望 (2).h3m
+37382ffc314e66e7ab5c125cf2746bc4  /home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/Avalon - The Holy Grail.h3m
