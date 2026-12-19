@@ -1,0 +1,452 @@
+{
+ "file": "Hourglass_2_mod1.h3m",
+ "src": "/home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/Hourglass 2.h3m",
+ "src_md5": "c135b07fdaee8e96f605415c569d13b1",
+ "seed": 20261220,
+ "map_size": 72,
+ "levels": 2,
+ "h3mtxt_rc": {
+  "write": 0,
+  "readback": 0,
+  "roundtrip_write": 0
+ },
+ "md5_out": "6ad306949972e7da6865c29636e9c64d",
+ "md5_roundtrip": "6ad306949972e7da6865c29636e9c64d",
+ "md5_match": true,
+ "roundtrip_payload_identical": true,
+ "bytes": 32932,
+ "objects_before": 2904,
+ "objects_after": 2943,
+ "objects_readback": 2943,
+ "orig_objects_intact": true,
+ "main_towns": [
+  {
+   "color": "red",
+   "x": 36,
+   "y": 4,
+   "z": 0
+  },
+  {
+   "color": "blue",
+   "x": 35,
+   "y": 67,
+   "z": 0
+  }
+ ],
+ "main_town_hits_in_added": [],
+ "collisions_with_existing_coords": [],
+ "added_counts": {
+  "flotsam": 20,
+  "seachest": 8,
+  "mermaid": 4,
+  "survivor": 4,
+  "shipwreck": 0,
+  "buoy": 0,
+  "chest": 0,
+  "floating_resource": 0,
+  "sea_monster": 0,
+  "goodies": 3
+ },
+ "added": [
+  {
+   "kind": "flotsam",
+   "x": 58,
+   "y": 48,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 50,
+   "y": 42,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 19,
+   "y": 32,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 4,
+   "y": 15,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 9,
+   "y": 27,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 4,
+   "y": 35,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 68,
+   "y": 53,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 69,
+   "y": 60,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 8,
+   "y": 28,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 68,
+   "y": 61,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 6,
+   "y": 44,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 51,
+   "y": 44,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 64,
+   "y": 22,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 14,
+   "y": 27,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 65,
+   "y": 22,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 19,
+   "y": 31,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 11,
+   "y": 45,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 45,
+   "y": 45,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 66,
+   "y": 51,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 52,
+   "y": 46,
+   "z": 0,
+   "tpl": 196,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "seachest",
+   "x": 23,
+   "y": 44,
+   "z": 0,
+   "tpl": 194,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 57,
+   "y": 30,
+   "z": 0,
+   "tpl": 194,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 2,
+   "y": 26,
+   "z": 0,
+   "tpl": 194,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 56,
+   "y": 27,
+   "z": 0,
+   "tpl": 194,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 12,
+   "y": 53,
+   "z": 0,
+   "tpl": 194,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 13,
+   "y": 53,
+   "z": 0,
+   "tpl": 194,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 68,
+   "y": 41,
+   "z": 0,
+   "tpl": 194,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 4,
+   "y": 24,
+   "z": 0,
+   "tpl": 194,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "mermaid",
+   "x": 59,
+   "y": 56,
+   "z": 0,
+   "tpl": 304,
+   "tpl_def": "AVXmerm0.def",
+   "tpl_class": 52
+  },
+  {
+   "kind": "mermaid",
+   "x": 59,
+   "y": 57,
+   "z": 0,
+   "tpl": 304,
+   "tpl_def": "AVXmerm0.def",
+   "tpl_class": 52
+  },
+  {
+   "kind": "mermaid",
+   "x": 63,
+   "y": 29,
+   "z": 0,
+   "tpl": 304,
+   "tpl_def": "AVXmerm0.def",
+   "tpl_class": 52
+  },
+  {
+   "kind": "mermaid",
+   "x": 18,
+   "y": 48,
+   "z": 0,
+   "tpl": 304,
+   "tpl_def": "AVXmerm0.def",
+   "tpl_class": 52
+  },
+  {
+   "kind": "survivor",
+   "x": 7,
+   "y": 50,
+   "z": 0,
+   "tpl": 195,
+   "tpl_def": "AVAsurv0.def",
+   "tpl_class": 86
+  },
+  {
+   "kind": "survivor",
+   "x": 10,
+   "y": 22,
+   "z": 0,
+   "tpl": 195,
+   "tpl_def": "AVAsurv0.def",
+   "tpl_class": 86
+  },
+  {
+   "kind": "survivor",
+   "x": 6,
+   "y": 51,
+   "z": 0,
+   "tpl": 195,
+   "tpl_def": "AVAsurv0.def",
+   "tpl_class": 86
+  },
+  {
+   "kind": "survivor",
+   "x": 67,
+   "y": 35,
+   "z": 0,
+   "tpl": 195,
+   "tpl_def": "AVAsurv0.def",
+   "tpl_class": 86
+  },
+  {
+   "kind": "pandora",
+   "x": 27,
+   "y": 2,
+   "z": 1,
+   "tpl": 442,
+   "tpl_def": "AVA0128.def",
+   "tpl_class": 6,
+   "type": "pandora",
+   "msg": "A sealed vault of the border wardens. Break their watch and claim what the old lords left.",
+   "guard": [
+    [
+     41,
+     2
+    ],
+    [
+     27,
+     3
+    ]
+   ],
+   "exp": 1500,
+   "gold": 500,
+   "artifacts": [
+    36
+   ]
+  },
+  {
+   "kind": "pandora",
+   "x": 39,
+   "y": 8,
+   "z": 1,
+   "tpl": 442,
+   "tpl_def": "AVA0128.def",
+   "tpl_class": 6,
+   "type": "pandora",
+   "msg": "The guardians of the cache do not intend to share it.",
+   "guard": [
+    [
+     25,
+     3
+    ],
+    [
+     21,
+     2
+    ]
+   ],
+   "exp": 2000,
+   "gold": 600,
+   "artifacts": []
+  },
+  {
+   "kind": "pandora",
+   "x": 30,
+   "y": 68,
+   "z": 1,
+   "tpl": 442,
+   "tpl_def": "AVA0128.def",
+   "tpl_class": 6,
+   "type": "pandora",
+   "msg": "A hum rises from the box. The keepers are old, but they still bite.",
+   "guard": [
+    [
+     51,
+     2
+    ],
+    [
+     37,
+     2
+    ]
+   ],
+   "exp": 2500,
+   "gold": 800,
+   "artifacts": [
+    98
+   ]
+  }
+ ]
+}

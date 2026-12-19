@@ -1,0 +1,2 @@
+c135b07fdaee8e96f605415c569d13b1  /home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/Hourglass 2.h3m
+bd95bbc5790d8a03202de2d2b67f7127  /home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/REBELS2.H3M

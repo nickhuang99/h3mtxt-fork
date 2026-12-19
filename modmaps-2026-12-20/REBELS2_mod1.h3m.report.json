@@ -1,0 +1,453 @@
+{
+ "file": "REBELS2_mod1.h3m",
+ "src": "/home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/REBELS2.H3M",
+ "src_md5": "bd95bbc5790d8a03202de2d2b67f7127",
+ "seed": 20261221,
+ "map_size": 72,
+ "levels": 2,
+ "h3mtxt_rc": {
+  "write": 0,
+  "readback": 0,
+  "roundtrip_write": 0
+ },
+ "md5_out": "7da65b4df235e8b74d71497cecc6e895",
+ "md5_roundtrip": "7da65b4df235e8b74d71497cecc6e895",
+ "md5_match": true,
+ "roundtrip_payload_identical": true,
+ "bytes": 29258,
+ "objects_before": 1277,
+ "objects_after": 1316,
+ "objects_readback": 1316,
+ "orig_objects_intact": true,
+ "main_towns": [],
+ "main_town_hits_in_added": [],
+ "collisions_with_existing_coords": [],
+ "added_counts": {
+  "flotsam": 20,
+  "seachest": 8,
+  "mermaid": 0,
+  "survivor": 0,
+  "shipwreck": 0,
+  "buoy": 0,
+  "chest": 4,
+  "floating_resource": 3,
+  "sea_monster": 0,
+  "goodies": 4
+ },
+ "added": [
+  {
+   "kind": "flotsam",
+   "x": 39,
+   "y": 48,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 34,
+   "y": 49,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 23,
+   "y": 54,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 32,
+   "y": 38,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 42,
+   "y": 43,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 41,
+   "y": 34,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 51,
+   "y": 25,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 55,
+   "y": 22,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 42,
+   "y": 42,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 52,
+   "y": 24,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 54,
+   "y": 23,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 40,
+   "y": 48,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 22,
+   "y": 52,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 38,
+   "y": 52,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 22,
+   "y": 61,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 23,
+   "y": 59,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 20,
+   "y": 63,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 54,
+   "y": 21,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 21,
+   "y": 63,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "flotsam",
+   "x": 25,
+   "y": 61,
+   "z": 1,
+   "tpl": 440,
+   "tpl_def": "AVAflot0.def",
+   "tpl_class": 29
+  },
+  {
+   "kind": "seachest",
+   "x": 29,
+   "y": 56,
+   "z": 1,
+   "tpl": 476,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 14,
+   "y": 51,
+   "z": 1,
+   "tpl": 476,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 52,
+   "y": 29,
+   "z": 1,
+   "tpl": 476,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 46,
+   "y": 36,
+   "z": 1,
+   "tpl": 476,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 47,
+   "y": 32,
+   "z": 1,
+   "tpl": 476,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 45,
+   "y": 36,
+   "z": 1,
+   "tpl": 476,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 45,
+   "y": 37,
+   "z": 1,
+   "tpl": 476,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "seachest",
+   "x": 37,
+   "y": 40,
+   "z": 1,
+   "tpl": 476,
+   "tpl_def": "AVXccht0.def",
+   "tpl_class": 82
+  },
+  {
+   "kind": "chest",
+   "x": 17,
+   "y": 45,
+   "z": 1,
+   "tpl": 187,
+   "tpl_def": "AVTchst0.def",
+   "tpl_class": 101
+  },
+  {
+   "kind": "chest",
+   "x": 12,
+   "y": 59,
+   "z": 1,
+   "tpl": 187,
+   "tpl_def": "AVTchst0.def",
+   "tpl_class": 101
+  },
+  {
+   "kind": "chest",
+   "x": 12,
+   "y": 58,
+   "z": 1,
+   "tpl": 187,
+   "tpl_def": "AVTchst0.def",
+   "tpl_class": 101
+  },
+  {
+   "kind": "chest",
+   "x": 13,
+   "y": 61,
+   "z": 1,
+   "tpl": 187,
+   "tpl_def": "AVTchst0.def",
+   "tpl_class": 101
+  },
+  {
+   "kind": "floating_resource",
+   "x": 50,
+   "y": 20,
+   "z": 1,
+   "tpl": 180,
+   "tpl_def": "AVTgold0.def",
+   "tpl_class": 79
+  },
+  {
+   "kind": "floating_resource",
+   "x": 16,
+   "y": 65,
+   "z": 1,
+   "tpl": 179,
+   "tpl_def": "AVTwood0.def",
+   "tpl_class": 79
+  },
+  {
+   "kind": "floating_resource",
+   "x": 18,
+   "y": 49,
+   "z": 1,
+   "tpl": 179,
+   "tpl_def": "AVTwood0.def",
+   "tpl_class": 79
+  },
+  {
+   "kind": "pandora",
+   "x": 44,
+   "y": 7,
+   "z": 0,
+   "tpl": 481,
+   "tpl_def": "AVA0128.def",
+   "tpl_class": 6,
+   "type": "pandora",
+   "msg": "A warden vault of the old campaign. The guards are few, the reward is not.",
+   "guard": [
+    [
+     41,
+     2
+    ],
+    [
+     27,
+     3
+    ]
+   ],
+   "exp": 1500,
+   "gold": 500,
+   "artifacts": [
+    36
+   ]
+  },
+  {
+   "kind": "pandora",
+   "x": 17,
+   "y": 5,
+   "z": 0,
+   "tpl": 481,
+   "tpl_def": "AVA0128.def",
+   "tpl_class": 6,
+   "type": "pandora",
+   "msg": "The box is sealed. The keepers will not let you pass without a fight.",
+   "guard": [
+    [
+     25,
+     3
+    ],
+    [
+     21,
+     2
+    ]
+   ],
+   "exp": 2000,
+   "gold": 600,
+   "artifacts": []
+  },
+  {
+   "kind": "pandora",
+   "x": 60,
+   "y": 28,
+   "z": 0,
+   "tpl": 481,
+   "tpl_def": "AVA0128.def",
+   "tpl_class": 6,
+   "type": "pandora",
+   "msg": "A relic cache - guarded by what remains of the border patrol.",
+   "guard": [
+    [
+     51,
+     2
+    ],
+    [
+     37,
+     2
+    ]
+   ],
+   "exp": 2500,
+   "gold": 800,
+   "artifacts": [
+    98
+   ]
+  },
+  {
+   "kind": "event",
+   "x": 42,
+   "y": 46,
+   "z": 0,
+   "tpl": 193,
+   "tpl_def": "AVZevnt0.def",
+   "tpl_class": 26,
+   "type": "event",
+   "msg": "A travelling merchant leaves a purse of gold and a band of free swords to whoever frees the road.",
+   "exp": 1000,
+   "gold": 800,
+   "reward_creatures": [
+    [
+     16,
+     8
+    ],
+    [
+     17,
+     2
+    ]
+   ]
+  }
+ ]
+}
