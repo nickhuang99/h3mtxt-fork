@@ -1,0 +1,1594 @@
+{
+ "h3mtxt_md5": "4a77b5dc58bd9d33d338c6deff85716e",
+ "builds": [
+  {
+   "file": "Middle-Earth-sea-surprise.h3m",
+   "md5": "ca055278f7f8f0f0631c285aa5cc5dd7",
+   "bytes": 122706,
+   "src": "/home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/Middle Earth.h3m",
+   "src_md5": "a4e00b202f3c345d94b8393e2743f2f9",
+   "h3mtxt_md5": "4a77b5dc58bd9d33d338c6deff85716e",
+   "h3mtxt_rc": {
+    "write": 0,
+    "read": 0,
+    "roundtrip": 0
+   },
+   "roundtrip_md5": "ca055278f7f8f0f0631c285aa5cc5dd7",
+   "roundtrip_payload_identical": true,
+   "roundtrip_md5_equal": true,
+   "objects_before": 10381,
+   "objects_after": 10530,
+   "templates_before": 759,
+   "templates_after": 759,
+   "templates_appended": [],
+   "sea_classes_count_after": {
+    "11": 13,
+    "29": 131,
+    "52": 9,
+    "54": 80,
+    "59": 8,
+    "82": 71,
+    "85": 16,
+    "86": 19,
+    "101": 231,
+    "111": 6
+   },
+   "before": {
+    "water_tiles": 4886,
+    "sea_feature_objects": 163,
+    "sea_by_class": {
+     "11": 7,
+     "29": 71,
+     "52": 1,
+     "59": 4,
+     "82": 53,
+     "85": 8,
+     "86": 11,
+     "101": 2,
+     "111": 6
+    },
+    "monsters_on_water": 0,
+    "density_per_1000_sea_feature": 33.4,
+    "density_per_1000_with_monsters": 33.4,
+    "out_of_range_objects_untouched": 27
+   },
+   "after": {
+    "water_tiles": 4886,
+    "sea_feature_objects": 275,
+    "sea_by_class": {
+     "11": 13,
+     "29": 131,
+     "52": 9,
+     "59": 8,
+     "82": 71,
+     "85": 16,
+     "86": 19,
+     "101": 2,
+     "111": 6
+    },
+    "monsters_on_water": 6,
+    "density_per_1000_sea_feature": 56.3,
+    "density_per_1000_with_monsters": 57.5,
+    "out_of_range_objects_untouched": 27
+   },
+   "added_counts": {
+    "flotsam": 60,
+    "seachest": 18,
+    "mermaid": 8,
+    "survivor": 8,
+    "shipwreck": 8,
+    "buoy": 6,
+    "bottle": 4,
+    "resource": 20,
+    "monster": 6,
+    "pandora": 6,
+    "event": 5
+   },
+   "added_total": 149,
+   "coords_sample": {
+    "flotsam": [
+     [
+      5,
+      101,
+      0
+     ],
+     [
+      26,
+      140,
+      0
+     ],
+     [
+      13,
+      91,
+      0
+     ]
+    ],
+    "seachest": [
+     [
+      33,
+      124,
+      0
+     ],
+     [
+      2,
+      126,
+      0
+     ],
+     [
+      27,
+      118,
+      0
+     ]
+    ],
+    "mermaid": [
+     [
+      11,
+      103,
+      0
+     ],
+     [
+      6,
+      126,
+      0
+     ],
+     [
+      47,
+      109,
+      0
+     ]
+    ],
+    "survivor": [
+     [
+      35,
+      111,
+      0
+     ],
+     [
+      44,
+      138,
+      0
+     ],
+     [
+      51,
+      135,
+      0
+     ]
+    ],
+    "shipwreck": [
+     [
+      68,
+      134,
+      0
+     ],
+     [
+      38,
+      106,
+      0
+     ],
+     [
+      4,
+      11,
+      0
+     ]
+    ],
+    "buoy": [
+     [
+      51,
+      127,
+      0
+     ],
+     [
+      23,
+      120,
+      0
+     ],
+     [
+      34,
+      127,
+      0
+     ]
+    ],
+    "bottle": [
+     [
+      24,
+      115,
+      0
+     ],
+     [
+      50,
+      121,
+      0
+     ],
+     [
+      17,
+      2,
+      0
+     ]
+    ],
+    "resource": [
+     [
+      68,
+      128,
+      0
+     ],
+     [
+      3,
+      141,
+      0
+     ],
+     [
+      2,
+      110,
+      0
+     ]
+    ],
+    "monster": [
+     [
+      53,
+      104,
+      0
+     ],
+     [
+      2,
+      98,
+      0
+     ],
+     [
+      24,
+      125,
+      0
+     ]
+    ],
+    "pandora": [
+     [
+      137,
+      103,
+      1
+     ],
+     [
+      134,
+      28,
+      1
+     ],
+     [
+      42,
+      39,
+      1
+     ]
+    ],
+    "event": [
+     [
+      136,
+      112,
+      1
+     ],
+     [
+      87,
+      43,
+      1
+     ],
+     [
+      27,
+      19,
+      1
+     ]
+    ]
+   },
+   "added_seed": 20261220,
+   "pandora": [
+    {
+     "coord": [
+      137,
+      103,
+      1
+     ],
+     "exp": 8000,
+     "gold": 4000,
+     "guard": [
+      [
+       13,
+       2
+      ],
+      [
+       27,
+       2
+      ]
+     ],
+     "artifact": [
+      36
+     ],
+     "creature": [
+      41,
+      4
+     ],
+     "message": "The wardens fall; the old vault opens. Take what the lords left behind."
+    },
+    {
+     "coord": [
+      134,
+      28,
+      1
+     ],
+     "exp": 10000,
+     "gold": 5000,
+     "guard": [
+      [
+       37,
+       3
+      ],
+      [
+       25,
+       4
+      ]
+     ],
+     "artifact": [
+      98
+     ],
+     "creature": [
+      79,
+      3
+     ],
+     "message": "A sealed cache. The guardians will not let you pass without a fight."
+    },
+    {
+     "coord": [
+      42,
+      39,
+      1
+     ],
+     "exp": 6000,
+     "gold": 3000,
+     "guard": [
+      [
+       51,
+       2
+      ],
+      [
+       65,
+       2
+      ]
+     ],
+     "artifact": [],
+     "creature": [
+      13,
+      5
+     ],
+     "message": "Scouts' cache - guarded by what remains of the border patrol."
+    },
+    {
+     "coord": [
+      107,
+      107,
+      0
+     ],
+     "exp": 12000,
+     "gold": 6000,
+     "guard": [
+      [
+       83,
+       2
+      ]
+     ],
+     "artifact": [
+      123
+     ],
+     "creature": [
+      65,
+      4
+     ],
+     "message": "The box hums with power. Break its seal and claim the reward."
+    },
+    {
+     "coord": [
+      122,
+      109,
+      0
+     ],
+     "exp": 10000,
+     "gold": 5000,
+     "guard": [
+      [
+       41,
+       1
+      ],
+      [
+       95,
+       2
+      ]
+     ],
+     "artifact": [
+      92
+     ],
+     "creature": [
+      133,
+      2
+     ],
+     "message": "A vault of the deep. The keepers are old, but they still bite."
+    },
+    {
+     "coord": [
+      37,
+      14,
+      1
+     ],
+     "exp": 8000,
+     "gold": 4000,
+     "guard": [
+      [
+       13,
+       2
+      ],
+      [
+       51,
+       1
+      ]
+     ],
+     "artifact": [
+      115
+     ],
+     "creature": [
+      115,
+      6
+     ],
+     "message": "The last gift of the renegade mage - guarded, as everything here is."
+    }
+   ],
+   "events": [
+    {
+     "coord": [
+      136,
+      112,
+      1
+     ],
+     "name": "Merchant's purse",
+     "exp": 500,
+     "resources": {
+      "gold": 2000
+     },
+     "skills": [],
+     "spells": [],
+     "creatures": [],
+     "message": "A travelling merchant leaves a purse of gold for whoever frees the road."
+    },
+    {
+     "coord": [
+      87,
+      43,
+      1
+     ],
+     "name": "Old battlefield",
+     "exp": 0,
+     "resources": {
+      "ore": 6,
+      "wood": 6,
+      "gold": 500
+     },
+     "skills": [],
+     "spells": [],
+     "creatures": [],
+     "message": "Crates of ore and wood from the last war still lie here."
+    },
+    {
+     "coord": [
+      27,
+      19,
+      1
+     ],
+     "name": "Mercenaries' bargain",
+     "exp": 1000,
+     "resources": {},
+     "skills": [],
+     "spells": [],
+     "creatures": [
+      [
+       37,
+       4
+      ]
+     ],
+     "message": "A band of free swords joins you for a share of the loot."
+    },
+    {
+     "coord": [
+      113,
+      86,
+      0
+     ],
+     "name": "Seer's blessing",
+     "exp": 1000,
+     "resources": {},
+     "skills": [],
+     "spells": [
+      41
+     ],
+     "creatures": [],
+     "message": "A wandering seer teaches a new spell before moving on."
+    },
+    {
+     "coord": [
+      19,
+      43,
+      0
+     ],
+     "name": "Tactician's lesson",
+     "exp": 1500,
+     "resources": {},
+     "skills": [
+      {
+       "type": 7,
+       "level": 2
+      }
+     ],
+     "spells": [],
+     "creatures": [],
+     "message": "A retired general teaches the finer points of leadership."
+    }
+   ],
+   "checks": {
+    "old_objects_prefix_unchanged": true,
+    "old_templates_prefix_unchanged": true,
+    "tiles_unchanged": true,
+    "main_town_hits": [],
+    "collisions_with_old_coords": [],
+    "ok": true
+   },
+   "main_towns": {},
+   "players_human": [
+    "blue",
+    "tan",
+    "teal"
+   ]
+  },
+  {
+   "file": "Middle-Earth-4-sea-surprise.h3m",
+   "md5": "0194dd3f4b39ba213619f0695fdb2b0e",
+   "bytes": 109101,
+   "src": "/home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/Middle Earth 4.h3m",
+   "src_md5": "4c5c9abe5c113449fc02cc7e9bc69baa",
+   "h3mtxt_md5": "4a77b5dc58bd9d33d338c6deff85716e",
+   "h3mtxt_rc": {
+    "write": 0,
+    "read": 0,
+    "roundtrip": 0
+   },
+   "roundtrip_md5": "0194dd3f4b39ba213619f0695fdb2b0e",
+   "roundtrip_payload_identical": true,
+   "roundtrip_md5_equal": true,
+   "objects_before": 6782,
+   "objects_after": 6927,
+   "templates_before": 817,
+   "templates_after": 818,
+   "templates_appended": [
+    {
+     "index": 817,
+     "def": "AVA0128.def",
+     "object_class": 6,
+     "reason": "map has NO class-6 template; verbatim shape of AVA0128.def as carried verbatim by Middle Earth / LOTR same-series maps"
+    }
+   ],
+   "sea_classes_count_after": {
+    "11": 7,
+    "29": 91,
+    "52": 9,
+    "54": 279,
+    "82": 45,
+    "85": 14,
+    "86": 16,
+    "101": 191
+   },
+   "before": {
+    "water_tiles": 5843,
+    "sea_feature_objects": 74,
+    "sea_by_class": {
+     "11": 1,
+     "29": 31,
+     "52": 1,
+     "82": 27,
+     "85": 6,
+     "86": 8
+    },
+    "monsters_on_water": 1,
+    "density_per_1000_sea_feature": 12.7,
+    "density_per_1000_with_monsters": 12.8,
+    "out_of_range_objects_untouched": 40
+   },
+   "after": {
+    "water_tiles": 5843,
+    "sea_feature_objects": 182,
+    "sea_by_class": {
+     "11": 7,
+     "29": 91,
+     "52": 9,
+     "82": 45,
+     "85": 14,
+     "86": 16
+    },
+    "monsters_on_water": 7,
+    "density_per_1000_sea_feature": 31.1,
+    "density_per_1000_with_monsters": 32.3,
+    "out_of_range_objects_untouched": 40
+   },
+   "added_counts": {
+    "flotsam": 60,
+    "seachest": 18,
+    "mermaid": 8,
+    "survivor": 8,
+    "shipwreck": 8,
+    "buoy": 6,
+    "resource": 20,
+    "monster": 6,
+    "pandora": 6,
+    "event": 5
+   },
+   "added_total": 145,
+   "coords_sample": {
+    "flotsam": [
+     [
+      27,
+      124,
+      0
+     ],
+     [
+      39,
+      130,
+      0
+     ],
+     [
+      61,
+      125,
+      0
+     ]
+    ],
+    "seachest": [
+     [
+      53,
+      129,
+      0
+     ],
+     [
+      9,
+      93,
+      0
+     ],
+     [
+      2,
+      113,
+      0
+     ]
+    ],
+    "mermaid": [
+     [
+      31,
+      120,
+      0
+     ],
+     [
+      93,
+      37,
+      1
+     ],
+     [
+      7,
+      53,
+      0
+     ]
+    ],
+    "survivor": [
+     [
+      22,
+      110,
+      0
+     ],
+     [
+      36,
+      138,
+      0
+     ],
+     [
+      7,
+      113,
+      0
+     ]
+    ],
+    "shipwreck": [
+     [
+      35,
+      141,
+      0
+     ],
+     [
+      72,
+      134,
+      0
+     ],
+     [
+      54,
+      139,
+      0
+     ]
+    ],
+    "buoy": [
+     [
+      61,
+      120,
+      0
+     ],
+     [
+      39,
+      115,
+      0
+     ],
+     [
+      68,
+      140,
+      0
+     ]
+    ],
+    "resource": [
+     [
+      65,
+      131,
+      0
+     ],
+     [
+      57,
+      132,
+      0
+     ],
+     [
+      78,
+      118,
+      0
+     ]
+    ],
+    "monster": [
+     [
+      111,
+      48,
+      1
+     ],
+     [
+      11,
+      114,
+      0
+     ],
+     [
+      19,
+      108,
+      0
+     ]
+    ],
+    "pandora": [
+     [
+      72,
+      29,
+      0
+     ],
+     [
+      99,
+      137,
+      0
+     ],
+     [
+      127,
+      101,
+      0
+     ]
+    ],
+    "event": [
+     [
+      126,
+      8,
+      0
+     ],
+     [
+      91,
+      28,
+      0
+     ],
+     [
+      91,
+      80,
+      0
+     ]
+    ]
+   },
+   "added_seed": 20261221,
+   "pandora": [
+    {
+     "coord": [
+      72,
+      29,
+      0
+     ],
+     "exp": 8000,
+     "gold": 4000,
+     "guard": [
+      [
+       13,
+       2
+      ],
+      [
+       27,
+       2
+      ]
+     ],
+     "artifact": [
+      36
+     ],
+     "creature": [
+      41,
+      4
+     ],
+     "message": "The wardens fall; the old vault opens. Take what the lords left behind."
+    },
+    {
+     "coord": [
+      99,
+      137,
+      0
+     ],
+     "exp": 10000,
+     "gold": 5000,
+     "guard": [
+      [
+       37,
+       3
+      ],
+      [
+       25,
+       4
+      ]
+     ],
+     "artifact": [
+      98
+     ],
+     "creature": [
+      79,
+      3
+     ],
+     "message": "A sealed cache. The guardians will not let you pass without a fight."
+    },
+    {
+     "coord": [
+      127,
+      101,
+      0
+     ],
+     "exp": 6000,
+     "gold": 3000,
+     "guard": [
+      [
+       51,
+       2
+      ],
+      [
+       65,
+       2
+      ]
+     ],
+     "artifact": [],
+     "creature": [
+      13,
+      5
+     ],
+     "message": "Scouts' cache - guarded by what remains of the border patrol."
+    },
+    {
+     "coord": [
+      35,
+      28,
+      0
+     ],
+     "exp": 12000,
+     "gold": 6000,
+     "guard": [
+      [
+       83,
+       2
+      ]
+     ],
+     "artifact": [
+      123
+     ],
+     "creature": [
+      65,
+      4
+     ],
+     "message": "The box hums with power. Break its seal and claim the reward."
+    },
+    {
+     "coord": [
+      115,
+      28,
+      0
+     ],
+     "exp": 10000,
+     "gold": 5000,
+     "guard": [
+      [
+       41,
+       1
+      ],
+      [
+       95,
+       2
+      ]
+     ],
+     "artifact": [
+      92
+     ],
+     "creature": [
+      133,
+      2
+     ],
+     "message": "A vault of the deep. The keepers are old, but they still bite."
+    },
+    {
+     "coord": [
+      69,
+      82,
+      0
+     ],
+     "exp": 8000,
+     "gold": 4000,
+     "guard": [
+      [
+       13,
+       2
+      ],
+      [
+       51,
+       1
+      ]
+     ],
+     "artifact": [
+      115
+     ],
+     "creature": [
+      115,
+      6
+     ],
+     "message": "The last gift of the renegade mage - guarded, as everything here is."
+    }
+   ],
+   "events": [
+    {
+     "coord": [
+      126,
+      8,
+      0
+     ],
+     "name": "Merchant's purse",
+     "exp": 500,
+     "resources": {
+      "gold": 2000
+     },
+     "skills": [],
+     "spells": [],
+     "creatures": [],
+     "message": "A travelling merchant leaves a purse of gold for whoever frees the road."
+    },
+    {
+     "coord": [
+      91,
+      28,
+      0
+     ],
+     "name": "Old battlefield",
+     "exp": 0,
+     "resources": {
+      "ore": 6,
+      "wood": 6,
+      "gold": 500
+     },
+     "skills": [],
+     "spells": [],
+     "creatures": [],
+     "message": "Crates of ore and wood from the last war still lie here."
+    },
+    {
+     "coord": [
+      91,
+      80,
+      0
+     ],
+     "name": "Mercenaries' bargain",
+     "exp": 1000,
+     "resources": {},
+     "skills": [],
+     "spells": [],
+     "creatures": [
+      [
+       37,
+       4
+      ]
+     ],
+     "message": "A band of free swords joins you for a share of the loot."
+    },
+    {
+     "coord": [
+      121,
+      110,
+      0
+     ],
+     "name": "Seer's blessing",
+     "exp": 1000,
+     "resources": {},
+     "skills": [],
+     "spells": [
+      41
+     ],
+     "creatures": [],
+     "message": "A wandering seer teaches a new spell before moving on."
+    },
+    {
+     "coord": [
+      82,
+      16,
+      0
+     ],
+     "name": "Tactician's lesson",
+     "exp": 1500,
+     "resources": {},
+     "skills": [
+      {
+       "type": 7,
+       "level": 2
+      }
+     ],
+     "spells": [],
+     "creatures": [],
+     "message": "A retired general teaches the finer points of leadership."
+    }
+   ],
+   "checks": {
+    "old_objects_prefix_unchanged": true,
+    "old_templates_prefix_unchanged": true,
+    "tiles_unchanged": true,
+    "main_town_hits": [],
+    "collisions_with_old_coords": [],
+    "ok": true
+   },
+   "main_towns": {
+    "red": {
+     "x": 137,
+     "y": 105,
+     "z": 0
+    },
+    "blue": {
+     "x": 70,
+     "y": 72,
+     "z": 0
+    },
+    "tan": {
+     "x": 107,
+     "y": 105,
+     "z": 0
+    },
+    "green": {
+     "x": 67,
+     "y": 34,
+     "z": 0
+    },
+    "orange": {
+     "x": 133,
+     "y": 18,
+     "z": 0
+    },
+    "purple": {
+     "x": 97,
+     "y": 134,
+     "z": 0
+    },
+    "teal": {
+     "x": 87,
+     "y": 89,
+     "z": 0
+    },
+    "pink": {
+     "x": 70,
+     "y": 13,
+     "z": 0
+    }
+   },
+   "players_human": [
+    "red",
+    "blue",
+    "tan",
+    "green",
+    "orange",
+    "purple",
+    "teal",
+    "pink"
+   ]
+  },
+  {
+   "file": "LOTR-3.0-sea-surprise.h3m",
+   "md5": "4670a635384d3ecd2a5c125e4bd2869b",
+   "bytes": 154461,
+   "src": "/home/nick/.wine32/drive_c/GOG Games/HoMM 3 Complete/Maps-FULL-backup-20261218-2052/Lord of the Rings 3.0.h3m",
+   "src_md5": "9c47c988ad396979b006717532b85658",
+   "h3mtxt_md5": "4a77b5dc58bd9d33d338c6deff85716e",
+   "h3mtxt_rc": {
+    "write": 0,
+    "read": 0,
+    "roundtrip": 0
+   },
+   "roundtrip_md5": "4670a635384d3ecd2a5c125e4bd2869b",
+   "roundtrip_payload_identical": true,
+   "roundtrip_md5_equal": true,
+   "objects_before": 13677,
+   "objects_after": 13730,
+   "templates_before": 1163,
+   "templates_after": 1163,
+   "templates_appended": [],
+   "sea_classes_count_after": {
+    "11": 22,
+    "29": 127,
+    "52": 11,
+    "54": 392,
+    "59": 9,
+    "82": 103,
+    "85": 54,
+    "86": 24,
+    "101": 51,
+    "111": 3
+   },
+   "before": {
+    "water_tiles": 9498,
+    "sea_feature_objects": 318,
+    "sea_by_class": {
+     "11": 19,
+     "29": 112,
+     "52": 8,
+     "59": 7,
+     "82": 99,
+     "85": 50,
+     "86": 20,
+     "111": 3
+    },
+    "monsters_on_water": 21,
+    "density_per_1000_sea_feature": 33.5,
+    "density_per_1000_with_monsters": 35.7,
+    "out_of_range_objects_untouched": 139
+   },
+   "after": {
+    "water_tiles": 9498,
+    "sea_feature_objects": 353,
+    "sea_by_class": {
+     "11": 22,
+     "29": 127,
+     "52": 11,
+     "59": 9,
+     "82": 103,
+     "85": 54,
+     "86": 24,
+     "111": 3
+    },
+    "monsters_on_water": 24,
+    "density_per_1000_sea_feature": 37.2,
+    "density_per_1000_with_monsters": 39.7,
+    "out_of_range_objects_untouched": 139
+   },
+   "added_counts": {
+    "flotsam": 15,
+    "seachest": 4,
+    "mermaid": 3,
+    "survivor": 4,
+    "shipwreck": 4,
+    "buoy": 3,
+    "bottle": 2,
+    "resource": 6,
+    "monster": 3,
+    "pandora": 5,
+    "event": 4
+   },
+   "added_total": 53,
+   "coords_sample": {
+    "flotsam": [
+     [
+      3,
+      13,
+      0
+     ],
+     [
+      48,
+      125,
+      0
+     ],
+     [
+      18,
+      108,
+      0
+     ]
+    ],
+    "seachest": [
+     [
+      87,
+      119,
+      1
+     ],
+     [
+      11,
+      105,
+      0
+     ],
+     [
+      17,
+      84,
+      0
+     ]
+    ],
+    "mermaid": [
+     [
+      95,
+      92,
+      0
+     ],
+     [
+      18,
+      74,
+      0
+     ],
+     [
+      27,
+      132,
+      1
+     ]
+    ],
+    "survivor": [
+     [
+      6,
+      117,
+      0
+     ],
+     [
+      40,
+      8,
+      0
+     ],
+     [
+      24,
+      113,
+      0
+     ]
+    ],
+    "shipwreck": [
+     [
+      10,
+      111,
+      0
+     ],
+     [
+      10,
+      70,
+      0
+     ],
+     [
+      79,
+      125,
+      0
+     ]
+    ],
+    "buoy": [
+     [
+      21,
+      116,
+      0
+     ],
+     [
+      101,
+      101,
+      1
+     ],
+     [
+      91,
+      104,
+      1
+     ]
+    ],
+    "bottle": [
+     [
+      98,
+      121,
+      1
+     ],
+     [
+      85,
+      98,
+      1
+     ]
+    ],
+    "resource": [
+     [
+      19,
+      101,
+      0
+     ],
+     [
+      31,
+      105,
+      0
+     ],
+     [
+      98,
+      105,
+      1
+     ]
+    ],
+    "monster": [
+     [
+      21,
+      113,
+      0
+     ],
+     [
+      21,
+      85,
+      0
+     ],
+     [
+      14,
+      73,
+      0
+     ]
+    ],
+    "pandora": [
+     [
+      60,
+      73,
+      0
+     ],
+     [
+      123,
+      118,
+      0
+     ],
+     [
+      120,
+      29,
+      0
+     ]
+    ],
+    "event": [
+     [
+      116,
+      117,
+      0
+     ],
+     [
+      33,
+      70,
+      0
+     ],
+     [
+      49,
+      26,
+      0
+     ]
+    ]
+   },
+   "added_seed": 20261222,
+   "pandora": [
+    {
+     "coord": [
+      60,
+      73,
+      0
+     ],
+     "exp": 8000,
+     "gold": 4000,
+     "guard": [
+      [
+       13,
+       2
+      ],
+      [
+       27,
+       2
+      ]
+     ],
+     "artifact": [
+      36
+     ],
+     "creature": [
+      41,
+      4
+     ],
+     "message": "The wardens fall; the old vault opens. Take what the lords left behind."
+    },
+    {
+     "coord": [
+      123,
+      118,
+      0
+     ],
+     "exp": 10000,
+     "gold": 5000,
+     "guard": [
+      [
+       37,
+       3
+      ],
+      [
+       25,
+       4
+      ]
+     ],
+     "artifact": [
+      98
+     ],
+     "creature": [
+      79,
+      3
+     ],
+     "message": "A sealed cache. The guardians will not let you pass without a fight."
+    },
+    {
+     "coord": [
+      120,
+      29,
+      0
+     ],
+     "exp": 6000,
+     "gold": 3000,
+     "guard": [
+      [
+       51,
+       2
+      ],
+      [
+       65,
+       2
+      ]
+     ],
+     "artifact": [],
+     "creature": [
+      13,
+      5
+     ],
+     "message": "Scouts' cache - guarded by what remains of the border patrol."
+    },
+    {
+     "coord": [
+      41,
+      81,
+      0
+     ],
+     "exp": 12000,
+     "gold": 6000,
+     "guard": [
+      [
+       83,
+       2
+      ]
+     ],
+     "artifact": [
+      123
+     ],
+     "creature": [
+      65,
+      4
+     ],
+     "message": "The box hums with power. Break its seal and claim the reward."
+    },
+    {
+     "coord": [
+      89,
+      58,
+      0
+     ],
+     "exp": 10000,
+     "gold": 5000,
+     "guard": [
+      [
+       41,
+       1
+      ],
+      [
+       95,
+       2
+      ]
+     ],
+     "artifact": [
+      92
+     ],
+     "creature": [
+      133,
+      2
+     ],
+     "message": "A vault of the deep. The keepers are old, but they still bite."
+    }
+   ],
+   "events": [
+    {
+     "coord": [
+      116,
+      117,
+      0
+     ],
+     "name": "Merchant's purse",
+     "exp": 500,
+     "resources": {
+      "gold": 2000
+     },
+     "skills": [],
+     "spells": [],
+     "creatures": [],
+     "message": "A travelling merchant leaves a purse of gold for whoever frees the road."
+    },
+    {
+     "coord": [
+      33,
+      70,
+      0
+     ],
+     "name": "Old battlefield",
+     "exp": 0,
+     "resources": {
+      "ore": 6,
+      "wood": 6,
+      "gold": 500
+     },
+     "skills": [],
+     "spells": [],
+     "creatures": [],
+     "message": "Crates of ore and wood from the last war still lie here."
+    },
+    {
+     "coord": [
+      49,
+      26,
+      0
+     ],
+     "name": "Mercenaries' bargain",
+     "exp": 1000,
+     "resources": {},
+     "skills": [],
+     "spells": [],
+     "creatures": [
+      [
+       37,
+       4
+      ]
+     ],
+     "message": "A band of free swords joins you for a share of the loot."
+    },
+    {
+     "coord": [
+      76,
+      20,
+      0
+     ],
+     "name": "Seer's blessing",
+     "exp": 1000,
+     "resources": {},
+     "skills": [],
+     "spells": [
+      41
+     ],
+     "creatures": [],
+     "message": "A wandering seer teaches a new spell before moving on."
+    }
+   ],
+   "checks": {
+    "old_objects_prefix_unchanged": true,
+    "old_templates_prefix_unchanged": true,
+    "tiles_unchanged": true,
+    "main_town_hits": [],
+    "collisions_with_old_coords": [],
+    "ok": true
+   },
+   "main_towns": {
+    "red": {
+     "x": 30,
+     "y": 51,
+     "z": 0
+    }
+   },
+   "players_human": [
+    "red"
+   ]
+  }
+ ]
+}

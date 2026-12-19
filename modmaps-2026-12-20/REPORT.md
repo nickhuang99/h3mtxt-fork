@@ -100,3 +100,82 @@
 - **Old Legends 的 13 条拼写修正没逐条深究语义**（仅列 diff）；`Europe V1.3.txt` 文件与 Europe_v1.3.h3m 的对应关系未验证。
 - `REBELS2.H3M` 无 main_town 字段（players.main_town 缺失 = 该图玩家无指定主城），所以无撞位检查对 REBELS2 实际只覆盖既有对象坐标，没有 main_town 可撞。
 - ground clone 的推送走 close-out 通道，本次只 commit（见交付说明）。
+
+---
+
+# 3 张 XL(144x144) 历史事件/混战地图副本 — 海面 feature + 带守卫 Pandora + EVENT 好事（只增不改）
+
+task: 01a28c9b-666b-7eaa-aa76-1fd0ca50d10a
+产物目录（本 ground clone）: `/home/nick/workspace/01a28c9b-666b-7eaa-aa76-1fd0ca50d10a/modmaps-2026-12-20/`
+证据目录（session）: `/home/nick/.gopi/sessions/01a28c9b-666b-7eaa-aa76-1fd0ca50d10a/`
+
+## Completed
+
+- 3 张原图只读拷贝（源目录 `Maps-FULL-backup-20261218-2052`，原图 md5 改前改后一致），产物写入 ground clone `modmaps-2026-12-20/`。
+- 只增不改改图脚本 `build_modmaps.py`（可复跑 `python3 build_modmaps.py`，需在工作目录外运行也行，`HERE` 自动定位）：
+  - 把新增对象/template 以文本 splice 方式插入原 h3mtxt JSON（旧 objects/templates/tiles 逐字节保留）。
+  - 海面：3x3 全水（terrain_type==8）且 3x3 无对象的开阔水面，避开全部既有 objects 坐标与 `players.*.main_town.coordinates ±1`；模板只用该图自带 objects_templates；同类/交叉物件最小间距 3–8。
+  - 陆地：3x3 无水的路旁空位（避开旧对象与 main_town ±1，新增之间曼哈顿间距 ≥6），放带守卫 Pandora 盒与 EVENT 奖励。
+- 产物与报告：
+
+| 产物 | 源图（只读） | 源 md5 | 产物 md5 | 大小 | 旧对象数→新对象数 | 模板数 |
+|---|---|---|---|---|---|---|
+| `Middle-Earth-sea-surprise.h3m` | `Middle Earth.h3m` | `a4e00b202f3c345d94b8393e2743f2f9` | `ca055278f7f8f0f0631c285aa5cc5dd7` | 122706 | 10381→10530 | 759→759 |
+| `Middle-Earth-4-sea-surprise.h3m` | `Middle Earth 4.h3m` | `4c5c9abe5c113449fc02cc7e9bc69baa` | `0194dd3f4b39ba213619f0695fdb2b0e` | 109101 | 6782→6927 | 817→818 |
+| `LOTR-3.0-sea-surprise.h3m` | `Lord of the Rings 3.0.h3m` | `9c47c988ad396979b006717532b85658` | `4670a635384d3ecd2a5c125e4bd2869b` | 154461 | 13677→13730 | 1163→1163 |
+
+- 每张的 `.report.json` 里有：before/after 水格数、海面物件数（按 class）、水怪数、密度/1000、新增计数、坐标样例、全部新增坐标、检查项。
+- 门控：私有 `DISPLAY=:95`（自起 Xvfb 1200x800x24）+ 私有 `WINEPREFIX=/home/nick/.wine32-h3m-gate95`（`cp -a` 自 gate97，未碰 :0/:97/:89/:90 与 gate97/gate90 等他人 prefix）；`gate95-result.json` + 截图 `gate-shots/`。
+- 收尾：`WINEPREFIX=/home/nick/.wine32-h3m-gate95 wineserver -k`（无该 prefix 残留 wine 进程），Xvfb :95 已停，gate95 Maps 已清空（0 文件），无 HD_CRASH_LOG。
+
+## 改动清单
+
+### 海面 feature（class 11/29/52/59/82/85/86/79/54，全部用图自带模板）
+
+| 图 | before 水格 / 海面物件 / 水怪 → 密度 | after 水格 / 海面物件 / 水怪 → 密度 | 新增计数 |
+|---|---|---|---|
+| Middle Earth | 4886 / 163 / 0 → 33.4/1000 | 4886 / 275 / 6 → 57.5/1000 | flotsam 60, seachest 18, mermaid 8, survivor 8, shipwreck 8, buoy 6, bottle 4, floating resource 20, sea monster 6 |
+| Middle Earth 4 | 5843 / 74 / 1 → 12.8/1000 | 5843 / 182 / 7 → 32.3/1000 | flotsam 60, seachest 18, mermaid 8, survivor 8, shipwreck 8, buoy 6, floating resource 20, sea monster 6（该图无 bottle 模板，未加） |
+| LOTR 3.0 | 9498 / 318 / 21 → 35.7/1000 | 9498 / 353 / 24 → 39.7/1000 | flotsam 15, seachest 4, mermaid 3, survivor 4, shipwreck 4, buoy 3, bottle 2, floating resource 6, sea monster 3（原有已 35.7/1000，按要求少加） |
+
+水怪：class 54，模板为该图自带 AVWelma0/AVWelme0/AVWelmf0（ME）与 AVWelmw0/AVWelme0/AVWelfw0/AVWicee/AVWstorm（ME4）、AVWicee/AVWelmw0/AVWstorm/AVWcdrg（LOTR）；quantity 2–12（小梯度），disposition 4（savage/hostile），`absod_id 0`（图中原值随机，未沿用）。浮资源 class 79（wood/ore/mercury/sulfur/gems/crystal，quantity 0），bottle class 59 带 ASCII message。
+
+### 陆地好事（Pandora class 6 + EVENT class 26）
+
+| 图 | 守卫 Pandora 盒 | EVENT 奖励 |
+|---|---|---|
+| Middle Earth | 6 个：exp 6000–12000，gold 3000–6000，守卫 1–2 队 3–6 级兵（小梯度 1–4 只），盒内 1 队强兵，部分带神器 36/98/123/92/115 | 5 个：金币 2000、资源（ore/wood 6+500 金）、雇佣兵 37×4、法术 41（Bless）、副技能 Wisdom lv2 |
+| Middle Earth 4 | 6 个（同上规格） | 5 个（同上） |
+| LOTR 3.0 | 5 个（同上规格） | 4 个（同上，去掉了第 5 个 Tactician's lesson） |
+
+所有新增 message 均为 ASCII；EVENT `affected_players` 8 色全开、`applies_to_computer=0`、`cancel_after_first_visit=1`（照图内既有 EVENT 字段形状）。Pandora 的 `properties` 用 EventBase 形状（无 affected_players），照图内既有 Pandora 形状。
+
+新增坐标样例（完整列表见各自 `.report.json`）：
+- Middle Earth: flotsam `[5,101,0]`, seachest `[33,124,0]`, monster `[53,104,0]`, pandora `[137,103,1]`, event `[136,112,1]`
+- Middle Earth 4: flotsam `[27,124,0]`, monster `[111,48,1]`, pandora `[72,29,0]`, event `[126,8,0]`
+- LOTR 3.0: flotsam `[3,13,0]`, monster `[21,113,0]`, pandora `[60,73,0]`, event `[116,117,0]`
+
+## Files
+
+- `modmaps-2026-12-20/Middle-Earth-sea-surprise.h3m` / `.report.json`
+- `modmaps-2026-12-20/Middle-Earth-4-sea-surprise.h3m` / `.report.json`
+- `modmaps-2026-12-20/LOTR-3.0-sea-surprise.h3m` / `.report.json`
+- `modmaps-2026-12-20/build_modmaps.py`（构建脚本）
+- `modmaps-2026-12-20/build-report.json`（3 张汇总）
+- `modmaps-2026-12-20/gate_run95.py`, `gate95-result.json`, `gate-shots/`（9 张 png + 3 个 log + run log）
+- `modmaps-2026-12-20/REPORT.md`（本文件）
+
+## Verification
+
+- h3mtxt md5 `4a77b5dc58bd9d33d338c6deff85716e`（`/home/nick/workspace/h3m-i18n/mapgen-research/h3mtxt-src/verify/h3mtxt`），3 张 rc write/read/roundtrip 均 0；roundtrip md5 与产物 md5 一致（`ca055278…` / `0194dd3f…` / `4670a635…`），gzip payload 逐字节一致。
+- 不变量：`old_objects_prefix_unchanged=true`、`old_templates_prefix_unchanged=true`、`tiles_unchanged=true`（3/3）；`main_town_hits=[]`（3/3，含 Middle Earth 无 main_town、LOTR red 30,51,0、ME4 8 色 main_town ±1 全部排除）；`collisions_with_old_coords=[]`。
+- Middle Earth 4 原图没有任何 class-6（Pandora）模板（817 个模板中 0 个），所以按任务书「模板只用图自带 objects_templates」的唯一例外：在末尾追加 1 个 verbatim 的 `AVA0128.def` class 6 模板（字段形状与 Middle Earth / LOTR 同系列图自带模板逐字段相同，`templates_appended` 已记录在 `.report.json`）；这是唯一新增模板，其余全部复用图自带模板。ME 与 LOTR 各自已有 `AVA0128.def` 模板，未新增模板。
+- 门控（私有 :95 + gate95）：3 张列表段 `list=null`（SINGLE SCENARIO 列表无崩溃），BEGIN 后 `after_begin=null`、`after_begin_plus8=null`、`alive=true`；无 HD_CRASH_LOG；截图 vision 确认进图（Month 1 Week 1 Day 1，英雄 Galadriel / 红方英雄 / Isildur）；收尾 `WINEPREFIX=/home/nick/.wine32-h3m-gate95 wineserver -k`，prefix 残留 0、Xvfb :95 停止、gate95 Maps 清空（0 文件）。
+- 原图 3 张 md5 与改前一致（`a4e00b20…`, `4c5c9abe…`, `9c47c988…`），未写回游戏 Maps。
+
+## Not Done / 局限
+
+- 未在游戏内点击打开 Pandora 盒/EVENT 验证奖励数值与守卫战斗（只做了开始阶段门控：列表+BEGIN 进图不崩、截图进图）。
+- Middle Earth 4 原图有 40 个坐标越界对象（x/y≥144 或 z 越界，原图自带）、Middle Earth 27 个、LOTR 139 个——按「只增不删不改」原样保留，未触碰；统计水格/海面物件时这些越界对象未计入（`out_of_range_objects_untouched` 字段已记录）。
+- Middle Earth 4 因原图无 bottle 模板未加 bottle；LOTR 因原图已有 35.7/1000 密度按要求少加（+3.9/1000）。
+- 跨图重名/发布（S3 / 2026.htm / 游戏 Maps 软链）不在本 task 范围，本 run 只把产物提交到本 ground clone 的 `modmaps-2026-12-20/`。
