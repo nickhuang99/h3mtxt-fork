@@ -1,0 +1,1603 @@
+{
+ "Illuminati": {
+  "map": "",
+  "size": 144,
+  "levels": 2,
+  "difficulty": 4,
+  "players": {
+   "red": {
+    "hero": "RandomHero",
+    "type": 255,
+    "level": 1,
+    "class": null,
+    "attack": 1,
+    "defense": 1,
+    "troops": [],
+    "troops_source": "wiki default",
+    "movement_points": 1500,
+    "slowest_speed": 3,
+    "reachable_tiles": 201,
+    "army_strength": 0.0,
+    "towns_reachable": 2,
+    "rewards_reachable": 14,
+    "battles_total": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 0,
+    "battle_list": [],
+    "notes": [
+     "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+    ]
+   },
+   "blue": {
+    "hero": "Bernard",
+    "type": 0,
+    "level": 4,
+    "class": "Knight",
+    "attack": 3,
+    "defense": 3,
+    "troops": [
+     [
+      142,
+      5
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      11,
+      1
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      142,
+      5
+     ]
+    ],
+    "troops_source": "map custom",
+    "movement_points": 1760,
+    "slowest_speed": 7,
+    "reachable_tiles": 500,
+    "army_strength": 15334.1,
+    "towns_reachable": 4,
+    "rewards_reachable": 43,
+    "battles_total": 4,
+    "wins": 1,
+    "losses": 1,
+    "unknown": 2,
+    "battle_list": [
+     {
+      "x": 86,
+      "y": 130,
+      "kind": "monster",
+      "creature": 133,
+      "quantity": 15,
+      "winner": "B",
+      "rounds": 3,
+      "aliveA": 0,
+      "aliveB": 15
+     },
+     {
+      "x": 86,
+      "y": 96,
+      "kind": "monster",
+      "creature": 79,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 92,
+      "y": 117,
+      "kind": "monster",
+      "creature": 16,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 97,
+      "y": 119,
+      "kind": "monster",
+      "creature": 16,
+      "quantity": 40,
+      "winner": "A",
+      "rounds": 5,
+      "aliveA": 8,
+      "aliveB": 0
+     }
+    ],
+    "notes": []
+   },
+   "green": {
+    "hero": "Sui Zha Ge Cheng",
+    "type": 1,
+    "level": 5,
+    "class": "Knight",
+    "attack": 3,
+    "defense": 3,
+    "troops": [
+     [
+      12,
+      10
+     ],
+     [
+      3,
+      100
+     ],
+     [
+      7,
+      20
+     ]
+    ],
+    "troops_source": "map custom",
+    "movement_points": 1700,
+    "slowest_speed": 6,
+    "reachable_tiles": 303,
+    "army_strength": 92402.5,
+    "towns_reachable": 1,
+    "rewards_reachable": 37,
+    "battles_total": 4,
+    "wins": 2,
+    "losses": 1,
+    "unknown": 1,
+    "battle_list": [
+     {
+      "x": 66,
+      "y": 127,
+      "kind": "monster",
+      "creature": 15,
+      "quantity": 90,
+      "winner": "A",
+      "rounds": 1,
+      "aliveA": 130,
+      "aliveB": 0
+     },
+     {
+      "x": 86,
+      "y": 130,
+      "kind": "monster",
+      "creature": 133,
+      "quantity": 15,
+      "winner": "B",
+      "rounds": 2,
+      "aliveA": 0,
+      "aliveB": 15
+     },
+     {
+      "x": 92,
+      "y": 117,
+      "kind": "monster",
+      "creature": 16,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 97,
+      "y": 119,
+      "kind": "monster",
+      "creature": 16,
+      "quantity": 40,
+      "winner": "A",
+      "rounds": 1,
+      "aliveA": 129,
+      "aliveB": 0
+     }
+    ],
+    "notes": []
+   },
+   "orange": {
+    "hero": "Min Ding Ya Ju",
+    "type": 35,
+    "level": 3,
+    "class": "Alchemist",
+    "attack": 1,
+    "defense": 1,
+    "troops": [
+     [
+      138,
+      20
+     ],
+     [
+      142,
+      5
+     ],
+     [
+      40,
+      1
+     ],
+     [
+      142,
+      5
+     ],
+     [
+      138,
+      20
+     ]
+    ],
+    "troops_source": "map custom",
+    "movement_points": 1630,
+    "slowest_speed": 5,
+    "reachable_tiles": 299,
+    "army_strength": 10676.4,
+    "towns_reachable": 2,
+    "rewards_reachable": 23,
+    "battles_total": 11,
+    "wins": 1,
+    "losses": 2,
+    "unknown": 8,
+    "battle_list": [
+     {
+      "x": 24,
+      "y": 123,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 23,
+      "y": 123,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": 200,
+      "winner": "A",
+      "rounds": 2,
+      "aliveA": 27,
+      "aliveB": 0
+     },
+     {
+      "x": 22,
+      "y": 123,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": 600,
+      "winner": "B",
+      "rounds": 3,
+      "aliveA": 0,
+      "aliveB": 320
+     },
+     {
+      "x": 24,
+      "y": 124,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 23,
+      "y": 124,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": 400,
+      "winner": "B",
+      "rounds": 4,
+      "aliveA": 0,
+      "aliveB": 67
+     },
+     {
+      "x": 24,
+      "y": 125,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 41,
+      "y": 124,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 38,
+      "y": 123,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 38,
+      "y": 120,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 34,
+      "y": 123,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 19,
+      "y": 115,
+      "kind": "monster",
+      "creature": 56,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     }
+    ],
+    "notes": []
+   },
+   "purple": {
+    "hero": "RandomHero",
+    "type": 255,
+    "level": 1,
+    "class": null,
+    "attack": 1,
+    "defense": 1,
+    "troops": [],
+    "troops_source": "wiki default",
+    "movement_points": 1500,
+    "slowest_speed": 3,
+    "reachable_tiles": 322,
+    "army_strength": 0.0,
+    "towns_reachable": 1,
+    "rewards_reachable": 52,
+    "battles_total": 17,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 17,
+    "battle_list": [
+     {
+      "x": 12,
+      "y": 139,
+      "kind": "monster",
+      "creature": 56,
+      "quantity": 900,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 14,
+      "y": 139,
+      "kind": "monster",
+      "creature": 56,
+      "quantity": 900,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 17,
+      "y": 139,
+      "kind": "monster",
+      "creature": 56,
+      "quantity": 900,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 28,
+      "y": 142,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": 2500,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 12,
+      "y": 131,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": 900,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 24,
+      "y": 123,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 23,
+      "y": 123,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": 200,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 22,
+      "y": 123,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": 600,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 24,
+      "y": 124,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 22,
+      "y": 124,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": 1000,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 23,
+      "y": 124,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": 400,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 23,
+      "y": 125,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": 200,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 24,
+      "y": 125,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 41,
+      "y": 124,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 38,
+      "y": 123,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 38,
+      "y": 120,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 34,
+      "y": 123,
+      "kind": "monster",
+      "creature": 139,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     }
+    ],
+    "notes": [
+     "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+    ]
+   },
+   "teal": {
+    "hero": "Sui Zha Li Kao",
+    "type": 41,
+    "level": 3,
+    "class": "Wizard",
+    "attack": 0,
+    "defense": 0,
+    "troops": [
+     [
+      28,
+      40
+     ],
+     [
+      30,
+      15
+     ],
+     [
+      32,
+      5
+     ]
+    ],
+    "troops_source": "map custom",
+    "movement_points": 1500,
+    "slowest_speed": 3,
+    "reachable_tiles": 152,
+    "army_strength": 5485.0,
+    "towns_reachable": 1,
+    "rewards_reachable": 57,
+    "battles_total": 10,
+    "wins": 1,
+    "losses": 6,
+    "unknown": 3,
+    "battle_list": [
+     {
+      "x": 2,
+      "y": 3,
+      "kind": "monster",
+      "creature": 29,
+      "quantity": 49,
+      "winner": "A",
+      "rounds": 3,
+      "aliveA": 33,
+      "aliveB": 0
+     },
+     {
+      "x": 6,
+      "y": 3,
+      "kind": "monster",
+      "creature": 75,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 5,
+      "y": 9,
+      "kind": "monster",
+      "creature": 41,
+      "quantity": 1,
+      "winner": "B",
+      "rounds": 4,
+      "aliveA": 0,
+      "aliveB": 1
+     },
+     {
+      "x": 11,
+      "y": 11,
+      "kind": "monster",
+      "creature": 3,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 10,
+      "y": 17,
+      "kind": "monster",
+      "creature": 143,
+      "quantity": 100,
+      "winner": "B",
+      "rounds": 2,
+      "aliveA": 0,
+      "aliveB": 87
+     },
+     {
+      "x": 19,
+      "y": 6,
+      "kind": "monster",
+      "creature": 82,
+      "quantity": 10,
+      "winner": "B",
+      "rounds": 2,
+      "aliveA": 0,
+      "aliveB": 10
+     },
+     {
+      "x": 14,
+      "y": 15,
+      "kind": "monster",
+      "creature": 141,
+      "quantity": 60,
+      "winner": "B",
+      "rounds": 3,
+      "aliveA": 0,
+      "aliveB": 56
+     },
+     {
+      "x": 6,
+      "y": 19,
+      "kind": "monster",
+      "creature": 81,
+      "quantity": 20,
+      "winner": "B",
+      "rounds": 2,
+      "aliveA": 0,
+      "aliveB": 19
+     },
+     {
+      "x": 20,
+      "y": 21,
+      "kind": "monster",
+      "creature": 116,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 13,
+      "y": 14,
+      "kind": "monster",
+      "creature": 116,
+      "quantity": 30,
+      "winner": "B",
+      "rounds": 2,
+      "aliveA": 0,
+      "aliveB": 29
+     }
+    ],
+    "notes": []
+   },
+   "pink": {
+    "hero": "RandomHero",
+    "type": 255,
+    "level": 1,
+    "class": null,
+    "attack": 1,
+    "defense": 1,
+    "troops": [],
+    "troops_source": "wiki default",
+    "movement_points": 1500,
+    "slowest_speed": 3,
+    "reachable_tiles": 175,
+    "army_strength": 0.0,
+    "towns_reachable": 1,
+    "rewards_reachable": 41,
+    "battles_total": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 0,
+    "battle_list": [],
+    "notes": [
+     "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+    ]
+   }
+  }
+ },
+ "Ocean_Lands": {
+  "map": "Ocean Lands",
+  "size": 144,
+  "levels": 2,
+  "difficulty": 1,
+  "players": {
+   "red": {
+    "hero": "Darkstorm",
+    "type": 95,
+    "level": 1,
+    "class": "Warlock",
+    "attack": 0,
+    "defense": 0,
+    "troops": [
+     [
+      "Troglodyte",
+      35
+     ],
+     [
+      "Harpy",
+      4
+     ],
+     [
+      "Beholder",
+      1
+     ]
+    ],
+    "troops_source": "wiki default",
+    "movement_points": 1560,
+    "slowest_speed": 4,
+    "reachable_tiles": 154,
+    "army_strength": 3017.0,
+    "towns_reachable": 1,
+    "rewards_reachable": 14,
+    "battles_total": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 0,
+    "battle_list": [],
+    "notes": []
+   },
+   "blue": {
+    "hero": "RandomHero",
+    "type": 255,
+    "level": 1,
+    "class": null,
+    "attack": 1,
+    "defense": 1,
+    "troops": [],
+    "troops_source": "wiki default",
+    "movement_points": 1500,
+    "slowest_speed": 3,
+    "reachable_tiles": 136,
+    "army_strength": 0.0,
+    "towns_reachable": 1,
+    "rewards_reachable": 2,
+    "battles_total": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 0,
+    "battle_list": [],
+    "notes": [
+     "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+    ]
+   },
+   "green": {
+    "hero": "RandomHero",
+    "type": 255,
+    "level": 1,
+    "class": null,
+    "attack": 1,
+    "defense": 1,
+    "troops": [],
+    "troops_source": "wiki default",
+    "movement_points": 1500,
+    "slowest_speed": 3,
+    "reachable_tiles": 125,
+    "army_strength": 0.0,
+    "towns_reachable": 1,
+    "rewards_reachable": 0,
+    "battles_total": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 0,
+    "battle_list": [],
+    "notes": [
+     "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+    ]
+   }
+  }
+ },
+ "The_Unnamed": {
+  "map": "The Unnamed ",
+  "size": 144,
+  "levels": 2,
+  "difficulty": 1,
+  "players": {
+   "red": {
+    "hero": "Dormo",
+    "type": 58,
+    "level": 11,
+    "class": "Heretic",
+    "attack": 2,
+    "defense": 2,
+    "troops": [
+     [
+      54,
+      1
+     ]
+    ],
+    "troops_source": "map custom",
+    "movement_points": 2000,
+    "slowest_speed": 11,
+    "reachable_tiles": 317,
+    "army_strength": 5611.1,
+    "towns_reachable": 1,
+    "rewards_reachable": 24,
+    "battles_total": 17,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 17,
+    "battle_list": [
+     {
+      "x": 70,
+      "y": 112,
+      "kind": "monster",
+      "creature": 51,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 69,
+      "y": 108,
+      "kind": "monster",
+      "creature": 54,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 72,
+      "y": 106,
+      "kind": "monster",
+      "creature": 48,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 72,
+      "y": 110,
+      "kind": "monster",
+      "creature": 44,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 76,
+      "y": 105,
+      "kind": "monster",
+      "creature": 42,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 83,
+      "y": 116,
+      "kind": "monster",
+      "creature": 42,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 74,
+      "y": 115,
+      "kind": "monster",
+      "creature": 42,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 93,
+      "y": 119,
+      "kind": "monster",
+      "creature": 69,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 98,
+      "y": 118,
+      "kind": "monster",
+      "creature": 68,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 102,
+      "y": 120,
+      "kind": "monster",
+      "creature": 67,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 94,
+      "y": 115,
+      "kind": "monster",
+      "creature": 65,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 86,
+      "y": 119,
+      "kind": "monster",
+      "creature": 63,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 80,
+      "y": 115,
+      "kind": "monster",
+      "creature": 68,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 104,
+      "y": 117,
+      "kind": "monster",
+      "creature": 59,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 81,
+      "y": 108,
+      "kind": "monster",
+      "creature": 52,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 82,
+      "y": 118,
+      "kind": "monster",
+      "creature": 66,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 85,
+      "y": 111,
+      "kind": "monster",
+      "creature": 55,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     }
+    ],
+    "notes": []
+   },
+   "blue": {
+    "hero": "RandomHero",
+    "type": 255,
+    "level": 1,
+    "class": null,
+    "attack": 1,
+    "defense": 1,
+    "troops": [],
+    "troops_source": "wiki default",
+    "movement_points": 1500,
+    "slowest_speed": 3,
+    "reachable_tiles": 206,
+    "army_strength": 0.0,
+    "towns_reachable": 1,
+    "rewards_reachable": 37,
+    "battles_total": 1,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 1,
+    "battle_list": [
+     {
+      "x": 24,
+      "y": 140,
+      "kind": "monster",
+      "creature": 9,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     }
+    ],
+    "notes": [
+     "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+    ]
+   },
+   "tan": {
+    "hero": "Gurits",
+    "type": 57,
+    "level": 3,
+    "class": "Heretic",
+    "attack": 1,
+    "defense": 1,
+    "troops": [
+     [
+      49,
+      10
+     ]
+    ],
+    "troops_source": "map custom",
+    "movement_points": 1700,
+    "slowest_speed": 6,
+    "reachable_tiles": 254,
+    "army_strength": 5040.0,
+    "towns_reachable": 1,
+    "rewards_reachable": 29,
+    "battles_total": 3,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 3,
+    "battle_list": [
+     {
+      "x": 127,
+      "y": 45,
+      "kind": "monster",
+      "creature": 46,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 132,
+      "y": 42,
+      "kind": "monster",
+      "creature": 47,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 136,
+      "y": 43,
+      "kind": "monster",
+      "creature": 53,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     }
+    ],
+    "notes": []
+   },
+   "green": {
+    "hero": "The Unnamed",
+    "type": 10,
+    "level": 3,
+    "class": "Cleric",
+    "attack": 1,
+    "defense": 0,
+    "troops": [
+     [
+      12,
+      1
+     ]
+    ],
+    "troops_source": "map custom",
+    "movement_points": 2000,
+    "slowest_speed": 12,
+    "reachable_tiles": 291,
+    "army_strength": 5142.9,
+    "towns_reachable": 1,
+    "rewards_reachable": 37,
+    "battles_total": 9,
+    "wins": 0,
+    "losses": 1,
+    "unknown": 8,
+    "battle_list": [
+     {
+      "x": 12,
+      "y": 2,
+      "kind": "monster",
+      "creature": 27,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 15,
+      "y": 25,
+      "kind": "monster",
+      "creature": 97,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 30,
+      "y": 14,
+      "kind": "monster",
+      "creature": 56,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 25,
+      "y": 20,
+      "kind": "monster",
+      "creature": 94,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 17,
+      "y": 22,
+      "kind": "monster",
+      "creature": 88,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 7,
+      "y": 27,
+      "kind": "monster",
+      "creature": 96,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 39,
+      "y": 7,
+      "kind": "monster",
+      "creature": 96,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 38,
+      "y": 13,
+      "kind": "monster",
+      "creature": 116,
+      "quantity": 30,
+      "winner": "B",
+      "rounds": 1,
+      "aliveA": 0,
+      "aliveB": 30
+     },
+     {
+      "x": 31,
+      "y": 5,
+      "kind": "monster",
+      "creature": 11,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     }
+    ],
+    "notes": []
+   },
+   "orange": {
+    "hero": "Arok",
+    "type": 62,
+    "level": 3,
+    "class": "Heretic",
+    "attack": 1,
+    "defense": 1,
+    "troops": [
+     [
+      52,
+      5
+     ]
+    ],
+    "troops_source": "map custom",
+    "movement_points": 1900,
+    "slowest_speed": 9,
+    "reachable_tiles": 315,
+    "army_strength": 8767.5,
+    "towns_reachable": 1,
+    "rewards_reachable": 20,
+    "battles_total": 4,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 4,
+    "battle_list": [
+     {
+      "x": 139,
+      "y": 130,
+      "kind": "monster",
+      "creature": 114,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 117,
+      "y": 139,
+      "kind": "monster",
+      "creature": 42,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 121,
+      "y": 127,
+      "kind": "monster",
+      "creature": 52,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 132,
+      "y": 127,
+      "kind": "monster",
+      "creature": 114,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     }
+    ],
+    "notes": []
+   },
+   "purple": {
+    "hero": "RandomHero",
+    "type": 255,
+    "level": 1,
+    "class": null,
+    "attack": 1,
+    "defense": 1,
+    "troops": [],
+    "troops_source": "wiki default",
+    "movement_points": 1500,
+    "slowest_speed": 3,
+    "reachable_tiles": 258,
+    "army_strength": 0.0,
+    "towns_reachable": 1,
+    "rewards_reachable": 29,
+    "battles_total": 3,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 3,
+    "battle_list": [
+     {
+      "x": 105,
+      "y": 13,
+      "kind": "monster",
+      "creature": 37,
+      "quantity": 19,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0
+     },
+     {
+      "x": 98,
+      "y": 4,
+      "kind": "monster",
+      "creature": 33,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 99,
+      "y": 22,
+      "kind": "monster",
+      "creature": 38,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     }
+    ],
+    "notes": [
+     "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+    ]
+   },
+   "teal": {
+    "hero": "Crag Hack",
+    "type": 102,
+    "level": 6,
+    "class": "Barbarian",
+    "attack": 6,
+    "defense": 1,
+    "troops": [
+     [
+      90,
+      1
+     ]
+    ],
+    "troops_source": "map custom",
+    "movement_points": 1560,
+    "slowest_speed": 4,
+    "reachable_tiles": 255,
+    "army_strength": 486.0,
+    "towns_reachable": 1,
+    "rewards_reachable": 35,
+    "battles_total": 3,
+    "wins": 0,
+    "losses": 1,
+    "unknown": 2,
+    "battle_list": [
+     {
+      "x": 56,
+      "y": 57,
+      "kind": "monster",
+      "creature": 96,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 55,
+      "y": 62,
+      "kind": "monster",
+      "creature": 87,
+      "quantity": null,
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null
+     },
+     {
+      "x": 38,
+      "y": 66,
+      "kind": "monster",
+      "creature": 82,
+      "quantity": 20,
+      "winner": "B",
+      "rounds": 1,
+      "aliveA": 0,
+      "aliveB": 20
+     }
+    ],
+    "notes": []
+   },
+   "pink": {
+    "hero": "Sandro",
+    "type": 75,
+    "level": 1,
+    "class": "Necromancer",
+    "attack": 1,
+    "defense": 0,
+    "troops": [
+     [
+      "Skeleton",
+      25
+     ],
+     [
+      "Walking Dead",
+      4
+     ],
+     [
+      "Wight",
+      1
+     ]
+    ],
+    "troops_source": "wiki default",
+    "movement_points": 1500,
+    "slowest_speed": 3,
+    "reachable_tiles": 193,
+    "army_strength": 2196.9,
+    "towns_reachable": 1,
+    "rewards_reachable": 20,
+    "battles_total": 1,
+    "wins": 0,
+    "losses": 1,
+    "unknown": 0,
+    "battle_list": [
+     {
+      "x": 93,
+      "y": 100,
+      "kind": "monster",
+      "creature": 117,
+      "quantity": 15,
+      "winner": "B",
+      "rounds": 2,
+      "aliveA": 0,
+      "aliveB": 15
+     }
+    ],
+    "notes": []
+   }
+  }
+ },
+ "Unnamed_dispute": {
+  "map": "Unnamed dispute",
+  "size": 36,
+  "levels": 2,
+  "difficulty": 2,
+  "players": {
+   "blue": {
+    "hero": "Valeska",
+    "type": 1,
+    "level": 1,
+    "class": "Knight",
+    "attack": 2,
+    "defense": 2,
+    "troops": [
+     [
+      "Archer",
+      6
+     ],
+     [
+      "Archer",
+      4
+     ],
+     [
+      "Archer",
+      1
+     ]
+    ],
+    "troops_source": "wiki default",
+    "movement_points": 1560,
+    "slowest_speed": 4,
+    "reachable_tiles": 240,
+    "army_strength": 1524.6,
+    "towns_reachable": 1,
+    "rewards_reachable": 15,
+    "battles_total": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 0,
+    "battle_list": [],
+    "notes": []
+   },
+   "purple": {
+    "hero": "Orrin",
+    "type": 0,
+    "level": 1,
+    "class": "Knight",
+    "attack": 2,
+    "defense": 2,
+    "troops": [
+     [
+      "Pikeman",
+      15
+     ],
+     [
+      "Archer",
+      4
+     ],
+     [
+      "Griffin",
+      1
+     ]
+    ],
+    "troops_source": "wiki default",
+    "movement_points": 1560,
+    "slowest_speed": 4,
+    "reachable_tiles": 223,
+    "army_strength": 2260.5,
+    "towns_reachable": 1,
+    "rewards_reachable": 18,
+    "battles_total": 0,
+    "wins": 0,
+    "losses": 0,
+    "unknown": 0,
+    "battle_list": [],
+    "notes": []
+   }
+  }
+ }
+}

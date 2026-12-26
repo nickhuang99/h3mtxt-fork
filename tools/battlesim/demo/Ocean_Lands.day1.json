@@ -1,0 +1,394 @@
+{
+ "map": "Ocean Lands",
+ "size": 144,
+ "levels": 2,
+ "difficulty": 1,
+ "format": 14,
+ "players": {
+  "red": {
+   "can_be_human": true,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "red",
+     "object_index": 861,
+     "type": 95,
+     "name": "Darkstorm",
+     "class": "Warlock",
+     "town": "Dungeon",
+     "experience": 0,
+     "level": 1,
+     "secondary_skills": {},
+     "primary": [
+      0,
+      0,
+      3,
+      2
+     ],
+     "attack": 0,
+     "defense": 0,
+     "troops": [
+      [
+       "Troglodyte",
+       35
+      ],
+      [
+       "Harpy",
+       4
+      ],
+      [
+       "Beholder",
+       1
+      ]
+     ],
+     "troops_source": "wiki default",
+     "x": 68,
+     "y": 5,
+     "z": 0,
+     "reachable_tiles": 154,
+     "movement_points": 1560,
+     "slowest_speed": 4,
+     "army_strength": 3017.0
+    }
+   ],
+   "reachable": {
+    "tiles": 154,
+    "movement_points": 1560,
+    "slowest_creature_speed": 4
+   },
+   "resources": [
+    {
+     "index": 867,
+     "class_id": 79,
+     "x": 70,
+     "y": 6,
+     "z": 0,
+     "def": "AVTcrys0.def",
+     "subclass": 4,
+     "kind": "resource",
+     "resource": "crystal",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 868,
+     "class_id": 101,
+     "x": 61,
+     "y": 4,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 869,
+     "class_id": 79,
+     "x": 73,
+     "y": 0,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 870,
+     "class_id": 79,
+     "x": 69,
+     "y": 7,
+     "z": 0,
+     "def": "AVTmerc0.def",
+     "subclass": 1,
+     "kind": "resource",
+     "resource": "mercury",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 871,
+     "class_id": 79,
+     "x": 69,
+     "y": 0,
+     "z": 0,
+     "def": "AVTore0.def",
+     "subclass": 2,
+     "kind": "resource",
+     "resource": "ore",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 872,
+     "class_id": 79,
+     "x": 64,
+     "y": 9,
+     "z": 0,
+     "def": "AVTsulf0.def",
+     "subclass": 3,
+     "kind": "resource",
+     "resource": "sulfur",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 873,
+     "class_id": 79,
+     "x": 60,
+     "y": 1,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 874,
+     "class_id": 76,
+     "x": 60,
+     "y": 6,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 875,
+     "class_id": 76,
+     "x": 71,
+     "y": 4,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 876,
+     "class_id": 101,
+     "x": 73,
+     "y": 2,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 877,
+     "class_id": 5,
+     "x": 63,
+     "y": 8,
+     "z": 0,
+     "def": "AVA0012.def",
+     "subclass": 12,
+     "kind": "artifact",
+     "guardians": []
+    },
+    {
+     "index": 878,
+     "class_id": 5,
+     "x": 61,
+     "y": 0,
+     "z": 0,
+     "def": "AVA0018.def",
+     "subclass": 18,
+     "kind": "artifact",
+     "guardians": []
+    },
+    {
+     "index": 879,
+     "class_id": 5,
+     "x": 73,
+     "y": 1,
+     "z": 0,
+     "def": "AVA0024.def",
+     "subclass": 24,
+     "kind": "artifact",
+     "guardians": []
+    },
+    {
+     "index": 880,
+     "class_id": 5,
+     "x": 67,
+     "y": 9,
+     "z": 0,
+     "def": "AVA0030.def",
+     "subclass": 30,
+     "kind": "artifact",
+     "guardians": []
+    }
+   ],
+   "towns": [
+    {
+     "index": 860,
+     "class_id": 98,
+     "x": 68,
+     "y": 5,
+     "z": 0,
+     "def": "AVCnecx0.def",
+     "subclass": 4,
+     "kind": "town",
+     "owner": 0,
+     "town_subclass": 4,
+     "garrison": [],
+     "is_own": true
+    }
+   ],
+   "battles": [],
+   "notes": []
+  },
+  "blue": {
+   "can_be_human": false,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "blue",
+     "object_index": null,
+     "type": 255,
+     "name": "RandomHero",
+     "class": null,
+     "town": null,
+     "experience": 0,
+     "level": 1,
+     "secondary_skills": {},
+     "primary": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "attack": 1,
+     "defense": 1,
+     "troops": [],
+     "troops_source": "wiki default",
+     "x": 80,
+     "y": 141,
+     "z": 0,
+     "reachable_tiles": 136,
+     "movement_points": 1500,
+     "slowest_speed": 3,
+     "army_strength": 0.0
+    }
+   ],
+   "reachable": {
+    "tiles": 136,
+    "movement_points": 1500,
+    "slowest_creature_speed": 3
+   },
+   "resources": [
+    {
+     "index": 293,
+     "class_id": 53,
+     "x": 75,
+     "y": 138,
+     "z": 0,
+     "def": "AVMgesn0.def",
+     "subclass": 5,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gems"
+    },
+    {
+     "index": 378,
+     "class_id": 53,
+     "x": 93,
+     "y": 140,
+     "z": 0,
+     "def": "AVMgosn0.def",
+     "subclass": 6,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gold"
+    }
+   ],
+   "towns": [
+    {
+     "index": 277,
+     "class_id": 98,
+     "x": 80,
+     "y": 141,
+     "z": 0,
+     "def": "AVCtowx0.def",
+     "subclass": 2,
+     "kind": "town",
+     "owner": 1,
+     "town_subclass": 2,
+     "garrison": [],
+     "is_own": true
+    }
+   ],
+   "battles": [],
+   "notes": [
+    "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+   ]
+  },
+  "green": {
+   "can_be_human": false,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "green",
+     "object_index": null,
+     "type": 255,
+     "name": "RandomHero",
+     "class": null,
+     "town": null,
+     "experience": 0,
+     "level": 1,
+     "secondary_skills": {},
+     "primary": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "attack": 1,
+     "defense": 1,
+     "troops": [],
+     "troops_source": "wiki default",
+     "x": 19,
+     "y": 107,
+     "z": 0,
+     "reachable_tiles": 125,
+     "movement_points": 1500,
+     "slowest_speed": 3,
+     "army_strength": 0.0
+    }
+   ],
+   "reachable": {
+    "tiles": 125,
+    "movement_points": 1500,
+    "slowest_creature_speed": 3
+   },
+   "resources": [],
+   "towns": [
+    {
+     "index": 761,
+     "class_id": 98,
+     "x": 19,
+     "y": 107,
+     "z": 0,
+     "def": "AVCstrx0.def",
+     "subclass": 6,
+     "kind": "town",
+     "owner": 3,
+     "town_subclass": 6,
+     "garrison": [],
+     "is_own": true
+    }
+   ],
+   "battles": [],
+   "notes": [
+    "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+   ]
+  }
+ }
+}

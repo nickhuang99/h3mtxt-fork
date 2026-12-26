@@ -1,0 +1,535 @@
+{
+ "map": "Unnamed dispute",
+ "size": 36,
+ "levels": 2,
+ "difficulty": 2,
+ "format": 28,
+ "players": {
+  "blue": {
+   "can_be_human": true,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "blue",
+     "object_index": 57,
+     "type": 1,
+     "name": "Valeska",
+     "class": "Knight",
+     "town": "Castle",
+     "experience": 0,
+     "level": 1,
+     "secondary_skills": {},
+     "primary": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "attack": 2,
+     "defense": 2,
+     "troops": [
+      [
+       "Archer",
+       6
+      ],
+      [
+       "Archer",
+       4
+      ],
+      [
+       "Archer",
+       1
+      ]
+     ],
+     "troops_source": "wiki default",
+     "x": 6,
+     "y": 34,
+     "z": 0,
+     "reachable_tiles": 240,
+     "movement_points": 1560,
+     "slowest_speed": 4,
+     "army_strength": 1524.6
+    }
+   ],
+   "reachable": {
+    "tiles": 240,
+    "movement_points": 1560,
+    "slowest_creature_speed": 4
+   },
+   "resources": [
+    {
+     "index": 4,
+     "class_id": 53,
+     "x": 14,
+     "y": 29,
+     "z": 0,
+     "def": "AVMsawg0.def",
+     "subclass": 0,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "wood"
+    },
+    {
+     "index": 8,
+     "class_id": 53,
+     "x": 31,
+     "y": 33,
+     "z": 0,
+     "def": "AVMore0.def",
+     "subclass": 2,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "ore"
+    },
+    {
+     "index": 61,
+     "class_id": 26,
+     "x": 11,
+     "y": 18,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 62,
+     "class_id": 26,
+     "x": 4,
+     "y": 18,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 63,
+     "class_id": 101,
+     "x": 19,
+     "y": 27,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 64,
+     "class_id": 101,
+     "x": 8,
+     "y": 28,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 67,
+     "class_id": 101,
+     "x": 15,
+     "y": 34,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 77,
+     "class_id": 79,
+     "x": 9,
+     "y": 34,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 81,
+     "class_id": 79,
+     "x": 14,
+     "y": 30,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 82,
+     "class_id": 79,
+     "x": 12,
+     "y": 30,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 84,
+     "class_id": 79,
+     "x": 27,
+     "y": 33,
+     "z": 0,
+     "def": "AVTore0.def",
+     "subclass": 2,
+     "kind": "resource",
+     "resource": "ore",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 85,
+     "class_id": 79,
+     "x": 27,
+     "y": 34,
+     "z": 0,
+     "def": "AVTore0.def",
+     "subclass": 2,
+     "kind": "resource",
+     "resource": "ore",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 95,
+     "class_id": 17,
+     "x": 8,
+     "y": 23,
+     "z": 0,
+     "def": "AVGpike0.def",
+     "subclass": 56,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 146,
+     "class_id": 101,
+     "x": 23,
+     "y": 34,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 147,
+     "class_id": 79,
+     "x": 24,
+     "y": 31,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    }
+   ],
+   "towns": [
+    {
+     "index": 0,
+     "class_id": 98,
+     "x": 5,
+     "y": 33,
+     "z": 0,
+     "def": "AVCcasx0.def",
+     "subclass": 0,
+     "kind": "town",
+     "owner": 1,
+     "town_subclass": 0,
+     "garrison": [],
+     "is_own": true
+    }
+   ],
+   "battles": [],
+   "notes": []
+  },
+  "purple": {
+   "can_be_human": false,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "purple",
+     "object_index": 58,
+     "type": 0,
+     "name": "Orrin",
+     "class": "Knight",
+     "town": "Castle",
+     "experience": 0,
+     "level": 1,
+     "secondary_skills": {},
+     "primary": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "attack": 2,
+     "defense": 2,
+     "troops": [
+      [
+       "Pikeman",
+       15
+      ],
+      [
+       "Archer",
+       4
+      ],
+      [
+       "Griffin",
+       1
+      ]
+     ],
+     "troops_source": "wiki default",
+     "x": 5,
+     "y": 5,
+     "z": 0,
+     "reachable_tiles": 223,
+     "movement_points": 1560,
+     "slowest_speed": 4,
+     "army_strength": 2260.5
+    }
+   ],
+   "reachable": {
+    "tiles": 223,
+    "movement_points": 1560,
+    "slowest_creature_speed": 4
+   },
+   "resources": [
+    {
+     "index": 34,
+     "class_id": 53,
+     "x": 33,
+     "y": 4,
+     "z": 0,
+     "def": "AVMsawg0.def",
+     "subclass": 0,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "wood"
+    },
+    {
+     "index": 41,
+     "class_id": 53,
+     "x": 15,
+     "y": 2,
+     "z": 0,
+     "def": "AVMore0.def",
+     "subclass": 2,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "ore"
+    },
+    {
+     "index": 61,
+     "class_id": 26,
+     "x": 11,
+     "y": 18,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 62,
+     "class_id": 26,
+     "x": 4,
+     "y": 18,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 69,
+     "class_id": 101,
+     "x": 32,
+     "y": 11,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 70,
+     "class_id": 101,
+     "x": 33,
+     "y": 11,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 71,
+     "class_id": 101,
+     "x": 25,
+     "y": 4,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 72,
+     "class_id": 101,
+     "x": 19,
+     "y": 1,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 73,
+     "class_id": 101,
+     "x": 10,
+     "y": 7,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 78,
+     "class_id": 79,
+     "x": 28,
+     "y": 1,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 86,
+     "class_id": 79,
+     "x": 15,
+     "y": 3,
+     "z": 0,
+     "def": "AVTore0.def",
+     "subclass": 2,
+     "kind": "resource",
+     "resource": "ore",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 87,
+     "class_id": 79,
+     "x": 13,
+     "y": 3,
+     "z": 0,
+     "def": "AVTore0.def",
+     "subclass": 2,
+     "kind": "resource",
+     "resource": "ore",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 88,
+     "class_id": 79,
+     "x": 31,
+     "y": 6,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 89,
+     "class_id": 79,
+     "x": 30,
+     "y": 6,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 90,
+     "class_id": 17,
+     "x": 22,
+     "y": 12,
+     "z": 0,
+     "def": "AVGgrff0.def",
+     "subclass": 25,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 94,
+     "class_id": 17,
+     "x": 8,
+     "y": 14,
+     "z": 0,
+     "def": "AVGpike0.def",
+     "subclass": 56,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 95,
+     "class_id": 17,
+     "x": 8,
+     "y": 23,
+     "z": 0,
+     "def": "AVGpike0.def",
+     "subclass": 56,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 122,
+     "class_id": 79,
+     "x": 23,
+     "y": 5,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    }
+   ],
+   "towns": [
+    {
+     "index": 31,
+     "class_id": 98,
+     "x": 4,
+     "y": 3,
+     "z": 0,
+     "def": "AVCcasx0.def",
+     "subclass": 0,
+     "kind": "town",
+     "owner": 5,
+     "town_subclass": 0,
+     "garrison": [],
+     "is_own": true
+    }
+   ],
+   "battles": [],
+   "notes": []
+  }
+ }
+}

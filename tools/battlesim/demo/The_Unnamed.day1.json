@@ -1,0 +1,4395 @@
+{
+ "map": "The Unnamed ",
+ "size": 144,
+ "levels": 2,
+ "difficulty": 1,
+ "format": 14,
+ "players": {
+  "red": {
+   "can_be_human": false,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "red",
+     "object_index": 5159,
+     "type": 58,
+     "name": "Dormo",
+     "class": "Heretic",
+     "town": "Inferno",
+     "experience": 18500,
+     "level": 11,
+     "secondary_skills": {
+      "14": 3,
+      "22": 2,
+      "25": 2
+     },
+     "primary": [
+      2.5999999999999996,
+      2.5999999999999996,
+      5.3999999999999995,
+      4.4
+     ],
+     "attack": 2,
+     "defense": 2,
+     "troops": [
+      [
+       54,
+       1
+      ]
+     ],
+     "troops_source": "map custom",
+     "x": 77,
+     "y": 111,
+     "z": 1,
+     "reachable_tiles": 317,
+     "movement_points": 2000,
+     "slowest_speed": 11,
+     "army_strength": 5611.1
+    }
+   ],
+   "reachable": {
+    "tiles": 317,
+    "movement_points": 2000,
+    "slowest_creature_speed": 11
+   },
+   "resources": [
+    {
+     "index": 5333,
+     "class_id": 17,
+     "x": 69,
+     "y": 107,
+     "z": 1,
+     "def": "AVGdevl0.def",
+     "subclass": 10,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5334,
+     "class_id": 17,
+     "x": 72,
+     "y": 105,
+     "z": 1,
+     "def": "AVGdemn0.def",
+     "subclass": 37,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5335,
+     "class_id": 17,
+     "x": 72,
+     "y": 109,
+     "z": 1,
+     "def": "AVGgogs0.def",
+     "subclass": 22,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5336,
+     "class_id": 17,
+     "x": 70,
+     "y": 111,
+     "z": 1,
+     "def": "AVGpit0.def",
+     "subclass": 40,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5341,
+     "class_id": 17,
+     "x": 76,
+     "y": 104,
+     "z": 1,
+     "def": "AVGimp0.def",
+     "subclass": 29,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5348,
+     "class_id": 53,
+     "x": 82,
+     "y": 112,
+     "z": 1,
+     "def": "AVMgosb0.def",
+     "subclass": 6,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gold"
+    },
+    {
+     "index": 5349,
+     "class_id": 53,
+     "x": 91,
+     "y": 113,
+     "z": 1,
+     "def": "AVMgosb0.def",
+     "subclass": 6,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gold"
+    },
+    {
+     "index": 5362,
+     "class_id": 17,
+     "x": 83,
+     "y": 115,
+     "z": 1,
+     "def": "AVGimp0.def",
+     "subclass": 29,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5363,
+     "class_id": 17,
+     "x": 74,
+     "y": 114,
+     "z": 1,
+     "def": "AVGimp0.def",
+     "subclass": 29,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5382,
+     "class_id": 76,
+     "x": 100,
+     "y": 113,
+     "z": 1,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 5384,
+     "class_id": 79,
+     "x": 101,
+     "y": 113,
+     "z": 1,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 5445,
+     "class_id": 26,
+     "x": 101,
+     "y": 118,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       63,
+       50
+      ],
+      [
+       45,
+       100
+      ],
+      [
+       53,
+       20
+      ]
+     ]
+    },
+    {
+     "index": 5446,
+     "class_id": 26,
+     "x": 92,
+     "y": 118,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       63,
+       50
+      ],
+      [
+       45,
+       100
+      ],
+      [
+       53,
+       20
+      ]
+     ]
+    },
+    {
+     "index": 5447,
+     "class_id": 26,
+     "x": 98,
+     "y": 120,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       63,
+       50
+      ],
+      [
+       45,
+       100
+      ],
+      [
+       53,
+       20
+      ]
+     ]
+    },
+    {
+     "index": 5448,
+     "class_id": 26,
+     "x": 91,
+     "y": 114,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       63,
+       50
+      ],
+      [
+       45,
+       100
+      ],
+      [
+       53,
+       20
+      ]
+     ]
+    },
+    {
+     "index": 5449,
+     "class_id": 26,
+     "x": 87,
+     "y": 121,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       63,
+       50
+      ],
+      [
+       45,
+       100
+      ],
+      [
+       53,
+       20
+      ]
+     ]
+    },
+    {
+     "index": 5450,
+     "class_id": 26,
+     "x": 83,
+     "y": 119,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       63,
+       50
+      ],
+      [
+       45,
+       100
+      ],
+      [
+       53,
+       20
+      ]
+     ]
+    },
+    {
+     "index": 5451,
+     "class_id": 26,
+     "x": 81,
+     "y": 114,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       63,
+       50
+      ],
+      [
+       45,
+       100
+      ],
+      [
+       53,
+       20
+      ]
+     ]
+    },
+    {
+     "index": 5452,
+     "class_id": 26,
+     "x": 75,
+     "y": 114,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       63,
+       50
+      ],
+      [
+       45,
+       100
+      ],
+      [
+       53,
+       20
+      ]
+     ]
+    },
+    {
+     "index": 5453,
+     "class_id": 26,
+     "x": 78,
+     "y": 117,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       63,
+       50
+      ],
+      [
+       45,
+       100
+      ],
+      [
+       53,
+       20
+      ]
+     ]
+    },
+    {
+     "index": 5456,
+     "class_id": 17,
+     "x": 81,
+     "y": 107,
+     "z": 1,
+     "def": "AVGefre0.def",
+     "subclass": 14,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5467,
+     "class_id": 26,
+     "x": 75,
+     "y": 112,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 5471,
+     "class_id": 26,
+     "x": 96,
+     "y": 117,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       63,
+       50
+      ],
+      [
+       45,
+       100
+      ],
+      [
+       53,
+       20
+      ]
+     ]
+    },
+    {
+     "index": 5522,
+     "class_id": 26,
+     "x": 85,
+     "y": 108,
+     "z": 1,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    }
+   ],
+   "towns": [
+    {
+     "index": 5158,
+     "class_id": 98,
+     "x": 77,
+     "y": 111,
+     "z": 1,
+     "def": "AVCinfx0.def",
+     "subclass": 3,
+     "kind": "town",
+     "owner": 0,
+     "town_subclass": 3,
+     "garrison": [],
+     "is_own": true
+    }
+   ],
+   "battles": [
+    {
+     "index": 5337,
+     "class_id": 54,
+     "x": 70,
+     "y": 112,
+     "z": 1,
+     "def": "AVWpitx0.def",
+     "subclass": 51,
+     "kind": "monster",
+     "creature": 51,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5338,
+     "class_id": 54,
+     "x": 69,
+     "y": 108,
+     "z": 1,
+     "def": "AVWdevl0.def",
+     "subclass": 54,
+     "kind": "monster",
+     "creature": 54,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5339,
+     "class_id": 54,
+     "x": 72,
+     "y": 106,
+     "z": 1,
+     "def": "AVWdemn0.def",
+     "subclass": 48,
+     "kind": "monster",
+     "creature": 48,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5340,
+     "class_id": 54,
+     "x": 72,
+     "y": 110,
+     "z": 1,
+     "def": "AVWgog0.def",
+     "subclass": 44,
+     "kind": "monster",
+     "creature": 44,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5343,
+     "class_id": 54,
+     "x": 76,
+     "y": 105,
+     "z": 1,
+     "def": "AVWimp0.def",
+     "subclass": 42,
+     "kind": "monster",
+     "creature": 42,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5364,
+     "class_id": 54,
+     "x": 83,
+     "y": 116,
+     "z": 1,
+     "def": "AVWimp0.def",
+     "subclass": 42,
+     "kind": "monster",
+     "creature": 42,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5365,
+     "class_id": 54,
+     "x": 74,
+     "y": 115,
+     "z": 1,
+     "def": "AVWimp0.def",
+     "subclass": 42,
+     "kind": "monster",
+     "creature": 42,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5435,
+     "class_id": 54,
+     "x": 93,
+     "y": 119,
+     "z": 1,
+     "def": "AVWbonx0.def",
+     "subclass": 69,
+     "kind": "monster",
+     "creature": 69,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5436,
+     "class_id": 54,
+     "x": 98,
+     "y": 118,
+     "z": 1,
+     "def": "AVWbone0.def",
+     "subclass": 68,
+     "kind": "monster",
+     "creature": 68,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5437,
+     "class_id": 54,
+     "x": 102,
+     "y": 120,
+     "z": 1,
+     "def": "AVWbknx0.def",
+     "subclass": 67,
+     "kind": "monster",
+     "creature": 67,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5438,
+     "class_id": 54,
+     "x": 94,
+     "y": 115,
+     "z": 1,
+     "def": "AVWlicx0.def",
+     "subclass": 65,
+     "kind": "monster",
+     "creature": 65,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5439,
+     "class_id": 54,
+     "x": 86,
+     "y": 119,
+     "z": 1,
+     "def": "AVWvamx0.def",
+     "subclass": 63,
+     "kind": "monster",
+     "creature": 63,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5441,
+     "class_id": 54,
+     "x": 80,
+     "y": 115,
+     "z": 1,
+     "def": "AVWbone0.def",
+     "subclass": 68,
+     "kind": "monster",
+     "creature": 68,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5442,
+     "class_id": 54,
+     "x": 104,
+     "y": 117,
+     "z": 1,
+     "def": "AVWzomx0.def",
+     "subclass": 59,
+     "kind": "monster",
+     "creature": 59,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5457,
+     "class_id": 54,
+     "x": 81,
+     "y": 108,
+     "z": 1,
+     "def": "AVWefre0.def",
+     "subclass": 52,
+     "kind": "monster",
+     "creature": 52,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5484,
+     "class_id": 54,
+     "x": 82,
+     "y": 118,
+     "z": 1,
+     "def": "AVWbkni0.def",
+     "subclass": 66,
+     "kind": "monster",
+     "creature": 66,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5494,
+     "class_id": 54,
+     "x": 85,
+     "y": 111,
+     "z": 1,
+     "def": "AVWdevx0.def",
+     "subclass": 55,
+     "kind": "monster",
+     "creature": 55,
+     "quantity": null,
+     "disposition": 4,
+     "never_flees": 1,
+     "message": "We guard the prisons of the well of souls.",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    }
+   ],
+   "notes": []
+  },
+  "blue": {
+   "can_be_human": false,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "blue",
+     "object_index": null,
+     "type": 255,
+     "name": "RandomHero",
+     "class": null,
+     "town": null,
+     "experience": 0,
+     "level": 1,
+     "secondary_skills": {},
+     "primary": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "attack": 1,
+     "defense": 1,
+     "troops": [],
+     "troops_source": "wiki default",
+     "x": 13,
+     "y": 130,
+     "z": 0,
+     "reachable_tiles": 206,
+     "movement_points": 1500,
+     "slowest_speed": 3,
+     "army_strength": 0.0
+    }
+   ],
+   "reachable": {
+    "tiles": 206,
+    "movement_points": 1500,
+    "slowest_creature_speed": 3
+   },
+   "resources": [
+    {
+     "index": 2061,
+     "class_id": 53,
+     "x": 8,
+     "y": 131,
+     "z": 0,
+     "def": "AVMsawg0.def",
+     "subclass": 0,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "wood"
+    },
+    {
+     "index": 2077,
+     "class_id": 53,
+     "x": 4,
+     "y": 135,
+     "z": 0,
+     "def": "AVMcrgr0.def",
+     "subclass": 4,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "crystal"
+    },
+    {
+     "index": 2081,
+     "class_id": 79,
+     "x": 0,
+     "y": 134,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2082,
+     "class_id": 101,
+     "x": 1,
+     "y": 134,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2083,
+     "class_id": 53,
+     "x": 19,
+     "y": 132,
+     "z": 0,
+     "def": "AVMalch0.def",
+     "subclass": 1,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "mercury"
+    },
+    {
+     "index": 2085,
+     "class_id": 53,
+     "x": 17,
+     "y": 139,
+     "z": 0,
+     "def": "AVMsulf0.def",
+     "subclass": 3,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "sulfur"
+    },
+    {
+     "index": 2094,
+     "class_id": 53,
+     "x": 22,
+     "y": 137,
+     "z": 0,
+     "def": "AVMgems0.def",
+     "subclass": 5,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gems"
+    },
+    {
+     "index": 2098,
+     "class_id": 101,
+     "x": 7,
+     "y": 143,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2100,
+     "class_id": 76,
+     "x": 0,
+     "y": 141,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2101,
+     "class_id": 76,
+     "x": 0,
+     "y": 140,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2102,
+     "class_id": 76,
+     "x": 1,
+     "y": 140,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2104,
+     "class_id": 76,
+     "x": 1,
+     "y": 139,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2336,
+     "class_id": 101,
+     "x": 10,
+     "y": 140,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2337,
+     "class_id": 79,
+     "x": 9,
+     "y": 131,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2338,
+     "class_id": 79,
+     "x": 10,
+     "y": 131,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2339,
+     "class_id": 101,
+     "x": 9,
+     "y": 137,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2347,
+     "class_id": 79,
+     "x": 9,
+     "y": 132,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2385,
+     "class_id": 79,
+     "x": 22,
+     "y": 141,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2386,
+     "class_id": 79,
+     "x": 21,
+     "y": 142,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2387,
+     "class_id": 79,
+     "x": 23,
+     "y": 141,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2389,
+     "class_id": 53,
+     "x": 15,
+     "y": 133,
+     "z": 0,
+     "def": "AVMore0.def",
+     "subclass": 2,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "ore"
+    },
+    {
+     "index": 2409,
+     "class_id": 108,
+     "x": 29,
+     "y": 141,
+     "z": 0,
+     "def": "AVXtomb0.def",
+     "subclass": 0,
+     "kind": "warriors_tomb",
+     "guardians": []
+    },
+    {
+     "index": 2412,
+     "class_id": 76,
+     "x": 30,
+     "y": 140,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2413,
+     "class_id": 76,
+     "x": 30,
+     "y": 142,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2490,
+     "class_id": 101,
+     "x": 18,
+     "y": 123,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2491,
+     "class_id": 101,
+     "x": 19,
+     "y": 121,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2521,
+     "class_id": 76,
+     "x": 20,
+     "y": 130,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2522,
+     "class_id": 76,
+     "x": 24,
+     "y": 131,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2523,
+     "class_id": 101,
+     "x": 28,
+     "y": 131,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2594,
+     "class_id": 76,
+     "x": 13,
+     "y": 125,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2596,
+     "class_id": 76,
+     "x": 14,
+     "y": 125,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2597,
+     "class_id": 76,
+     "x": 15,
+     "y": 125,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2599,
+     "class_id": 101,
+     "x": 13,
+     "y": 124,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2600,
+     "class_id": 101,
+     "x": 12,
+     "y": 125,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2629,
+     "class_id": 17,
+     "x": 9,
+     "y": 118,
+     "z": 0,
+     "def": "AVGcent0.def",
+     "subclass": 6,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 2865,
+     "class_id": 76,
+     "x": 11,
+     "y": 119,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2866,
+     "class_id": 101,
+     "x": 13,
+     "y": 118,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    }
+   ],
+   "towns": [
+    {
+     "index": 295,
+     "class_id": 98,
+     "x": 13,
+     "y": 130,
+     "z": 0,
+     "def": "AVCramx0.def",
+     "subclass": 1,
+     "kind": "town",
+     "owner": 1,
+     "town_subclass": 1,
+     "garrison": [
+      [
+       27,
+       1
+      ]
+     ],
+     "is_own": true
+    }
+   ],
+   "battles": [
+    {
+     "index": 2382,
+     "class_id": 54,
+     "x": 24,
+     "y": 140,
+     "z": 0,
+     "def": "AVWmonx0.def",
+     "subclass": 9,
+     "kind": "monster",
+     "creature": 9,
+     "quantity": null,
+     "disposition": 4,
+     "never_flees": 1,
+     "message": "Cet acces est interdit au public",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    }
+   ],
+   "notes": [
+    "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+   ]
+  },
+  "tan": {
+   "can_be_human": false,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "tan",
+     "object_index": 265,
+     "type": 57,
+     "name": "Gurits",
+     "class": "Heretic",
+     "town": "Inferno",
+     "experience": 2000,
+     "level": 3,
+     "secondary_skills": {
+      "14": 2,
+      "22": 2,
+      "25": 1
+     },
+     "primary": [
+      1.2999999999999998,
+      1.2999999999999998,
+      2.7,
+      1.7000000000000002
+     ],
+     "attack": 1,
+     "defense": 1,
+     "troops": [
+      [
+       49,
+       10
+      ]
+     ],
+     "troops_source": "map custom",
+     "x": 140,
+     "y": 54,
+     "z": 0,
+     "reachable_tiles": 254,
+     "movement_points": 1700,
+     "slowest_speed": 6,
+     "army_strength": 5040.0
+    }
+   ],
+   "reachable": {
+    "tiles": 254,
+    "movement_points": 1700,
+    "slowest_creature_speed": 6
+   },
+   "resources": [
+    {
+     "index": 4746,
+     "class_id": 53,
+     "x": 136,
+     "y": 56,
+     "z": 0,
+     "def": "AVMsawl0.def",
+     "subclass": 0,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "wood"
+    },
+    {
+     "index": 4749,
+     "class_id": 53,
+     "x": 136,
+     "y": 59,
+     "z": 0,
+     "def": "AVMorlv0.def",
+     "subclass": 2,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "ore"
+    },
+    {
+     "index": 4751,
+     "class_id": 101,
+     "x": 143,
+     "y": 56,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 4775,
+     "class_id": 76,
+     "x": 133,
+     "y": 57,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 4776,
+     "class_id": 53,
+     "x": 129,
+     "y": 58,
+     "z": 0,
+     "def": "AVMcrvo0.def",
+     "subclass": 4,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "crystal"
+    },
+    {
+     "index": 4778,
+     "class_id": 53,
+     "x": 136,
+     "y": 65,
+     "z": 0,
+     "def": "AVMalch0.def",
+     "subclass": 1,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "mercury"
+    },
+    {
+     "index": 4781,
+     "class_id": 53,
+     "x": 142,
+     "y": 68,
+     "z": 0,
+     "def": "AVMsulf0.def",
+     "subclass": 3,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "sulfur"
+    },
+    {
+     "index": 4793,
+     "class_id": 53,
+     "x": 131,
+     "y": 62,
+     "z": 0,
+     "def": "AVMgelv0.def",
+     "subclass": 5,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gems"
+    },
+    {
+     "index": 4806,
+     "class_id": 101,
+     "x": 142,
+     "y": 49,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 4870,
+     "class_id": 101,
+     "x": 122,
+     "y": 61,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 4944,
+     "class_id": 17,
+     "x": 127,
+     "y": 72,
+     "z": 0,
+     "def": "AVGdemn0.def",
+     "subclass": 37,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 4945,
+     "class_id": 17,
+     "x": 130,
+     "y": 72,
+     "z": 0,
+     "def": "AVGdemn0.def",
+     "subclass": 37,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 4949,
+     "class_id": 76,
+     "x": 138,
+     "y": 75,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 4951,
+     "class_id": 101,
+     "x": 139,
+     "y": 73,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 4993,
+     "class_id": 101,
+     "x": 128,
+     "y": 53,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 4994,
+     "class_id": 101,
+     "x": 130,
+     "y": 52,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 4995,
+     "class_id": 101,
+     "x": 128,
+     "y": 52,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 5001,
+     "class_id": 101,
+     "x": 133,
+     "y": 50,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 5002,
+     "class_id": 101,
+     "x": 132,
+     "y": 49,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 5004,
+     "class_id": 76,
+     "x": 133,
+     "y": 49,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 5005,
+     "class_id": 76,
+     "x": 132,
+     "y": 48,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 5010,
+     "class_id": 17,
+     "x": 127,
+     "y": 44,
+     "z": 0,
+     "def": "AVGhell0.def",
+     "subclass": 27,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5011,
+     "class_id": 101,
+     "x": 126,
+     "y": 47,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 5019,
+     "class_id": 76,
+     "x": 125,
+     "y": 61,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 5102,
+     "class_id": 101,
+     "x": 134,
+     "y": 45,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 5105,
+     "class_id": 101,
+     "x": 139,
+     "y": 48,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 5106,
+     "class_id": 101,
+     "x": 138,
+     "y": 47,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 5119,
+     "class_id": 76,
+     "x": 134,
+     "y": 41,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 5120,
+     "class_id": 79,
+     "x": 132,
+     "y": 40,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    }
+   ],
+   "towns": [
+    {
+     "index": 264,
+     "class_id": 98,
+     "x": 140,
+     "y": 54,
+     "z": 0,
+     "def": "AVCinfx0.def",
+     "subclass": 3,
+     "kind": "town",
+     "owner": 2,
+     "town_subclass": 3,
+     "garrison": [],
+     "is_own": true
+    }
+   ],
+   "battles": [
+    {
+     "index": 5014,
+     "class_id": 54,
+     "x": 127,
+     "y": 45,
+     "z": 0,
+     "def": "AVWhoun0.def",
+     "subclass": 46,
+     "kind": "monster",
+     "creature": 46,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5097,
+     "class_id": 54,
+     "x": 132,
+     "y": 42,
+     "z": 0,
+     "def": "AVWhoux0.def",
+     "subclass": 47,
+     "kind": "monster",
+     "creature": 47,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 5101,
+     "class_id": 54,
+     "x": 136,
+     "y": 43,
+     "z": 0,
+     "def": "AVWefrx0.def",
+     "subclass": 53,
+     "kind": "monster",
+     "creature": 53,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    }
+   ],
+   "notes": []
+  },
+  "green": {
+   "can_be_human": true,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "green",
+     "object_index": 17,
+     "type": 10,
+     "name": "The Unnamed",
+     "class": "Cleric",
+     "town": "Castle",
+     "experience": 2000,
+     "level": 3,
+     "secondary_skills": {
+      "7": 2,
+      "21": 1,
+      "24": 2
+     },
+     "primary": [
+      1.4,
+      0.3,
+      2.5999999999999996,
+      2.7
+     ],
+     "attack": 1,
+     "defense": 0,
+     "troops": [
+      [
+       12,
+       1
+      ]
+     ],
+     "troops_source": "map custom",
+     "x": 6,
+     "y": 3,
+     "z": 0,
+     "reachable_tiles": 291,
+     "movement_points": 2000,
+     "slowest_speed": 12,
+     "army_strength": 5142.9
+    }
+   ],
+   "reachable": {
+    "tiles": 291,
+    "movement_points": 2000,
+    "slowest_creature_speed": 12
+   },
+   "resources": [
+    {
+     "index": 18,
+     "class_id": 53,
+     "x": 10,
+     "y": 4,
+     "z": 0,
+     "def": "AVMordr0.def",
+     "subclass": 2,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "ore"
+    },
+    {
+     "index": 21,
+     "class_id": 53,
+     "x": 10,
+     "y": 9,
+     "z": 0,
+     "def": "AVMsawd0.def",
+     "subclass": 0,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "wood"
+    },
+    {
+     "index": 26,
+     "class_id": 53,
+     "x": 19,
+     "y": 13,
+     "z": 0,
+     "def": "AVMgedr0.def",
+     "subclass": 5,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gems"
+    },
+    {
+     "index": 27,
+     "class_id": 53,
+     "x": 2,
+     "y": 14,
+     "z": 0,
+     "def": "AVMcrdr0.def",
+     "subclass": 4,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "crystal"
+    },
+    {
+     "index": 28,
+     "class_id": 53,
+     "x": 26,
+     "y": 6,
+     "z": 0,
+     "def": "AVMsulf0.def",
+     "subclass": 3,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "sulfur"
+    },
+    {
+     "index": 29,
+     "class_id": 53,
+     "x": 19,
+     "y": 2,
+     "z": 0,
+     "def": "AVMalch0.def",
+     "subclass": 1,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "mercury"
+    },
+    {
+     "index": 96,
+     "class_id": 101,
+     "x": 3,
+     "y": 8,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 97,
+     "class_id": 101,
+     "x": 16,
+     "y": 6,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 98,
+     "class_id": 101,
+     "x": 10,
+     "y": 14,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 99,
+     "class_id": 26,
+     "x": 4,
+     "y": 4,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 102,
+     "class_id": 16,
+     "x": 19,
+     "y": 20,
+     "z": 0,
+     "def": "AVXbnk10.def",
+     "subclass": 0,
+     "kind": "creature_bank",
+     "guardians": []
+    },
+    {
+     "index": 118,
+     "class_id": 17,
+     "x": 15,
+     "y": 22,
+     "z": 0,
+     "def": "AVGcycl0.def",
+     "subclass": 9,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 120,
+     "class_id": 105,
+     "x": 19,
+     "y": 22,
+     "z": 0,
+     "def": "AVTwagn0.def",
+     "subclass": 0,
+     "kind": "wagon",
+     "guardians": []
+    },
+    {
+     "index": 121,
+     "class_id": 26,
+     "x": 17,
+     "y": 20,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       96,
+       2
+      ]
+     ]
+    },
+    {
+     "index": 122,
+     "class_id": 79,
+     "x": 15,
+     "y": 18,
+     "z": 0,
+     "def": "AVTore0.def",
+     "subclass": 2,
+     "kind": "resource",
+     "resource": "ore",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 167,
+     "class_id": 26,
+     "x": 28,
+     "y": 13,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 168,
+     "class_id": 108,
+     "x": 32,
+     "y": 14,
+     "z": 0,
+     "def": "AVXtomb0.def",
+     "subclass": 0,
+     "kind": "warriors_tomb",
+     "guardians": []
+    },
+    {
+     "index": 186,
+     "class_id": 17,
+     "x": 12,
+     "y": 13,
+     "z": 0,
+     "def": "AVGswor0.def",
+     "subclass": 58,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 187,
+     "class_id": 17,
+     "x": 15,
+     "y": 13,
+     "z": 0,
+     "def": "AVGcros0.def",
+     "subclass": 57,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 236,
+     "class_id": 17,
+     "x": 25,
+     "y": 17,
+     "z": 0,
+     "def": "AVGbhmt0.def",
+     "subclass": 1,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 240,
+     "class_id": 101,
+     "x": 28,
+     "y": 21,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 327,
+     "class_id": 76,
+     "x": 10,
+     "y": 30,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 328,
+     "class_id": 101,
+     "x": 4,
+     "y": 28,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 329,
+     "class_id": 76,
+     "x": 3,
+     "y": 30,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 562,
+     "class_id": 76,
+     "x": 37,
+     "y": 8,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 563,
+     "class_id": 101,
+     "x": 34,
+     "y": 9,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 821,
+     "class_id": 17,
+     "x": 36,
+     "y": 19,
+     "z": 0,
+     "def": "AVGorcg0.def",
+     "subclass": 39,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 822,
+     "class_id": 101,
+     "x": 36,
+     "y": 14,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 1600,
+     "class_id": 26,
+     "x": 4,
+     "y": 18,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 2343,
+     "class_id": 79,
+     "x": 11,
+     "y": 4,
+     "z": 0,
+     "def": "AVTore0.def",
+     "subclass": 2,
+     "kind": "resource",
+     "resource": "ore",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2344,
+     "class_id": 79,
+     "x": 11,
+     "y": 3,
+     "z": 0,
+     "def": "AVTore0.def",
+     "subclass": 2,
+     "kind": "resource",
+     "resource": "ore",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2345,
+     "class_id": 79,
+     "x": 9,
+     "y": 11,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2346,
+     "class_id": 79,
+     "x": 8,
+     "y": 11,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 3600,
+     "class_id": 17,
+     "x": 8,
+     "y": 19,
+     "z": 0,
+     "def": "AVGcavl0.def",
+     "subclass": 5,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5146,
+     "class_id": 17,
+     "x": 1,
+     "y": 21,
+     "z": 0,
+     "def": "AVGpike0.def",
+     "subclass": 56,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 5147,
+     "class_id": 26,
+     "x": 7,
+     "y": 14,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 5148,
+     "class_id": 53,
+     "x": 39,
+     "y": 12,
+     "z": 0,
+     "def": "AVMgorf0.def",
+     "subclass": 6,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gold"
+    }
+   ],
+   "towns": [
+    {
+     "index": 16,
+     "class_id": 98,
+     "x": 6,
+     "y": 3,
+     "z": 0,
+     "def": "AVCcasx0.def",
+     "subclass": 0,
+     "kind": "town",
+     "owner": 3,
+     "town_subclass": 0,
+     "garrison": [],
+     "is_own": true
+    }
+   ],
+   "battles": [
+    {
+     "index": 83,
+     "class_id": 54,
+     "x": 12,
+     "y": 2,
+     "z": 0,
+     "def": "AVWdrax0.def",
+     "subclass": 27,
+     "kind": "monster",
+     "creature": 27,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 123,
+     "class_id": 54,
+     "x": 15,
+     "y": 25,
+     "z": 0,
+     "def": "AVWbhmx0.def",
+     "subclass": 97,
+     "kind": "monster",
+     "creature": 97,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 169,
+     "class_id": 54,
+     "x": 30,
+     "y": 14,
+     "z": 0,
+     "def": "AVWskel0.def",
+     "subclass": 56,
+     "kind": "monster",
+     "creature": 56,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 241,
+     "class_id": 54,
+     "x": 25,
+     "y": 20,
+     "z": 0,
+     "def": "AVWcycl0.def",
+     "subclass": 94,
+     "kind": "monster",
+     "creature": 94,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 242,
+     "class_id": 54,
+     "x": 17,
+     "y": 22,
+     "z": 0,
+     "def": "AVWorc0.def",
+     "subclass": 88,
+     "kind": "monster",
+     "creature": 88,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 268,
+     "class_id": 54,
+     "x": 7,
+     "y": 27,
+     "z": 0,
+     "def": "AVWbhmt0.def",
+     "subclass": 96,
+     "kind": "monster",
+     "creature": 96,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 561,
+     "class_id": 54,
+     "x": 39,
+     "y": 7,
+     "z": 0,
+     "def": "AVWbhmt0.def",
+     "subclass": 96,
+     "kind": "monster",
+     "creature": 96,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 568,
+     "class_id": 54,
+     "x": 38,
+     "y": 13,
+     "z": 0,
+     "def": "AVWglmg0.def",
+     "subclass": 116,
+     "kind": "monster",
+     "creature": 116,
+     "quantity": 30,
+     "disposition": 4,
+     "never_flees": 1,
+     "message": "",
+     "battle": {
+      "winner": "B",
+      "rounds": 1,
+      "aliveA": 0,
+      "aliveB": 30,
+      "hero_troops": [
+       {
+        "id": 12,
+        "qty": 1
+       }
+      ],
+      "defender": [
+       {
+        "id": 116,
+        "qty": 30
+       }
+      ],
+      "survivors": [
+       {
+        "id": 12,
+        "name": "Angel",
+        "qty": 0
+       }
+      ]
+     }
+    },
+    {
+     "index": 5151,
+     "class_id": 54,
+     "x": 31,
+     "y": 5,
+     "z": 0,
+     "def": "AVWcvlx0.def",
+     "subclass": 11,
+     "kind": "monster",
+     "creature": 11,
+     "quantity": null,
+     "disposition": 4,
+     "never_flees": 1,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    }
+   ],
+   "notes": []
+  },
+  "orange": {
+   "can_be_human": false,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "orange",
+     "object_index": 267,
+     "type": 62,
+     "name": "Arok",
+     "class": "Heretic",
+     "town": "Inferno",
+     "experience": 2000,
+     "level": 3,
+     "secondary_skills": {
+      "14": 2,
+      "22": 1,
+      "25": 2
+     },
+     "primary": [
+      1.2999999999999998,
+      1.2999999999999998,
+      2.7,
+      1.7000000000000002
+     ],
+     "attack": 1,
+     "defense": 1,
+     "troops": [
+      [
+       52,
+       5
+      ]
+     ],
+     "troops_source": "map custom",
+     "x": 134,
+     "y": 132,
+     "z": 0,
+     "reachable_tiles": 315,
+     "movement_points": 1900,
+     "slowest_speed": 9,
+     "army_strength": 8767.5
+    }
+   ],
+   "reachable": {
+    "tiles": 315,
+    "movement_points": 1900,
+    "slowest_creature_speed": 9
+   },
+   "resources": [
+    {
+     "index": 287,
+     "class_id": 53,
+     "x": 138,
+     "y": 135,
+     "z": 0,
+     "def": "AVMsawl0.def",
+     "subclass": 0,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "wood"
+    },
+    {
+     "index": 291,
+     "class_id": 53,
+     "x": 138,
+     "y": 138,
+     "z": 0,
+     "def": "AVMorlv0.def",
+     "subclass": 2,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "ore"
+    },
+    {
+     "index": 1705,
+     "class_id": 17,
+     "x": 140,
+     "y": 129,
+     "z": 0,
+     "def": "AVGfire0.def",
+     "subclass": 16,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 2330,
+     "class_id": 53,
+     "x": 129,
+     "y": 137,
+     "z": 0,
+     "def": "AVMalch0.def",
+     "subclass": 1,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "mercury"
+    },
+    {
+     "index": 3116,
+     "class_id": 53,
+     "x": 127,
+     "y": 132,
+     "z": 0,
+     "def": "AVMsulf0.def",
+     "subclass": 3,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "sulfur"
+    },
+    {
+     "index": 3128,
+     "class_id": 53,
+     "x": 122,
+     "y": 136,
+     "z": 0,
+     "def": "AVMcrvo0.def",
+     "subclass": 4,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "crystal"
+    },
+    {
+     "index": 3130,
+     "class_id": 53,
+     "x": 143,
+     "y": 136,
+     "z": 0,
+     "def": "AVMgelv0.def",
+     "subclass": 5,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gems"
+    },
+    {
+     "index": 4297,
+     "class_id": 101,
+     "x": 135,
+     "y": 140,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 4409,
+     "class_id": 17,
+     "x": 117,
+     "y": 138,
+     "z": 0,
+     "def": "AVGimp0.def",
+     "subclass": 29,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 4444,
+     "class_id": 17,
+     "x": 122,
+     "y": 126,
+     "z": 0,
+     "def": "AVGefre0.def",
+     "subclass": 14,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 4467,
+     "class_id": 101,
+     "x": 120,
+     "y": 129,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 4472,
+     "class_id": 76,
+     "x": 143,
+     "y": 131,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 4473,
+     "class_id": 76,
+     "x": 143,
+     "y": 130,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 4474,
+     "class_id": 76,
+     "x": 143,
+     "y": 129,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 4489,
+     "class_id": 76,
+     "x": 139,
+     "y": 125,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 4503,
+     "class_id": 17,
+     "x": 133,
+     "y": 126,
+     "z": 0,
+     "def": "AVGfire0.def",
+     "subclass": 16,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 4513,
+     "class_id": 76,
+     "x": 129,
+     "y": 122,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 4515,
+     "class_id": 79,
+     "x": 140,
+     "y": 118,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 4516,
+     "class_id": 76,
+     "x": 135,
+     "y": 121,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 4517,
+     "class_id": 101,
+     "x": 131,
+     "y": 117,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    }
+   ],
+   "towns": [
+    {
+     "index": 266,
+     "class_id": 98,
+     "x": 134,
+     "y": 132,
+     "z": 0,
+     "def": "AVCinfx0.def",
+     "subclass": 3,
+     "kind": "town",
+     "owner": 4,
+     "town_subclass": 3,
+     "garrison": [],
+     "is_own": true
+    }
+   ],
+   "battles": [
+    {
+     "index": 3137,
+     "class_id": 54,
+     "x": 139,
+     "y": 130,
+     "z": 0,
+     "def": "AVWelmf0.def",
+     "subclass": 114,
+     "kind": "monster",
+     "creature": 114,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 4415,
+     "class_id": 54,
+     "x": 117,
+     "y": 139,
+     "z": 0,
+     "def": "AVWimp0.def",
+     "subclass": 42,
+     "kind": "monster",
+     "creature": 42,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 4450,
+     "class_id": 54,
+     "x": 121,
+     "y": 127,
+     "z": 0,
+     "def": "AVWefre0.def",
+     "subclass": 52,
+     "kind": "monster",
+     "creature": 52,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 4504,
+     "class_id": 54,
+     "x": 132,
+     "y": 127,
+     "z": 0,
+     "def": "AVWelmf0.def",
+     "subclass": 114,
+     "kind": "monster",
+     "creature": 114,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    }
+   ],
+   "notes": []
+  },
+  "purple": {
+   "can_be_human": false,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "purple",
+     "object_index": null,
+     "type": 255,
+     "name": "RandomHero",
+     "class": null,
+     "town": null,
+     "experience": 0,
+     "level": 1,
+     "secondary_skills": {},
+     "primary": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "attack": 1,
+     "defense": 1,
+     "troops": [],
+     "troops_source": "wiki default",
+     "x": 89,
+     "y": 8,
+     "z": 0,
+     "reachable_tiles": 258,
+     "movement_points": 1500,
+     "slowest_speed": 3,
+     "army_strength": 0.0
+    }
+   ],
+   "reachable": {
+    "tiles": 258,
+    "movement_points": 1500,
+    "slowest_creature_speed": 3
+   },
+   "resources": [
+    {
+     "index": 1126,
+     "class_id": 53,
+     "x": 82,
+     "y": 7,
+     "z": 0,
+     "def": "AVMswsn0.def",
+     "subclass": 0,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "wood"
+    },
+    {
+     "index": 1131,
+     "class_id": 53,
+     "x": 91,
+     "y": 12,
+     "z": 0,
+     "def": "AVMorsn0.def",
+     "subclass": 2,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "ore"
+    },
+    {
+     "index": 1137,
+     "class_id": 53,
+     "x": 94,
+     "y": 4,
+     "z": 0,
+     "def": "AVMcrsn0.def",
+     "subclass": 4,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "crystal"
+    },
+    {
+     "index": 2133,
+     "class_id": 79,
+     "x": 85,
+     "y": 2,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2134,
+     "class_id": 101,
+     "x": 87,
+     "y": 1,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2135,
+     "class_id": 76,
+     "x": 88,
+     "y": 0,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2136,
+     "class_id": 76,
+     "x": 85,
+     "y": 0,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2137,
+     "class_id": 101,
+     "x": 85,
+     "y": 1,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 2139,
+     "class_id": 76,
+     "x": 87,
+     "y": 0,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2141,
+     "class_id": 79,
+     "x": 82,
+     "y": 1,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2142,
+     "class_id": 79,
+     "x": 82,
+     "y": 0,
+     "z": 0,
+     "def": "AVTore0.def",
+     "subclass": 2,
+     "kind": "resource",
+     "resource": "ore",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2222,
+     "class_id": 53,
+     "x": 80,
+     "y": 13,
+     "z": 0,
+     "def": "AVMsulf0.def",
+     "subclass": 3,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "sulfur"
+    },
+    {
+     "index": 2223,
+     "class_id": 53,
+     "x": 100,
+     "y": 8,
+     "z": 0,
+     "def": "AVMalcs0.def",
+     "subclass": 1,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "mercury"
+    },
+    {
+     "index": 3313,
+     "class_id": 101,
+     "x": 91,
+     "y": 23,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3314,
+     "class_id": 101,
+     "x": 93,
+     "y": 25,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3315,
+     "class_id": 101,
+     "x": 91,
+     "y": 25,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3496,
+     "class_id": 53,
+     "x": 97,
+     "y": 15,
+     "z": 0,
+     "def": "AVMgesn0.def",
+     "subclass": 5,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gems"
+    },
+    {
+     "index": 3520,
+     "class_id": 101,
+     "x": 78,
+     "y": 22,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3575,
+     "class_id": 17,
+     "x": 105,
+     "y": 12,
+     "z": 0,
+     "def": "AVGgeni0.def",
+     "subclass": 18,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 3624,
+     "class_id": 16,
+     "x": 101,
+     "y": 24,
+     "z": 0,
+     "def": "AVXbnk60.def",
+     "subclass": 5,
+     "kind": "creature_bank",
+     "guardians": []
+    },
+    {
+     "index": 3626,
+     "class_id": 101,
+     "x": 101,
+     "y": 26,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3627,
+     "class_id": 101,
+     "x": 99,
+     "y": 24,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3628,
+     "class_id": 76,
+     "x": 99,
+     "y": 26,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 3629,
+     "class_id": 76,
+     "x": 100,
+     "y": 25,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 3636,
+     "class_id": 17,
+     "x": 105,
+     "y": 3,
+     "z": 0,
+     "def": "AVGgrem0.def",
+     "subclass": 43,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 3641,
+     "class_id": 101,
+     "x": 108,
+     "y": 14,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3642,
+     "class_id": 101,
+     "x": 109,
+     "y": 10,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3643,
+     "class_id": 101,
+     "x": 96,
+     "y": 7,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3644,
+     "class_id": 101,
+     "x": 87,
+     "y": 11,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    }
+   ],
+   "towns": [
+    {
+     "index": 297,
+     "class_id": 98,
+     "x": 89,
+     "y": 8,
+     "z": 0,
+     "def": "AVCtowx0.def",
+     "subclass": 2,
+     "kind": "town",
+     "owner": 5,
+     "town_subclass": 2,
+     "garrison": [
+      [
+       41,
+       2
+      ]
+     ],
+     "is_own": true
+    }
+   ],
+   "battles": [
+    {
+     "index": 3584,
+     "class_id": 54,
+     "x": 105,
+     "y": 13,
+     "z": 0,
+     "def": "AVWgenx0.def",
+     "subclass": 37,
+     "kind": "monster",
+     "creature": 37,
+     "quantity": 19,
+     "disposition": 4,
+     "never_flees": 1,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": 0,
+      "aliveB": 0,
+      "reason": "hero has no troops",
+      "stacksA": [],
+      "stacksB": []
+     }
+    },
+    {
+     "index": 3613,
+     "class_id": 54,
+     "x": 98,
+     "y": 4,
+     "z": 0,
+     "def": "AVWgolx0.def",
+     "subclass": 33,
+     "kind": "monster",
+     "creature": 33,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 3625,
+     "class_id": 54,
+     "x": 99,
+     "y": 22,
+     "z": 0,
+     "def": "AVWnaga0.def",
+     "subclass": 38,
+     "kind": "monster",
+     "creature": 38,
+     "quantity": null,
+     "disposition": 4,
+     "never_flees": 1,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    }
+   ],
+   "notes": [
+    "hero not placed as a map object; reconstructed from starting_hero type 255 at the player's owned town"
+   ]
+  },
+  "teal": {
+   "can_be_human": false,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "teal",
+     "object_index": 891,
+     "type": 102,
+     "name": "Crag Hack",
+     "class": "Barbarian",
+     "town": "Stronghold",
+     "experience": 7700,
+     "level": 6,
+     "secondary_skills": {},
+     "primary": [
+      6.749999999999999,
+      1.75,
+      1.2500000000000002,
+      1.2500000000000002
+     ],
+     "attack": 6,
+     "defense": 1,
+     "troops": [
+      [
+       90,
+       1
+      ]
+     ],
+     "troops_source": "map custom",
+     "x": 38,
+     "y": 59,
+     "z": 0,
+     "reachable_tiles": 255,
+     "movement_points": 1560,
+     "slowest_speed": 4,
+     "army_strength": 486.0
+    }
+   ],
+   "reachable": {
+    "tiles": 255,
+    "movement_points": 1560,
+    "slowest_creature_speed": 4
+   },
+   "resources": [
+    {
+     "index": 316,
+     "class_id": 53,
+     "x": 42,
+     "y": 60,
+     "z": 0,
+     "def": "AVMsawr0.def",
+     "subclass": 0,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "wood"
+    },
+    {
+     "index": 323,
+     "class_id": 53,
+     "x": 35,
+     "y": 61,
+     "z": 0,
+     "def": "AVMorro0.def",
+     "subclass": 2,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "ore"
+    },
+    {
+     "index": 376,
+     "class_id": 53,
+     "x": 46,
+     "y": 56,
+     "z": 0,
+     "def": "AVMcrrf0.def",
+     "subclass": 4,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "crystal"
+    },
+    {
+     "index": 377,
+     "class_id": 53,
+     "x": 50,
+     "y": 64,
+     "z": 0,
+     "def": "AVMsulf0.def",
+     "subclass": 3,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "sulfur"
+    },
+    {
+     "index": 680,
+     "class_id": 101,
+     "x": 30,
+     "y": 58,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 681,
+     "class_id": 76,
+     "x": 38,
+     "y": 61,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 682,
+     "class_id": 101,
+     "x": 36,
+     "y": 61,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 683,
+     "class_id": 101,
+     "x": 44,
+     "y": 60,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 703,
+     "class_id": 76,
+     "x": 28,
+     "y": 65,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 704,
+     "class_id": 53,
+     "x": 28,
+     "y": 59,
+     "z": 0,
+     "def": "AVMalch0.def",
+     "subclass": 1,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "mercury"
+    },
+    {
+     "index": 718,
+     "class_id": 101,
+     "x": 45,
+     "y": 53,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 812,
+     "class_id": 101,
+     "x": 38,
+     "y": 50,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 818,
+     "class_id": 76,
+     "x": 32,
+     "y": 50,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 890,
+     "class_id": 26,
+     "x": 37,
+     "y": 60,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 900,
+     "class_id": 17,
+     "x": 54,
+     "y": 66,
+     "z": 0,
+     "def": "AVGwolf0.def",
+     "subclass": 19,
+     "kind": "dwelling",
+     "guardians": []
+    },
+    {
+     "index": 923,
+     "class_id": 76,
+     "x": 51,
+     "y": 71,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 924,
+     "class_id": 101,
+     "x": 50,
+     "y": 71,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 925,
+     "class_id": 76,
+     "x": 48,
+     "y": 73,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 926,
+     "class_id": 79,
+     "x": 49,
+     "y": 72,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 927,
+     "class_id": 76,
+     "x": 49,
+     "y": 71,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 999,
+     "class_id": 26,
+     "x": 35,
+     "y": 69,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       82,
+       2
+      ],
+      [
+       83,
+       1
+      ]
+     ]
+    },
+    {
+     "index": 1000,
+     "class_id": 101,
+     "x": 43,
+     "y": 76,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 1001,
+     "class_id": 53,
+     "x": 28,
+     "y": 71,
+     "z": 0,
+     "def": "AVMsulf0.def",
+     "subclass": 3,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "sulfur"
+    },
+    {
+     "index": 1004,
+     "class_id": 79,
+     "x": 41,
+     "y": 72,
+     "z": 0,
+     "def": "AVTsulf0.def",
+     "subclass": 3,
+     "kind": "resource",
+     "resource": "sulfur",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 1005,
+     "class_id": 79,
+     "x": 39,
+     "y": 77,
+     "z": 0,
+     "def": "AVTsulf0.def",
+     "subclass": 3,
+     "kind": "resource",
+     "resource": "sulfur",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 1007,
+     "class_id": 79,
+     "x": 33,
+     "y": 71,
+     "z": 0,
+     "def": "AVTsulf0.def",
+     "subclass": 3,
+     "kind": "resource",
+     "resource": "sulfur",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 1009,
+     "class_id": 79,
+     "x": 39,
+     "y": 69,
+     "z": 0,
+     "def": "AVTgold0.def",
+     "subclass": 6,
+     "kind": "resource",
+     "resource": "gold",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 1010,
+     "class_id": 26,
+     "x": 40,
+     "y": 71,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       82,
+       2
+      ],
+      [
+       83,
+       1
+      ]
+     ]
+    },
+    {
+     "index": 1011,
+     "class_id": 26,
+     "x": 39,
+     "y": 76,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       82,
+       2
+      ],
+      [
+       83,
+       1
+      ]
+     ]
+    },
+    {
+     "index": 1012,
+     "class_id": 26,
+     "x": 28,
+     "y": 73,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       82,
+       2
+      ],
+      [
+       83,
+       1
+      ]
+     ]
+    },
+    {
+     "index": 1145,
+     "class_id": 76,
+     "x": 56,
+     "y": 66,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 1146,
+     "class_id": 79,
+     "x": 38,
+     "y": 74,
+     "z": 0,
+     "def": "AVTsulf0.def",
+     "subclass": 3,
+     "kind": "resource",
+     "resource": "sulfur",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2340,
+     "class_id": 79,
+     "x": 39,
+     "y": 62,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2341,
+     "class_id": 79,
+     "x": 38,
+     "y": 62,
+     "z": 0,
+     "def": "AVTwood0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 2342,
+     "class_id": 79,
+     "x": 32,
+     "y": 61,
+     "z": 0,
+     "def": "AVTore0.def",
+     "subclass": 2,
+     "kind": "resource",
+     "resource": "ore",
+     "quantity": null,
+     "random": true
+    }
+   ],
+   "towns": [
+    {
+     "index": 296,
+     "class_id": 98,
+     "x": 39,
+     "y": 57,
+     "z": 0,
+     "def": "AVCstrx0.def",
+     "subclass": 6,
+     "kind": "town",
+     "owner": 6,
+     "town_subclass": 6,
+     "garrison": [
+      [
+       96,
+       1
+      ]
+     ],
+     "is_own": true
+    }
+   ],
+   "battles": [
+    {
+     "index": 851,
+     "class_id": 54,
+     "x": 56,
+     "y": 57,
+     "z": 0,
+     "def": "AVWbhmt0.def",
+     "subclass": 96,
+     "kind": "monster",
+     "creature": 96,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 901,
+     "class_id": 54,
+     "x": 55,
+     "y": 62,
+     "z": 0,
+     "def": "AVWwolx0.def",
+     "subclass": 87,
+     "kind": "monster",
+     "creature": 87,
+     "quantity": null,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "unknown",
+      "rounds": null,
+      "aliveA": null,
+      "aliveB": null,
+      "reason": "random quantity (quantity=0)"
+     }
+    },
+    {
+     "index": 1018,
+     "class_id": 54,
+     "x": 38,
+     "y": 66,
+     "z": 0,
+     "def": "AvWRDrg.def",
+     "subclass": 82,
+     "kind": "monster",
+     "creature": 82,
+     "quantity": 20,
+     "disposition": 2,
+     "never_flees": 0,
+     "message": "",
+     "battle": {
+      "winner": "B",
+      "rounds": 1,
+      "aliveA": 0,
+      "aliveB": 20,
+      "hero_troops": [
+       {
+        "id": 90,
+        "qty": 1
+       }
+      ],
+      "defender": [
+       {
+        "id": 82,
+        "qty": 20
+       }
+      ],
+      "survivors": [
+       {
+        "id": 90,
+        "name": "Ogre",
+        "qty": 0
+       }
+      ]
+     }
+    }
+   ],
+   "notes": []
+  },
+  "pink": {
+   "can_be_human": false,
+   "can_be_computer": true,
+   "heroes": [
+    {
+     "color": "pink",
+     "object_index": 315,
+     "type": 75,
+     "name": "Sandro",
+     "class": "Necromancer",
+     "town": "Necropolis",
+     "experience": 0,
+     "level": 1,
+     "secondary_skills": {},
+     "primary": [
+      1,
+      0,
+      2,
+      2
+     ],
+     "attack": 1,
+     "defense": 0,
+     "troops": [
+      [
+       "Skeleton",
+       25
+      ],
+      [
+       "Walking Dead",
+       4
+      ],
+      [
+       "Wight",
+       1
+      ]
+     ],
+     "troops_source": "wiki default",
+     "x": 86,
+     "y": 102,
+     "z": 0,
+     "reachable_tiles": 193,
+     "movement_points": 1500,
+     "slowest_speed": 3,
+     "army_strength": 2196.9
+    }
+   ],
+   "reachable": {
+    "tiles": 193,
+    "movement_points": 1500,
+    "slowest_creature_speed": 3
+   },
+   "resources": [
+    {
+     "index": 1915,
+     "class_id": 26,
+     "x": 84,
+     "y": 103,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": []
+    },
+    {
+     "index": 2282,
+     "class_id": 53,
+     "x": 93,
+     "y": 104,
+     "z": 0,
+     "def": "AVMsawd0.def",
+     "subclass": 0,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "wood"
+    },
+    {
+     "index": 2286,
+     "class_id": 53,
+     "x": 82,
+     "y": 105,
+     "z": 0,
+     "def": "AVMordr0.def",
+     "subclass": 2,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "ore"
+    },
+    {
+     "index": 2288,
+     "class_id": 53,
+     "x": 80,
+     "y": 103,
+     "z": 0,
+     "def": "AVMcrdr0.def",
+     "subclass": 4,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "crystal"
+    },
+    {
+     "index": 2291,
+     "class_id": 53,
+     "x": 78,
+     "y": 110,
+     "z": 0,
+     "def": "AVMgedr0.def",
+     "subclass": 5,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "gems"
+    },
+    {
+     "index": 2293,
+     "class_id": 53,
+     "x": 90,
+     "y": 110,
+     "z": 0,
+     "def": "AVMalch0.def",
+     "subclass": 1,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "mercury"
+    },
+    {
+     "index": 3146,
+     "class_id": 101,
+     "x": 73,
+     "y": 102,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3147,
+     "class_id": 101,
+     "x": 73,
+     "y": 101,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3148,
+     "class_id": 76,
+     "x": 74,
+     "y": 101,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 3153,
+     "class_id": 101,
+     "x": 70,
+     "y": 108,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3155,
+     "class_id": 76,
+     "x": 71,
+     "y": 108,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 3156,
+     "class_id": 53,
+     "x": 73,
+     "y": 106,
+     "z": 0,
+     "def": "AVMsulf0.def",
+     "subclass": 3,
+     "kind": "mine",
+     "owner": 255,
+     "resource": "sulfur"
+    },
+    {
+     "index": 3286,
+     "class_id": 101,
+     "x": 85,
+     "y": 117,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3287,
+     "class_id": 101,
+     "x": 77,
+     "y": 118,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3730,
+     "class_id": 101,
+     "x": 91,
+     "y": 99,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3835,
+     "class_id": 101,
+     "x": 95,
+     "y": 113,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3836,
+     "class_id": 76,
+     "x": 95,
+     "y": 110,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    },
+    {
+     "index": 3838,
+     "class_id": 26,
+     "x": 94,
+     "y": 114,
+     "z": 0,
+     "def": "AVZevnt0.def",
+     "subclass": 0,
+     "kind": "event",
+     "guardians": [
+      [
+       99,
+       50
+      ],
+      [
+       99,
+       50
+      ],
+      [
+       99,
+       50
+      ]
+     ]
+    },
+    {
+     "index": 3850,
+     "class_id": 101,
+     "x": 88,
+     "y": 113,
+     "z": 0,
+     "def": "AVTchst0.def",
+     "subclass": 0,
+     "kind": "chest"
+    },
+    {
+     "index": 3853,
+     "class_id": 76,
+     "x": 92,
+     "y": 115,
+     "z": 0,
+     "def": "AVTrndm0.def",
+     "subclass": 0,
+     "kind": "resource",
+     "resource": "wood",
+     "quantity": null,
+     "random": true
+    }
+   ],
+   "towns": [
+    {
+     "index": 314,
+     "class_id": 98,
+     "x": 86,
+     "y": 102,
+     "z": 0,
+     "def": "AVCnecx0.def",
+     "subclass": 4,
+     "kind": "town",
+     "owner": 7,
+     "town_subclass": 4,
+     "garrison": [
+      [
+       69,
+       1
+      ]
+     ],
+     "is_own": true
+    }
+   ],
+   "battles": [
+    {
+     "index": 3732,
+     "class_id": 54,
+     "x": 93,
+     "y": 100,
+     "z": 0,
+     "def": "AVWglmd0.def",
+     "subclass": 117,
+     "kind": "monster",
+     "creature": 117,
+     "quantity": 15,
+     "disposition": 4,
+     "never_flees": 1,
+     "message": "",
+     "battle": {
+      "winner": "B",
+      "rounds": 2,
+      "aliveA": 0,
+      "aliveB": 15,
+      "hero_troops": [
+       {
+        "id": "Skeleton",
+        "qty": 25
+       },
+       {
+        "id": "Walking Dead",
+        "qty": 4
+       },
+       {
+        "id": "Wight",
+        "qty": 1
+       }
+      ],
+      "defender": [
+       {
+        "id": 117,
+        "qty": 15
+       }
+      ],
+      "survivors": [
+       {
+        "id": 56,
+        "name": "Skeleton",
+        "qty": 0
+       },
+       {
+        "id": 58,
+        "name": "Walking Dead",
+        "qty": 0
+       },
+       {
+        "id": 60,
+        "name": "Wight",
+        "qty": 0
+       }
+      ]
+     }
+    }
+   ],
+   "notes": []
+  }
+ }
+}

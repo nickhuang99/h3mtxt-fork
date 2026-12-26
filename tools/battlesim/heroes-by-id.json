@@ -1,0 +1,7078 @@
+{
+ "0": {
+  "class": "Knight",
+  "name": "Orrin",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Orrin"
+ },
+ "1": {
+  "class": "Knight",
+  "name": "Valeska",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Valeska"
+ },
+ "10": {
+  "class": "Cleric",
+  "name": "Cuthbert",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    20.0,
+    15.0,
+    30.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Cuthbert"
+ },
+ "100": {
+  "class": "Barbarian",
+  "name": "Gretchin",
+  "primary": [
+   4,
+   0,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    55.0,
+    35.0,
+    5.0,
+    5.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Gretchin"
+ },
+ "101": {
+  "class": "Barbarian",
+  "name": "Krellion",
+  "primary": [
+   4,
+   0,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    55.0,
+    35.0,
+    5.0,
+    5.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Krellion"
+ },
+ "102": {
+  "class": "Barbarian",
+  "name": "CragHack",
+  "primary": [
+   4,
+   0,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    55.0,
+    35.0,
+    5.0,
+    5.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Crag_Hack"
+ },
+ "103": {
+  "class": "Barbarian",
+  "name": "Tyraxor",
+  "primary": [
+   4,
+   0,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    55.0,
+    35.0,
+    5.0,
+    5.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Tyraxor"
+ },
+ "104": {
+  "class": "Battle Mage",
+  "name": "Gird",
+  "primary": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    20.0,
+    25.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Gird"
+ },
+ "105": {
+  "class": "Battle Mage",
+  "name": "Vey",
+  "primary": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    20.0,
+    25.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Vey"
+ },
+ "106": {
+  "class": "Battle Mage",
+  "name": "Dessa",
+  "primary": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    20.0,
+    25.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Dessa"
+ },
+ "107": {
+  "class": "Battle Mage",
+  "name": "Terek",
+  "primary": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    20.0,
+    25.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Terek"
+ },
+ "108": {
+  "class": "Battle Mage",
+  "name": "Zubin",
+  "primary": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    20.0,
+    25.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Zubin"
+ },
+ "109": {
+  "class": "Battle Mage",
+  "name": "Gundula",
+  "primary": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    20.0,
+    25.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Gundula"
+ },
+ "11": {
+  "class": "Cleric",
+  "name": "Adelaide",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    20.0,
+    15.0,
+    30.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Adelaide"
+ },
+ "110": {
+  "class": "Battle Mage",
+  "name": "Oris",
+  "primary": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    20.0,
+    25.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Oris"
+ },
+ "111": {
+  "class": "Battle Mage",
+  "name": "Saurug",
+  "primary": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    20.0,
+    25.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Saurug"
+ },
+ "112": {
+  "class": "Beastmaster",
+  "name": "Bron",
+  "primary": [
+   0,
+   4,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    50.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Basilisk",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Bron"
+ },
+ "113": {
+  "class": "Beastmaster",
+  "name": "Drakon",
+  "primary": [
+   0,
+   4,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    50.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Drakon"
+ },
+ "114": {
+  "class": "Beastmaster",
+  "name": "Wystan",
+  "primary": [
+   0,
+   4,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    50.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Wystan"
+ },
+ "115": {
+  "class": "Beastmaster",
+  "name": "Tazar",
+  "primary": [
+   0,
+   4,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    50.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Tazar"
+ },
+ "116": {
+  "class": "Beastmaster",
+  "name": "Alkin",
+  "primary": [
+   0,
+   4,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    50.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Alkin"
+ },
+ "117": {
+  "class": "Beastmaster",
+  "name": "Korbac",
+  "primary": [
+   0,
+   4,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    50.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Korbac"
+ },
+ "118": {
+  "class": "Beastmaster",
+  "name": "Gerwulf",
+  "primary": [
+   0,
+   4,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    50.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Gerwulf"
+ },
+ "119": {
+  "class": "Beastmaster",
+  "name": "Broghild",
+  "primary": [
+   0,
+   4,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    50.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Broghild"
+ },
+ "12": {
+  "class": "Cleric",
+  "name": "Ingham",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    20.0,
+    15.0,
+    30.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Ingham"
+ },
+ "120": {
+  "class": "Witch",
+  "name": "Mirlanda",
+  "primary": [
+   0,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    5.0,
+    15.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Mirlanda"
+ },
+ "121": {
+  "class": "Witch",
+  "name": "Rosic",
+  "primary": [
+   0,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    5.0,
+    15.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Rosic"
+ },
+ "122": {
+  "class": "Witch",
+  "name": "Voy",
+  "primary": [
+   0,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    5.0,
+    15.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Voy"
+ },
+ "123": {
+  "class": "Witch",
+  "name": "Verdish",
+  "primary": [
+   0,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    5.0,
+    15.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Verdish"
+ },
+ "124": {
+  "class": "Witch",
+  "name": "Merist",
+  "primary": [
+   0,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    5.0,
+    15.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Merist"
+ },
+ "125": {
+  "class": "Witch",
+  "name": "Styg",
+  "primary": [
+   0,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    5.0,
+    15.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Styg"
+ },
+ "126": {
+  "class": "Witch",
+  "name": "Andra",
+  "primary": [
+   0,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    5.0,
+    15.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Andra"
+ },
+ "127": {
+  "class": "Witch",
+  "name": "Tiva",
+  "primary": [
+   0,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    5.0,
+    15.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Fortress",
+  "wiki": "Tiva"
+ },
+ "128": {
+  "class": "Planeswalker",
+  "name": "Pasis",
+  "primary": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    45.0,
+    25.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Pasis"
+ },
+ "129": {
+  "class": "Planeswalker",
+  "name": "Thunar",
+  "primary": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    45.0,
+    25.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Thunar"
+ },
+ "13": {
+  "class": "Cleric",
+  "name": "Sanya",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    20.0,
+    15.0,
+    30.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Sanya"
+ },
+ "130": {
+  "class": "Planeswalker",
+  "name": "Ignissa",
+  "primary": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    45.0,
+    25.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Ignissa"
+ },
+ "131": {
+  "class": "Planeswalker",
+  "name": "Lacus",
+  "primary": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    45.0,
+    25.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 2,
+    "min": 1,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Lacus"
+ },
+ "132": {
+  "class": "Planeswalker",
+  "name": "Monere",
+  "primary": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    45.0,
+    25.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Monere"
+ },
+ "133": {
+  "class": "Planeswalker",
+  "name": "Erdamon",
+  "primary": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    45.0,
+    25.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Erdamon"
+ },
+ "134": {
+  "class": "Planeswalker",
+  "name": "Fiur",
+  "primary": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    45.0,
+    25.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Fiur"
+ },
+ "135": {
+  "class": "Planeswalker",
+  "name": "Kalt",
+  "primary": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    45.0,
+    25.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 2,
+    "min": 1,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Kalt"
+ },
+ "136": {
+  "class": "Elementalist",
+  "name": "Luna",
+  "primary": [
+   0,
+   0,
+   3,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Luna"
+ },
+ "137": {
+  "class": "Elementalist",
+  "name": "Brissa",
+  "primary": [
+   0,
+   0,
+   3,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Brissa"
+ },
+ "138": {
+  "class": "Elementalist",
+  "name": "Ciele",
+  "primary": [
+   0,
+   0,
+   3,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Ciele"
+ },
+ "139": {
+  "class": "Elementalist",
+  "name": "Labetha",
+  "primary": [
+   0,
+   0,
+   3,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Labetha"
+ },
+ "14": {
+  "class": "Cleric",
+  "name": "Loynis",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    20.0,
+    15.0,
+    30.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Loynis"
+ },
+ "140": {
+  "class": "Elementalist",
+  "name": "Inteus",
+  "primary": [
+   0,
+   0,
+   3,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Inteus"
+ },
+ "141": {
+  "class": "Elementalist",
+  "name": "Aenain",
+  "primary": [
+   0,
+   0,
+   3,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Aenain"
+ },
+ "142": {
+  "class": "Elementalist",
+  "name": "Gelare",
+  "primary": [
+   0,
+   0,
+   3,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Gelare"
+ },
+ "143": {
+  "class": "Elementalist",
+  "name": "Grindan",
+  "primary": [
+   0,
+   0,
+   3,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pixie",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Air Elemental",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Water Elemental",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Conflux",
+  "wiki": "Grindan"
+ },
+ "144": {
+  "class": "Special",
+  "name": "SirMullich",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Sir_Mullich"
+ },
+ "145": {
+  "class": "Special",
+  "name": "Adrienne",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gnoll",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Lizardman",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Serpent Fly",
+    "max": 4,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Adrienne"
+ },
+ "146": {
+  "class": "Special",
+  "name": "Catherine",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Catherine"
+ },
+ "147": {
+  "class": "Special",
+  "name": "Dracon",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Enchanter",
+    "max": 6,
+    "min": 6,
+    "prob": "Always"
+   },
+   {
+    "creature": "Enchanter",
+    "max": 3,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Enchanter",
+    "max": 1,
+    "min": 1,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Dracon"
+ },
+ "148": {
+  "class": "Special",
+  "name": "Gelu",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Sharpshooter",
+    "max": 6,
+    "min": 6,
+    "prob": "Always"
+   },
+   {
+    "creature": "Sharpshooter",
+    "max": 3,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Sharpshooter",
+    "max": 1,
+    "min": 1,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Gelu"
+ },
+ "149": {
+  "class": "Special",
+  "name": "Kilgor",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Kilgor"
+ },
+ "15": {
+  "class": "Cleric",
+  "name": "Caitlin",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    20.0,
+    15.0,
+    30.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Caitlin"
+ },
+ "150": {
+  "class": "Special",
+  "name": "LordHaart2",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Lord_Haart"
+ },
+ "151": {
+  "class": "Special",
+  "name": "Mutare",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Mutare"
+ },
+ "152": {
+  "class": "Special",
+  "name": "Roland",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Roland"
+ },
+ "153": {
+  "class": "Special",
+  "name": "MutareDrake",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Mutare_Drake"
+ },
+ "154": {
+  "class": "Special",
+  "name": "Boragus",
+  "primary": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "2-9": [
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Campaign",
+  "wiki": "Boragus"
+ },
+ "16": {
+  "class": "Ranger",
+  "name": "Mephala",
+  "primary": [
+   1,
+   3,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Mephala"
+ },
+ "17": {
+  "class": "Ranger",
+  "name": "Ufretin",
+  "primary": [
+   1,
+   3,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Ufretin"
+ },
+ "18": {
+  "class": "Ranger",
+  "name": "Jenova",
+  "primary": [
+   1,
+   3,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Jenova"
+ },
+ "19": {
+  "class": "Ranger",
+  "name": "Ryland",
+  "primary": [
+   1,
+   3,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Ryland"
+ },
+ "2": {
+  "class": "Knight",
+  "name": "Edric",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Edric"
+ },
+ "20": {
+  "class": "Ranger",
+  "name": "Thorgrim",
+  "primary": [
+   1,
+   3,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Thorgrim"
+ },
+ "21": {
+  "class": "Ranger",
+  "name": "Ivor",
+  "primary": [
+   1,
+   3,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Ivor"
+ },
+ "22": {
+  "class": "Ranger",
+  "name": "Clancy",
+  "primary": [
+   1,
+   3,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Clancy"
+ },
+ "23": {
+  "class": "Ranger",
+  "name": "Kyrre",
+  "primary": [
+   1,
+   3,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Kyrre"
+ },
+ "24": {
+  "class": "Druid",
+  "name": "Coronius",
+  "primary": [
+   0,
+   2,
+   1,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    20.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Coronius"
+ },
+ "25": {
+  "class": "Druid",
+  "name": "Uland",
+  "primary": [
+   0,
+   2,
+   1,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    20.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Uland"
+ },
+ "26": {
+  "class": "Druid",
+  "name": "Elleshar",
+  "primary": [
+   0,
+   2,
+   1,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    20.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Elleshar"
+ },
+ "27": {
+  "class": "Druid",
+  "name": "Gem",
+  "primary": [
+   0,
+   2,
+   1,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    20.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Gem"
+ },
+ "28": {
+  "class": "Druid",
+  "name": "Malcom",
+  "primary": [
+   0,
+   2,
+   1,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    20.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Malcom"
+ },
+ "29": {
+  "class": "Druid",
+  "name": "Melodia",
+  "primary": [
+   0,
+   2,
+   1,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    20.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Melodia"
+ },
+ "3": {
+  "class": "Knight",
+  "name": "Sylvia",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Sylvia"
+ },
+ "30": {
+  "class": "Druid",
+  "name": "Alagar",
+  "primary": [
+   0,
+   2,
+   1,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    20.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Alagar"
+ },
+ "31": {
+  "class": "Druid",
+  "name": "Aeris",
+  "primary": [
+   0,
+   2,
+   1,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    20.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Centaur",
+    "max": 24,
+    "min": 12,
+    "prob": "Always"
+   },
+   {
+    "creature": "Dwarf",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wood Elf",
+    "max": 6,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Rampart",
+  "wiki": "Aeris"
+ },
+ "32": {
+  "class": "Alchemist",
+  "name": "Piquedram",
+  "primary": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Piquedram"
+ },
+ "33": {
+  "class": "Alchemist",
+  "name": "Thane",
+  "primary": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Thane"
+ },
+ "34": {
+  "class": "Alchemist",
+  "name": "Josephine",
+  "primary": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 2,
+    "min": 2,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Josephine"
+ },
+ "35": {
+  "class": "Alchemist",
+  "name": "Neela",
+  "primary": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Neela"
+ },
+ "36": {
+  "class": "Alchemist",
+  "name": "Torosar",
+  "primary": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Torosar"
+ },
+ "37": {
+  "class": "Alchemist",
+  "name": "Fafner",
+  "primary": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Fafner"
+ },
+ "38": {
+  "class": "Alchemist",
+  "name": "Rissa",
+  "primary": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Rissa"
+ },
+ "39": {
+  "class": "Alchemist",
+  "name": "Iona",
+  "primary": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Iona"
+ },
+ "4": {
+  "class": "Knight",
+  "name": "LordHaart",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Lord_Haart"
+ },
+ "40": {
+  "class": "Wizard",
+  "name": "Astral",
+  "primary": [
+   0,
+   0,
+   2,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    20.0,
+    20.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Astral"
+ },
+ "41": {
+  "class": "Wizard",
+  "name": "Halon",
+  "primary": [
+   0,
+   0,
+   2,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    20.0,
+    20.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Halon"
+ },
+ "42": {
+  "class": "Wizard",
+  "name": "Serena",
+  "primary": [
+   0,
+   0,
+   2,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    20.0,
+    20.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Serena"
+ },
+ "43": {
+  "class": "Wizard",
+  "name": "Daremyth",
+  "primary": [
+   0,
+   0,
+   2,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    20.0,
+    20.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Daremyth"
+ },
+ "44": {
+  "class": "Wizard",
+  "name": "Theodorus",
+  "primary": [
+   0,
+   0,
+   2,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    20.0,
+    20.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Theodorus"
+ },
+ "45": {
+  "class": "Wizard",
+  "name": "Solmyr",
+  "primary": [
+   0,
+   0,
+   2,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    20.0,
+    20.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Solmyr"
+ },
+ "46": {
+  "class": "Wizard",
+  "name": "Cyra",
+  "primary": [
+   0,
+   0,
+   2,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    20.0,
+    20.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Cyra"
+ },
+ "47": {
+  "class": "Wizard",
+  "name": "Aine",
+  "primary": [
+   0,
+   0,
+   2,
+   3
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    20.0,
+    20.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    40.0,
+    40.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gremlin",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Stone Gargoyle",
+    "max": 5,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Stone Golem",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Tower",
+  "wiki": "Aine"
+ },
+ "48": {
+  "class": "Demoniac",
+  "name": "Fiona",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Fiona"
+ },
+ "49": {
+  "class": "Demoniac",
+  "name": "Rashka",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Rashka"
+ },
+ "5": {
+  "class": "Knight",
+  "name": "Sorsha",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Sorsha"
+ },
+ "50": {
+  "class": "Demoniac",
+  "name": "Marius",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Marius"
+ },
+ "51": {
+  "class": "Demoniac",
+  "name": "Ignatius",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Ignatius"
+ },
+ "52": {
+  "class": "Demoniac",
+  "name": "Octavia",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Octavia"
+ },
+ "53": {
+  "class": "Demoniac",
+  "name": "Calh",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Calh"
+ },
+ "54": {
+  "class": "Demoniac",
+  "name": "Pyre",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Pyre"
+ },
+ "55": {
+  "class": "Demoniac",
+  "name": "Nymus",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Nymus"
+ },
+ "56": {
+  "class": "Heretic",
+  "name": "Ayden",
+  "primary": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Ayden"
+ },
+ "57": {
+  "class": "Heretic",
+  "name": "Xyron",
+  "primary": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Xyron"
+ },
+ "58": {
+  "class": "Heretic",
+  "name": "Axsis",
+  "primary": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Axsis"
+ },
+ "59": {
+  "class": "Heretic",
+  "name": "Olema",
+  "primary": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Olema"
+ },
+ "6": {
+  "class": "Knight",
+  "name": "Christian",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Christian"
+ },
+ "60": {
+  "class": "Heretic",
+  "name": "Calid",
+  "primary": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Calid"
+ },
+ "61": {
+  "class": "Heretic",
+  "name": "Ash",
+  "primary": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Ash"
+ },
+ "62": {
+  "class": "Heretic",
+  "name": "Zydar",
+  "primary": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Zydar"
+ },
+ "63": {
+  "class": "Heretic",
+  "name": "Xarfax",
+  "primary": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    35.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Imp",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Gog",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Hell Hound",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Inferno",
+  "wiki": "Xarfax"
+ },
+ "64": {
+  "class": "Death Knight",
+  "name": "Straker",
+  "primary": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    25.0,
+    20.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Straker"
+ },
+ "65": {
+  "class": "Death Knight",
+  "name": "Vokial",
+  "primary": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    25.0,
+    20.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Vokial"
+ },
+ "66": {
+  "class": "Death Knight",
+  "name": "Moandor",
+  "primary": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    25.0,
+    20.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Moandor"
+ },
+ "67": {
+  "class": "Death Knight",
+  "name": "Charna",
+  "primary": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    25.0,
+    20.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Charna"
+ },
+ "68": {
+  "class": "Death Knight",
+  "name": "Tamika",
+  "primary": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    25.0,
+    20.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Tamika"
+ },
+ "69": {
+  "class": "Death Knight",
+  "name": "Isra",
+  "primary": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    25.0,
+    20.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Isra"
+ },
+ "7": {
+  "class": "Knight",
+  "name": "Tyris",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    45.0,
+    10.0,
+    10.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Tyris"
+ },
+ "70": {
+  "class": "Death Knight",
+  "name": "Clavius",
+  "primary": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    25.0,
+    20.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Clavius"
+ },
+ "71": {
+  "class": "Death Knight",
+  "name": "Galthran",
+  "primary": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    30.0,
+    25.0,
+    20.0,
+    25.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Galthran"
+ },
+ "72": {
+  "class": "Necromancer",
+  "name": "Septienna",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    30.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Septienna"
+ },
+ "73": {
+  "class": "Necromancer",
+  "name": "Aislinn",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    30.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Aislinn"
+ },
+ "74": {
+  "class": "Necromancer",
+  "name": "Sandro",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    30.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Sandro"
+ },
+ "75": {
+  "class": "Necromancer",
+  "name": "Nimbus",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    30.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Nimbus"
+ },
+ "76": {
+  "class": "Necromancer",
+  "name": "Thant",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    30.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Thant"
+ },
+ "77": {
+  "class": "Necromancer",
+  "name": "Xsi",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    30.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Xsi"
+ },
+ "78": {
+  "class": "Necromancer",
+  "name": "Vidomina",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    30.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Vidomina"
+ },
+ "79": {
+  "class": "Necromancer",
+  "name": "Nagash",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    25.0,
+    25.0,
+    25.0,
+    25.0
+   ],
+   "2-9": [
+    15.0,
+    15.0,
+    30.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Skeleton",
+    "max": 30,
+    "min": 20,
+    "prob": "Always"
+   },
+   {
+    "creature": "Walking Dead",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Wight",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Necropolis",
+  "wiki": "Nagash"
+ },
+ "8": {
+  "class": "Cleric",
+  "name": "Rion",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    20.0,
+    15.0,
+    30.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Rion"
+ },
+ "80": {
+  "class": "Overlord",
+  "name": "Lorelei",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Lorelei"
+ },
+ "81": {
+  "class": "Overlord",
+  "name": "Arlach",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Arlach"
+ },
+ "82": {
+  "class": "Overlord",
+  "name": "Dace",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Dace"
+ },
+ "83": {
+  "class": "Overlord",
+  "name": "Ajit",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Ajit"
+ },
+ "84": {
+  "class": "Overlord",
+  "name": "Damacon",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Damacon"
+ },
+ "85": {
+  "class": "Overlord",
+  "name": "Gunnar",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Gunnar"
+ },
+ "86": {
+  "class": "Overlord",
+  "name": "Synca",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 30,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 8,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Synca"
+ },
+ "87": {
+  "class": "Overlord",
+  "name": "Shakti",
+  "primary": [
+   2,
+   2,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    35.0,
+    35.0,
+    15.0,
+    15.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Shakti"
+ },
+ "88": {
+  "class": "Warlock",
+  "name": "Alamar",
+  "primary": [
+   0,
+   0,
+   3,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    50.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Alamar"
+ },
+ "89": {
+  "class": "Warlock",
+  "name": "Jaegar",
+  "primary": [
+   0,
+   0,
+   3,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    50.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Jaegar"
+ },
+ "9": {
+  "class": "Cleric",
+  "name": "Adela",
+  "primary": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    20.0,
+    15.0,
+    30.0,
+    35.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Pikeman",
+    "max": 20,
+    "min": 10,
+    "prob": "Always"
+   },
+   {
+    "creature": "Archer",
+    "max": 7,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Griffin",
+    "max": 3,
+    "min": 2,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Castle",
+  "wiki": "Adela"
+ },
+ "90": {
+  "class": "Warlock",
+  "name": "Malekith",
+  "primary": [
+   0,
+   0,
+   3,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    50.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Malekith"
+ },
+ "91": {
+  "class": "Warlock",
+  "name": "Jeddite",
+  "primary": [
+   0,
+   0,
+   3,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    50.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Jeddite"
+ },
+ "92": {
+  "class": "Warlock",
+  "name": "Geon",
+  "primary": [
+   0,
+   0,
+   3,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    50.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Geon"
+ },
+ "93": {
+  "class": "Warlock",
+  "name": "Deemer",
+  "primary": [
+   0,
+   0,
+   3,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    50.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Deemer"
+ },
+ "94": {
+  "class": "Warlock",
+  "name": "Sephinroth",
+  "primary": [
+   0,
+   0,
+   3,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    50.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Sephinroth"
+ },
+ "95": {
+  "class": "Warlock",
+  "name": "Darkstorm",
+  "primary": [
+   0,
+   0,
+   3,
+   2
+  ],
+  "primary_probs": {
+   "10+": [
+    20.0,
+    20.0,
+    30.0,
+    30.0
+   ],
+   "2-9": [
+    10.0,
+    10.0,
+    50.0,
+    30.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Troglodyte",
+    "max": 40,
+    "min": 30,
+    "prob": "Always"
+   },
+   {
+    "creature": "Harpy",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Beholder",
+    "max": 4,
+    "min": 3,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Dungeon",
+  "wiki": "Darkstorn"
+ },
+ "96": {
+  "class": "Barbarian",
+  "name": "Yog",
+  "primary": [
+   4,
+   0,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    55.0,
+    35.0,
+    5.0,
+    5.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Yog"
+ },
+ "97": {
+  "class": "Barbarian",
+  "name": "Gurnisson",
+  "primary": [
+   4,
+   0,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    55.0,
+    35.0,
+    5.0,
+    5.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Gurnisson"
+ },
+ "98": {
+  "class": "Barbarian",
+  "name": "Jabarkas",
+  "primary": [
+   4,
+   0,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    55.0,
+    35.0,
+    5.0,
+    5.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Jabarkas"
+ },
+ "99": {
+  "class": "Barbarian",
+  "name": "Shiva",
+  "primary": [
+   4,
+   0,
+   1,
+   1
+  ],
+  "primary_probs": {
+   "10+": [
+    30.0,
+    30.0,
+    20.0,
+    20.0
+   ],
+   "2-9": [
+    55.0,
+    35.0,
+    5.0,
+    5.0
+   ]
+  },
+  "starting_troops": [
+   {
+    "creature": "Goblin",
+    "max": 25,
+    "min": 15,
+    "prob": "Always"
+   },
+   {
+    "creature": "Wolf Rider",
+    "max": 7,
+    "min": 5,
+    "prob": "3/4"
+   },
+   {
+    "creature": "Orc",
+    "max": 6,
+    "min": 4,
+    "prob": "1/4"
+   }
+  ],
+  "town": "Stronghold",
+  "wiki": "Shiva"
+ }
+}
