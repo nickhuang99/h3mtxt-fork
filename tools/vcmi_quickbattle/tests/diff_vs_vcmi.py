@@ -20,7 +20,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.dirname(HERE)
-ROOT = os.path.dirname(TOOLS)
+ROOT = os.path.dirname(os.path.dirname(TOOLS))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
