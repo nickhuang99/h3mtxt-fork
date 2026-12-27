@@ -1,0 +1,15 @@
+== gtest non-Nullkiller2 ==
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] Modes/ModificatorSchedulerTest.IndependentJobFinishesBeforeRethrow/SingleThread
+
+  YOU HAVE 3 DISABLED TESTS
+
+== gtest Nullkiller2 ==
+[----------] Global test environment tear-down
+Ending global test tear-down.
+[==========] 147 tests from 31 test suites ran. (2534 ms total)
+[  PASSED  ] 147 tests.
+== vcmiserver --dummy-run ==
+[0m[1;32m	Handlers post-load finalization
+[0m[1;32m	All game content loaded
+[0mRC=0

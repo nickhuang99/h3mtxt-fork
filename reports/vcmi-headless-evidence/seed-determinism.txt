@@ -1,0 +1,28 @@
+== seed determinism ==
+/tmp/vcmi180-seed/tv-1.out:42:[0m[1;32mUsing random seed: 2043135227
+/tmp/vcmi180-seed/tv-2.out:42:[0m[1;32mUsing random seed: 2043135227
+-- last day and turn count (seed 424242 set in settings.json server.seed)
+52631:[0m[1;32mPlayer 0 (red) starting turn, day 2422
+4843
+51803:[0m[1;32mPlayer 0 (red) starting turn, day 2383
+4765
+8,10c8,10
+< [0m[1;32m	Initialization: 219 ms
+< [0m[1;32m	Data loading: 22 ms
+< [0m[1;32m	Mod filesystems: 2 ms
+---
+> [0m[1;32m	Initialization: 607 ms
+> [0m[1;32m	Data loading: 57 ms
+> [0m[1;32m	Mod filesystems: 9 ms
+32,33c32,33
+< [0m[1;32mInitializing VCMI_Lib: 172 ms
+< [0m[1;32mInitialization of VCMI (together): 421 ms
+---
+> [0m[1;32mInitializing VCMI_Lib: 289 ms
+> [0m[1;32mInitialization of VCMI (together): 979 ms
+37c37
+< [0m[1;32mConnection with client 1 established. UUID: 80ac3f68-f450-4de8-b42b-47288b7483a6
+---
+> [0m[1;32mConnection with client 1 established. UUID: fa396480-d720-441a-8831-5a610172668c
+65c65
+< [0m[1;32mPERFORMANCE: NK2 updateState took 0 ms

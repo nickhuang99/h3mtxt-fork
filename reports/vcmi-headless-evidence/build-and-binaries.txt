@@ -1,0 +1,27 @@
+== git ==
+319be551f5c51e131728c87e13c53e76b638150d
+1.8.0
+== cmake flags ==
+CMAKE_BUILD_TYPE:STRING=Release
+ENABLE_BATTLE_AI:BOOL=ON
+ENABLE_CLIENT:BOOL=ON
+ENABLE_EDITOR:BOOL=OFF
+ENABLE_LAUNCHER:BOOL=OFF
+ENABLE_LOBBY:BOOL=OFF
+ENABLE_MMAI:BOOL=OFF
+ENABLE_NULLKILLER2_AI:BOOL=ON
+ENABLE_PCH:BOOL=ON
+ENABLE_SERVER:BOOL=ON
+ENABLE_STUPID_AI:BOOL=ON
+ENABLE_TEST:BOOL=OFF
+ENABLE_VIDEO:BOOL=OFF
+== binaries ==
+-rwxrwxr-x 1 nick nick 20467992 Dec 27 10:20 build-test/bin/libvcmi.so
+-rwxrwxr-x 1 nick nick 14295272 Dec 27 10:21 build-test/bin/vcmiclient
+-rwxrwxr-x 1 nick nick  2324240 Dec 27 10:21 build-test/bin/vcmiserver
+-rwxrwxr-x 1 nick nick 38606928 Dec 27 10:17 build-test/bin/vcmitest
+== version ==
+Starting... 
+1.8.0.319be55
+== disks ==
+3.4G	.
