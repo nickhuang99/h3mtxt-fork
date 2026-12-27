@@ -21,6 +21,11 @@ battle）的确定性估算；再读 h3mtxt 导出的地图 JSON，给出每个�
 | `demo/*.day1.json` | 4 张地图的 `day1sim.py` 完整输出（见 `demo/summary.json` 摘要） |
 | `tests/test_battlesim.py` | 手算样例 + 规则单元测试 |
 | `tests/test_day1sim.py` | 合成小图 + demo 文件存在性测试 |
+| `aisim.py` | **AI 玩家层**：读 h3mtxt JSON，按玩家（人类/AI）做 N 天粗粒度推进（多英雄、builder/explorer/fighter 三角色、难度雇佣上限），战斗走 `quick_battle`，出每日实力/事件与 `dead_end` / `likely_human_loss` / `balanced_unknown` 判定 |
+| `scan_xl.py` | 批量跑 h3m（自动解 gzip 的 RoE 图）→ aisim → 判定 TSV（列见 `reports/2026-12-27-balance-scan.tsv`） |
+| `compare_feedback.py` | 判定 TSV vs 玩家反馈 CSV 的对比（agree/disagree/missing） |
+| `feedback/` | `README.md`（对比机制与调参流程）、`feedback.csv`（待填）、`feedback-template.csv`、`TODO-feedback.md` |
+| `tests/test_aisim.py` | aisim / compare_feedback 单元测试 |
 
 ## 运行
 
@@ -143,6 +148,99 @@ r = battlesim.quick_battle(
 **实力（army strength）**：按维基 `Army_strength` 页：
 `sum(AI Value) × sqrt((Attack×0.05+1) × (Defense×0.05+1))`（AI Value 取维基
 兵种页的 AI Value 字段）。
+
+## aisim 口径（AI 玩家层，粗粒度）
+
+**三角色**（`aisim.ROLE_CFG`，`--describe-roles` 可打印）：
+
+| 角色 | explore_radius | fight_ratio | hire_heroes | max_targets_per_day | 说明 |
+|---|---|---|---|---|---|
+| `builder` | 8 | 0.70 | 0.55 | 3 | 守城/少探索，只在实力明显够时打 |
+| `explorer` | 12 | 0.85 | 0.90 | 4 | 探索半径最大、更常雇新英雄 |
+| `fighter` | 10 | 1.15 | 0.70 | 4 | 更愿意打（fight_ratio>1 接受更高风险） |
+
+角色来源：地图 `players.<color>.behavior`（h3mtxt `PlayerBehavior.h`：
+0 Random / 1 Warrior=fighter / 2 Builder=builder / 3 Explorer=explorer）；
+`behavior=0` 或零值走确定性哈希（颜色+seed）分到三角色之一。
+人类玩家（`can_be_human=1`）不分配角色，行为参数按 explorer 档。
+
+**难度**（`basic_info.difficulty` 0..4，维基 Difficulty level 页 +
+1999 官方攻略；表在 `aisim.DIFFICULTY`）：
+
+| difficulty | 名称 | max_ai_heroes（单 AI 上限） | world_hero_cap（全图上限） | human 起始金 | AI 起始金 |
+|---|---|---|---|---|---|
+| 0 | Easy | 无单 AI 上限（0=未列） | 8 | 30000 | 5000 |
+| 1 | Normal | 3 | 12 | 20000 | 7500 |
+| 2 | Hard | 4 | 15 | 15000 | 10000 |
+| 3 | Expert | 5 | 18 | 10000 | 10000 |
+| 4 | Impossible | 6 | 21 | 0 | 10000 |
+
+（维基 2024 版 Easy 全图上限是 9、1999 攻略是 8；其它档两表略有差异，
+`aisim.DIFFICULTY_NOTES` 原文照录两套数字；默认用上表。）
+
+**N 天推进（`--days N`，默认 28）**：
+- 每天每玩家：发日收入（基础 1000 金 + 已占金矿 1000/座；AI 按难度乘
+  `AI_GOLD_BONUS`：Easy −25%，Expert +25%，Impossible +50%，其余 0）；
+  AI 按角色 `hire_heroes` 概率、`max_ai_heroes` 与 `world_hero_cap` 限制
+  花钱雇新英雄（500 金 + 10 木，从第 2 天起，每天至多 1 个）；
+- 每个英雄在 `explore_radius`（曼哈顿格距）内找对象（按距离+索引排序）：
+  资源/箱/矿直接拿（金矿 +500 金与后续日收入）、怪物按
+  `army_strength × fight_ratio` 门槛决定打不打（打则 `battlesim.quick_battle`，
+  赢则用残兵继续、经验 + ai_value/10、+100 金；输则英雄阵亡）；
+  守卫宝物（guardians）同理；
+- 每英雄每天至多 `max_targets_per_day` 个动作；英雄位置取最后动作对象坐标；
+- 输出每玩家 `daily[]`（day/gold/wood/heroes/hired/strength/actions/events）、
+  `battle_log[]`（day/hero/enemy/result/rounds/aliveA/aliveB）、
+  `first_battle_day` / `first_win_day` / `peak_strength` / `final_strength` /
+  `verdict`。
+
+**判定口径**（`aisim._verdicts`）：
+- `dead_end`：该玩家有过战斗且最后所有英雄都已无兵/阵亡（扩张被堵死）；
+- `likely_human_loss`：**人类玩家**最终实力 < 最强 AI 玩家最终实力的 50%；
+- `balanced_unknown`：其余；
+- 地图级判定优先级 `dead_end` > `likely_human_loss` > `balanced_unknown`。
+  实力用维基 `Army_strength` 公式（同 day1sim）。
+
+**aisim 专属局限**（与 day1sim 的局限叠加）：
+1. **不是真实 AI**：不建城、不买兵/升级、不招宝物/魔法、不换兵、不组队/
+   结盟、不围城/攻城；占地只拿资源与打怪物，**不占敌人的城**；
+2. **移动是曼哈顿半径近似**，不是逐日寻路：`explore_radius` 内按距离排序
+   选目标，不检查阻挡/过河，也不累计每日移动点；
+3. **数值故意粗**：日收入固定 1000+矿；箱 500 金；资源随机数量取 250
+   （金 500）；雇英雄 500 金+10 木；不含兵种周产、城建筑、英雄升级/技能
+   加点、宝物加成；
+4. **地图里作者脚本化的大英雄会放大结果**：例如某些 XL 图有 9999×7
+   兵或 500 万经验的脚本英雄，按其账面部队算 `final_strength` 会让 AI
+   一侧极大（demo 首张图 green 的 1.2 亿即来自此），这类图的
+   `likely_human_loss` 判定只反映「账面实力差」，不代表真实试玩难度；
+5. **难度表的来源是维基/官方攻略文字**（非游戏二进制），Easy 的
+   per-AI 上限两套资料不一致，详见 `aisim.DIFFICULTY_NOTES`；
+6. **RoE 图（gzip 压缩的 0x0E 格式）**需要先 `gzip -dc` 再喂 h3mtxt
+   （`scan_xl.py` 自动处理：检测 `1f 8b` 解到临时 `.h3m` 再调 h3mtxt）；
+7. 不读战争迷雾/视野；不模拟时间事件除 day-0 资源事件（只加金）。
+
+**批量扫描**（`scan_xl.py`）输出 TSV 列：
+`out map size levels difficulty difficulty_name days human_colors ai_colors
+verdict strongest_ai_final strongest_final human_best_final
+human_battle_losses players_summary`；同目录另出 `<tsv>.errors.json`
+（h3mtxt 失败逐图记录，不静默丢）。
+
+**feedback 对比**：`feedback/README.md` 讲流程，`compare_feedback.py` 做
+TSV × 玩家反馈 CSV 对比（agree/disagree/missing/skipped）。
+
+**批量扫描实跑（2026-12-27，60 张 XL 改图，14 天）**：`reports/2026-12-27-balance-scan.tsv`
+（60 行数据 + 1 行表头，行数可复算 `wc -l`）+ `reports/2026-12-27-balance-scan.tsv.errors.json`
+（`scanned=60, ok=60, errors=[]`）。判定分布：`likely_human_loss` 42、`balanced_unknown` 17、
+`dead_end` 1；难度分布：Impossible 35、Expert 16、Hard 7、Normal 2。复现命令：
+
+```bash
+python3 tools/battlesim/scan_xl.py \
+    --dir /home/nick/diabloforum/maps/2026-12-27 \
+    --out reports/2026-12-27-balance-scan.tsv --limit 60 --days 14
+```
+
+（h3mtxt 路径自动探测：`$H3MTXT` → 仓库 `bin/` → `/usr/local/bin/h3mtxt` →
+`/home/nick/workspace/*/verify/h3mtxt`；也可 `--h3mtxt` 显式指定。）
 
 ## 口径与局限（必读）
 
