@@ -20,7 +20,7 @@ object files).
 ```bash
 SRC=/tmp/vcmi_qb/vcmi-1.7.5-src
 B=/tmp/vcmi_qb/build
-QB=/home/nick/workspace/01a2b7eb-d817-7de6-ba0c-6d0e1810dbbf/tools/vcmi_quickbattle/patches/vcmi-1.7.5-quickbattle.cpp
+QB=$PWD/tools/vcmi_quickbattle/patches/vcmi-1.7.5-quickbattle.cpp   # run from the h3mtxt-fork repo root
 INCS="-I$SRC/server -I$SRC/lib -I$SRC -I$SRC/include -I$SRC/AI -I$SRC/client -I$SRC/AI/BattleAI"
 DEFS='-DBOOST_ALL_NO_LIB -DBOOST_ATOMIC_DYN_LINK -DBOOST_CHRONO_DYN_LINK -DBOOST_DATE_TIME_DYN_LINK -DBOOST_FILESYSTEM_DYN_LINK -DBOOST_LOCALE_DYN_LINK -DBOOST_PROGRAM_OPTIONS_DYN_LINK -DBOOST_SYSTEM_DYN_LINK -DBOOST_THREAD_DYN_LINK -DENABLE_BATTLE_AI -DENABLE_NULLKILLER2_AI -DENABLE_NULLKILLER_AI -DENABLE_STUPID_AI'
 /usr/bin/c++ -std=gnu++20 -O1 -DNDEBUG -w $DEFS $INCS \
