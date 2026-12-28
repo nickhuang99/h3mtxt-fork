@@ -1,0 +1,344 @@
+faction	building	kind	level	is_upgrade	wiki_name	creature	per_week	wood	ore	mercury	sulfur	crystal	gems	gold	produce_gold	produce_wood	produce_ore	produce_mercury	produce_sulfur	produce_crystal	produce_gems	requires	wiki_page
+castle	blacksmith	common			blacksmith			5	0	0	0	0	0	1000									Blacksmith
+castle	capitol	common			capitol			0	0	0	0	0	0	10000	4000							castle,cityHall	Village_Hall
+castle	castle	common			castle			10	10	0	0	0	0	5000								citadel	Fort
+castle	citadel	common			citadel			0	5	0	0	0	0	2500								fort	Fort
+castle	cityHall	common			cityHall			0	0	0	0	0	0	5000	2000							blacksmith,mageGuild1,marketplace,townHall	Village_Hall
+castle	dwellingLvl1	dwelling	1	False	Guardhouse	pikeman	14	0	10	0	0	0	0	500								fort	Castle_creature_dwellings
+castle	dwellingLvl2	dwelling	2	False	Archers' Tower	archer	9	5	5	0	0	0	0	1000								dwellingLvl1	Castle_creature_dwellings
+castle	dwellingLvl3	dwelling	3	False	Griffin Tower	griffin	7	0	5	0	0	0	0	1000								dwellingLvl4	Castle_creature_dwellings
+castle	dwellingLvl4	dwelling	4	False	Barracks	swordsman	4	0	5	0	0	0	0	2000								blacksmith,dwellingLvl1	Castle_creature_dwellings
+castle	dwellingLvl5	dwelling	5	False	Monastery	monk	3	5	5	2	2	2	2	3000								dwellingLvl4,mageGuild1	Castle_creature_dwellings
+castle	dwellingLvl6	dwelling	6	False	Training Grounds	cavalier	2	20	0	0	0	0	0	5000								special2	Castle_creature_dwellings
+castle	dwellingLvl7	dwelling	7	False	Portal of Glory	angel	1	0	0	10	10	10	10	20000								dwellingLvl5	Castle_creature_dwellings
+castle	dwellingUpLvl1	dwelling	1	True	Upg. Guardhouse	halberdier	14	0	5	0	0	0	0	1000								dwellingLvl1	Castle_creature_dwellings
+castle	dwellingUpLvl2	dwelling	2	True	Upg. Archers' Tower	marksman	9	5	5	0	0	0	0	1000								dwellingLvl2	Castle_creature_dwellings
+castle	dwellingUpLvl3	dwelling	3	True	Upg. Griffin Tower	royalGriffin	7	0	5	0	0	0	0	1000								dwellingLvl3	Castle_creature_dwellings
+castle	dwellingUpLvl4	dwelling	4	True	Upg. Barracks	crusader	4	0	5	0	0	5	0	2000								dwellingLvl4	Castle_creature_dwellings
+castle	dwellingUpLvl5	dwelling	5	True	Upg. Monastery	zealot	3	2	2	2	2	2	2	1000								dwellingLvl5	Castle_creature_dwellings
+castle	dwellingUpLvl6	dwelling	6	True	Upg. Training Grounds	champion	2	10	0	0	0	0	0	3000								dwellingLvl6	Castle_creature_dwellings
+castle	dwellingUpLvl7	dwelling	7	True	Upg. Portal of Glory	archangel	1	0	0	10	10	10	10	20000								dwellingLvl7	Castle_creature_dwellings
+castle	fort	common			fort			20	20	0	0	0	0	5000									Fort
+castle	grail	special			grail			0	0	0	0	0	0	0	5000								
+castle	horde1	special			horde1			0	0	0	0	0	0	0								dwellingLvl3	
+castle	horde1Upgr	special			horde1Upgr			0	0	0	0	0	0	0								dwellingUpLvl3,horde1	
+castle	mageGuild1	common			mageGuild1			5	5	0	0	0	0	2000									Mage_Guild
+castle	mageGuild2	common			mageGuild2			5	5	4	4	4	4	1000								mageGuild1	Mage_Guild
+castle	mageGuild3	common			mageGuild3			5	5	6	6	6	6	1000								mageGuild2	Mage_Guild
+castle	mageGuild4	common			mageGuild4			5	5	8	8	8	8	1000								mageGuild3	Mage_Guild
+castle	marketplace	common			marketplace			5	0	0	0	0	0	500									Marketplace
+castle	resourceSilo	common			resourceSilo			0	5	0	0	0	0	5000		1	1					marketplace	Resource_Silo
+castle	ship	special			ship			0	0	0	0	0	0	0								shipyard	
+castle	shipyard	special			shipyard			0	0	0	0	0	0	0									
+castle	special1	special			special1			0	0	0	0	0	0	0								shipyard	
+castle	special2	special			Stables			10	0	0	0	0	0	2000								dwellingLvl4	Stables
+castle	special3	special			special3			0	0	0	0	0	0	0								tavern	
+castle	tavern	common			tavern			5	0	0	0	0	0	500									Tavern
+castle	townHall	common			townHall			0	0	0	0	0	0	2500	1000							tavern,villageHall	Village_Hall
+castle	villageHall	common			villageHall			0	0	0	0	0	0	0	500								Village_Hall
+rampart	blacksmith	common			blacksmith			5	0	0	0	0	0	1000									Blacksmith
+rampart	capitol	common			capitol			0	0	0	0	0	0	10000	4000							castle,cityHall	Village_Hall
+rampart	castle	common			castle			10	10	0	0	0	0	5000								citadel	Fort
+rampart	citadel	common			citadel			0	5	0	0	0	0	2500								fort	Fort
+rampart	cityHall	common			cityHall			0	0	0	0	0	0	5000	2000							blacksmith,mageGuild1,marketplace,townHall	Village_Hall
+rampart	dwellingLvl1	dwelling	1	False	Centaur Stables	centaur	14	5	0	0	0	0	0	500								fort	Rampart_creature_dwellings
+rampart	dwellingLvl2	dwelling	2	False	Dwarf Cottage	dwarf	8	5	0	0	0	0	0	1000								dwellingLvl1	Rampart_creature_dwellings
+rampart	dwellingLvl3	dwelling	3	False	Homestead	woodElf	7	10	0	0	0	0	0	1500								dwellingLvl1	Rampart_creature_dwellings
+rampart	dwellingLvl4	dwelling	4	False	Enchanted Spring	pegasus	5	0	0	0	0	10	0	2000								dwellingLvl3	Rampart_creature_dwellings
+rampart	dwellingLvl5	dwelling	5	False	Dendroid Arches	dendroidGuard	3	0	0	0	0	0	0	2500								dwellingLvl3	Rampart_creature_dwellings
+rampart	dwellingLvl6	dwelling	6	False	Unicorn Glade	unicorn	2	5	5	0	0	0	10	4000								dwellingLvl4,dwellingLvl5	Rampart_creature_dwellings
+rampart	dwellingLvl7	dwelling	7	False	Dragon Cliffs	greenDragon	1	0	30	0	0	20	0	10000								dwellingLvl6,mageGuild2	Rampart_creature_dwellings
+rampart	dwellingUpLvl1	dwelling	1	True	Upg. Centaur Stables	centaurCaptain	14	5	0	0	0	0	0	1000								dwellingLvl1	Rampart_creature_dwellings
+rampart	dwellingUpLvl2	dwelling	2	True	Upg. Dwarf Cottage	battleDwarf	8	5	0	0	0	0	0	1000								dwellingLvl2	Rampart_creature_dwellings
+rampart	dwellingUpLvl3	dwelling	3	True	Upg. Homestead	grandElf	7	10	0	0	0	0	0	1500								dwellingLvl3	Rampart_creature_dwellings
+rampart	dwellingUpLvl4	dwelling	4	True	Upg. Enchanted Spring	silverPegasus	5	0	0	0	0	5	0	2000								dwellingLvl4	Rampart_creature_dwellings
+rampart	dwellingUpLvl5	dwelling	5	True	Upg. Dendroid Arches	dendroidSoldier	3	0	0	0	0	0	0	1500								dwellingLvl5	Rampart_creature_dwellings
+rampart	dwellingUpLvl6	dwelling	6	True	Upg. Unicorn Glade	warUnicorn	2	0	0	0	0	0	5	3000								dwellingLvl6	Rampart_creature_dwellings
+rampart	dwellingUpLvl7	dwelling	7	True	Upg. Dragon Cliffs	goldDragon	1	0	30	0	0	20	0	20000								dwellingLvl7,mageGuild3	Rampart_creature_dwellings
+rampart	extraCapitol	special			extraCapitol			0	0	0	0	0	0	0								capitol	
+rampart	extraCityHall	special			extraCityHall			0	0	0	0	0	0	0								cityHall	
+rampart	extraTownHall	special			extraTownHall			0	0	0	0	0	0	0								townHall	
+rampart	fort	common			fort			20	20	0	0	0	0	5000									Fort
+rampart	grail	special			grail			0	0	0	0	0	0	0	5000								
+rampart	horde1	special			horde1			0	0	0	0	0	0	0								dwellingLvl2	
+rampart	horde1Upgr	special			horde1Upgr			0	0	0	0	0	0	0								dwellingUpLvl2,horde1	
+rampart	horde2	special			horde2			0	0	0	0	0	0	0								dwellingLvl5	
+rampart	horde2Upgr	special			horde2Upgr			0	0	0	0	0	0	0								dwellingUpLvl5,horde2	
+rampart	mageGuild1	common			mageGuild1			5	5	0	0	0	0	2000									Mage_Guild
+rampart	mageGuild2	common			mageGuild2			5	5	4	4	4	4	1000								mageGuild1	Mage_Guild
+rampart	mageGuild3	common			mageGuild3			5	5	6	6	6	6	1000								mageGuild2	Mage_Guild
+rampart	mageGuild4	common			mageGuild4			5	5	8	8	8	8	1000								mageGuild3	Mage_Guild
+rampart	mageGuild5	common			mageGuild5			5	5	10	10	10	10	1000								mageGuild4	Mage_Guild
+rampart	marketplace	common			marketplace			5	0	0	0	0	0	500									Marketplace
+rampart	resourceSilo	common			resourceSilo			0	5	0	0	0	0	5000						1		marketplace	Resource_Silo
+rampart	special1	special			special1			0	0	0	0	0	0	0									
+rampart	special2	special			special2			0	0	0	0	0	0	0								special1	
+rampart	special3	special			special3			0	0	0	0	0	0	0								horde1	
+rampart	tavern	common			tavern			5	0	0	0	0	0	500									Tavern
+rampart	townHall	common			townHall			0	0	0	0	0	0	2500	1000							tavern,villageHall	Village_Hall
+rampart	villageHall	common			villageHall			0	0	0	0	0	0	0	500								Village_Hall
+tower	blacksmith	common			blacksmith			5	0	0	0	0	0	1000									Blacksmith
+tower	capitol	common			capitol			0	0	0	0	0	0	10000	4000							castle,cityHall	Village_Hall
+tower	castle	common			castle			10	10	0	0	0	0	5000								citadel	Fort
+tower	citadel	common			citadel			0	5	0	0	0	0	2500								fort	Fort
+tower	cityHall	common			cityHall			0	0	0	0	0	0	5000	2000							blacksmith,mageGuild1,marketplace,townHall	Village_Hall
+tower	dwellingLvl1	dwelling	1	False	Workshop	gremlin	16	5	5	0	0	0	0	300								fort	Tower_creature_dwellings
+tower	dwellingLvl2	dwelling	2	False	Parapet	stoneGargoyle	9	0	10	0	0	0	0	1000								dwellingLvl1	Tower_creature_dwellings
+tower	dwellingLvl3	dwelling	3	False	Golem Factory	ironGolem	6	5	5	0	0	0	0	2000								dwellingLvl1	Tower_creature_dwellings
+tower	dwellingLvl4	dwelling	4	False	Mage Tower	mage	4	5	5	5	5	5	5	2500								dwellingLvl2,dwellingLvl3,mageGuild1	Tower_creature_dwellings
+tower	dwellingLvl5	dwelling	5	False	Altar of Wishes	genie	3	5	5	0	0	6	6	3000								dwellingLvl4	Tower_creature_dwellings
+tower	dwellingLvl6	dwelling	6	False	Golden Pavilion	naga	2	5	5	2	2	2	2	4000								dwellingLvl4	Tower_creature_dwellings
+tower	dwellingLvl7	dwelling	7	False	Cloud Temple	giant	1	10	10	0	0	0	10	5000								dwellingLvl5,dwellingLvl6	Tower_creature_dwellings
+tower	dwellingUpLvl1	dwelling	1	True	Upg. Workshop	masterGremlin	16	0	0	0	0	0	0	1000								dwellingLvl1	Tower_creature_dwellings
+tower	dwellingUpLvl2	dwelling	2	True	Upg. Parapet	obsidianGargoyle	9	0	5	0	0	0	0	1500								dwellingLvl2	Tower_creature_dwellings
+tower	dwellingUpLvl3	dwelling	3	True	Upg. Golem Factory	stoneGolem	6	5	5	5	0	0	0	2000								dwellingLvl3	Tower_creature_dwellings
+tower	dwellingUpLvl4	dwelling	4	True	Upg. Mage Tower	archMage	4	5	0	0	0	0	0	2000								dwellingLvl4,special3	Tower_creature_dwellings
+tower	dwellingUpLvl5	dwelling	5	True	Upg. Altar of Wishes	masterGenie	3	5	0	0	0	0	0	2000								dwellingLvl5	Tower_creature_dwellings
+tower	dwellingUpLvl6	dwelling	6	True	Upg. Golden Pavilion	nagaQueen	2	0	0	3	3	3	3	3000								dwellingLvl6	Tower_creature_dwellings
+tower	dwellingUpLvl7	dwelling	7	True	Upg. Cloud Temple	titan	1	5	5	0	0	0	30	25000								dwellingLvl7	Tower_creature_dwellings
+tower	fort	common			fort			20	20	0	0	0	0	5000									Fort
+tower	grail	special			grail			0	0	0	0	0	0	0	5000								
+tower	horde1	special			horde1			0	0	0	0	0	0	0								dwellingLvl2	
+tower	horde1Upgr	special			horde1Upgr			0	0	0	0	0	0	0								dwellingUpLvl2,horde1	
+tower	mageGuild1	common			mageGuild1			5	5	0	0	0	0	2000									Mage_Guild
+tower	mageGuild2	common			mageGuild2			5	5	4	4	4	4	1000								mageGuild1	Mage_Guild
+tower	mageGuild3	common			mageGuild3			5	5	6	6	6	6	1000								mageGuild2	Mage_Guild
+tower	mageGuild4	common			mageGuild4			5	5	8	8	8	8	1000								mageGuild3	Mage_Guild
+tower	mageGuild5	common			mageGuild5			5	5	10	10	10	10	1000								mageGuild4	Mage_Guild
+tower	marketplace	common			marketplace			5	0	0	0	0	0	500									Marketplace
+tower	resourceSilo	common			resourceSilo			0	5	0	0	0	0	5000							1	marketplace	Resource_Silo
+tower	special1	special			special1			0	0	0	0	0	0	0								marketplace	
+tower	special2	special			special2			0	0	0	0	0	0	0								fort	
+tower	special3	special			Library			5	5	5	5	5	5	1500								mageGuild1	Library
+tower	special4	special			special4			0	0	0	0	0	0	0								mageGuild1	
+tower	tavern	common			tavern			5	0	0	0	0	0	500									Tavern
+tower	townHall	common			townHall			0	0	0	0	0	0	2500	1000							tavern,villageHall	Village_Hall
+tower	villageHall	common			villageHall			0	0	0	0	0	0	0	500								Village_Hall
+inferno	blacksmith	common			blacksmith			5	0	0	0	0	0	1000									Blacksmith
+inferno	capitol	common			capitol			0	0	0	0	0	0	10000	4000							castle,cityHall	Village_Hall
+inferno	castle	common			castle			10	10	0	0	0	0	5000								citadel	Fort
+inferno	citadel	common			citadel			0	5	0	0	0	0	2500								fort	Fort
+inferno	cityHall	common			cityHall			0	0	0	0	0	0	5000	2000							blacksmith,mageGuild1,marketplace,townHall	Village_Hall
+inferno	dwellingLvl1	dwelling	1	False	Imp Crucible	imp	15	5	5	0	0	0	0	300								fort	Inferno_creature_dwellings
+inferno	dwellingLvl2	dwelling	2	False	Hall of Sins	gog	8	0	5	0	0	0	0	1000								dwellingLvl1	Inferno_creature_dwellings
+inferno	dwellingLvl3	dwelling	3	False	Kennels	hellHound	5	10	0	0	0	0	0	1500								dwellingLvl1	Inferno_creature_dwellings
+inferno	dwellingLvl4	dwelling	4	False	Demon Gate	demon	4	5	5	0	0	0	0	2000								dwellingLvl2	Inferno_creature_dwellings
+inferno	dwellingLvl5	dwelling	5	False	Hell Hole	pitFiend	3	0	0	0	0	0	0	3000								dwellingLvl4	Inferno_creature_dwellings
+inferno	dwellingLvl6	dwelling	6	False	Fire Lake	efreet	2	0	10	3	3	0	3	4000								dwellingLvl4,mageGuild1	Inferno_creature_dwellings
+inferno	dwellingLvl7	dwelling	7	False	Forsaken Palace	devil	1	10	10	20	0	0	0	15000								dwellingLvl5,dwellingLvl6	Inferno_creature_dwellings
+inferno	dwellingUpLvl1	dwelling	1	True	Upg. Imp Crucible	familiar	15	0	0	0	0	0	0	1000								dwellingLvl1	Inferno_creature_dwellings
+inferno	dwellingUpLvl2	dwelling	2	True	Upg. Hall of Sins	magog	8	0	0	5	0	0	0	1000								dwellingLvl2	Inferno_creature_dwellings
+inferno	dwellingUpLvl3	dwelling	3	True	Upg. Kennels	cerberus	5	0	0	0	5	0	0	1500								dwellingLvl3	Inferno_creature_dwellings
+inferno	dwellingUpLvl4	dwelling	4	True	Upg. Demon Gate	hornedDemon	4	5	5	0	0	0	0	2000								dwellingLvl4	Inferno_creature_dwellings
+inferno	dwellingUpLvl5	dwelling	5	True	Upg. Hell Hole	pitLord	3	0	0	5	5	0	0	3000								dwellingLvl5,mageGuild2	Inferno_creature_dwellings
+inferno	dwellingUpLvl6	dwelling	6	True	Upg. Fire Lake	efreetSultan	2	0	5	5	5	0	5	3000								dwellingLvl6	Inferno_creature_dwellings
+inferno	dwellingUpLvl7	dwelling	7	True	Upg. Forsaken Palace	archDevil	1	5	5	20	0	0	0	20000								dwellingLvl7	Inferno_creature_dwellings
+inferno	fort	common			fort			20	20	0	0	0	0	5000									Fort
+inferno	grail	special			grail			0	0	0	0	0	0	0	5000								
+inferno	horde1	special			horde1			0	0	0	0	0	0	0								dwellingLvl1	
+inferno	horde1Upgr	special			horde1Upgr			0	0	0	0	0	0	0								dwellingUpLvl1,horde1	
+inferno	horde2	special			horde2			0	0	0	0	0	0	0								dwellingLvl3	
+inferno	horde2Upgr	special			horde2Upgr			0	0	0	0	0	0	0								dwellingUpLvl3,horde2	
+inferno	mageGuild1	common			mageGuild1			5	5	0	0	0	0	2000									Mage_Guild
+inferno	mageGuild2	common			mageGuild2			5	5	4	4	4	4	1000								mageGuild1	Mage_Guild
+inferno	mageGuild3	common			mageGuild3			5	5	6	6	6	6	1000								mageGuild2	Mage_Guild
+inferno	mageGuild4	common			mageGuild4			5	5	8	8	8	8	1000								mageGuild3	Mage_Guild
+inferno	mageGuild5	common			mageGuild5			5	5	10	10	10	10	1000								mageGuild4	Mage_Guild
+inferno	marketplace	common			marketplace			5	0	0	0	0	0	500									Marketplace
+inferno	resourceSilo	common			resourceSilo			0	5	0	0	0	0	5000				1				marketplace	Resource_Silo
+inferno	special2	special			special2			0	0	0	0	0	0	0								fort	
+inferno	special3	special			special3			0	0	0	0	0	0	0								citadel	
+inferno	special4	special			special4			0	0	0	0	0	0	0								mageGuild1	
+inferno	tavern	common			tavern			5	0	0	0	0	0	500									Tavern
+inferno	townHall	common			townHall			0	0	0	0	0	0	2500	1000							tavern,villageHall	Village_Hall
+inferno	villageHall	common			villageHall			0	0	0	0	0	0	0	500								Village_Hall
+necropolis	blacksmith	common			blacksmith			5	0	0	0	0	0	1000									Blacksmith
+necropolis	capitol	common			capitol			0	0	0	0	0	0	10000	4000							castle,cityHall	Village_Hall
+necropolis	castle	common			castle			10	10	0	0	0	0	5000								citadel	Fort
+necropolis	citadel	common			citadel			0	5	0	0	0	0	2500								fort	Fort
+necropolis	cityHall	common			cityHall			0	0	0	0	0	0	5000	2000							blacksmith,mageGuild1,marketplace,townHall	Village_Hall
+necropolis	dwellingLvl1	dwelling	1	False	Cursed Temple	skeleton	12	5	5	0	0	0	0	400								fort	Necropolis_creature_dwellings
+necropolis	dwellingLvl2	dwelling	2	False	Graveyard	walkingDead	8	0	5	0	0	0	0	1000								dwellingLvl1	Necropolis_creature_dwellings
+necropolis	dwellingLvl3	dwelling	3	False	Tomb of Souls	wight	7	5	5	0	0	0	0	1500								dwellingLvl1	Necropolis_creature_dwellings
+necropolis	dwellingLvl4	dwelling	4	False	Estate	vampire	4	5	5	0	0	0	0	2000								dwellingLvl2	Necropolis_creature_dwellings
+necropolis	dwellingLvl5	dwelling	5	False	Mausoleum	lich	3	0	10	0	10	0	0	2000								dwellingLvl2,mageGuild1	Necropolis_creature_dwellings
+necropolis	dwellingLvl6	dwelling	6	False	Hall of Darkness	blackKnight	2	10	10	0	0	0	0	6000								dwellingLvl4,dwellingLvl5	Necropolis_creature_dwellings
+necropolis	dwellingLvl7	dwelling	7	False	Dragon Vault	boneDragon	1	5	5	5	5	5	5	10000								dwellingLvl6	Necropolis_creature_dwellings
+necropolis	dwellingUpLvl1	dwelling	1	True	Upg. Cursed Temple	skeletonWarrior	12	5	5	0	0	0	0	1000								dwellingLvl1	Necropolis_creature_dwellings
+necropolis	dwellingUpLvl2	dwelling	2	True	Upg. Graveyard	zombieLord	8	5	5	0	0	0	0	1000								dwellingLvl2	Necropolis_creature_dwellings
+necropolis	dwellingUpLvl3	dwelling	3	True	Upg. Tomb of Souls	wraith	7	0	0	5	0	0	0	1500								dwellingLvl3	Necropolis_creature_dwellings
+necropolis	dwellingUpLvl4	dwelling	4	True	Upg. Estate	vampireLord	4	10	0	0	0	10	10	2000								dwellingLvl4,special2	Necropolis_creature_dwellings
+necropolis	dwellingUpLvl5	dwelling	5	True	Upg. Mausoleum	powerLich	3	0	5	0	5	0	0	2000								dwellingLvl5	Necropolis_creature_dwellings
+necropolis	dwellingUpLvl6	dwelling	6	True	Upg. Hall of Darkness	dreadKnight	2	5	5	2	2	2	2	3000								dwellingLvl6	Necropolis_creature_dwellings
+necropolis	dwellingUpLvl7	dwelling	7	True	Upg. Dragon Vault	ghostDragon	1	5	5	20	0	0	0	15000								dwellingLvl7	Necropolis_creature_dwellings
+necropolis	extraCapitol	special			extraCapitol			0	0	0	0	0	0	0								capitol	
+necropolis	extraCityHall	special			extraCityHall			0	0	0	0	0	0	0								cityHall	
+necropolis	extraTownHall	special			extraTownHall			0	0	0	0	0	0	0								townHall	
+necropolis	fort	common			fort			20	20	0	0	0	0	5000									Fort
+necropolis	grail	special			grail			0	0	0	0	0	0	0	5000								
+necropolis	horde1	special			horde1			0	0	0	0	0	0	0								dwellingLvl1,special3	
+necropolis	horde1Upgr	special			horde1Upgr			0	0	0	0	0	0	0								dwellingUpLvl1,horde1	
+necropolis	mageGuild1	common			mageGuild1			5	5	0	0	0	0	2000									Mage_Guild
+necropolis	mageGuild2	common			mageGuild2			5	5	4	4	4	4	1000								mageGuild1	Mage_Guild
+necropolis	mageGuild3	common			mageGuild3			5	5	6	6	6	6	1000								mageGuild2	Mage_Guild
+necropolis	mageGuild4	common			mageGuild4			5	5	8	8	8	8	1000								mageGuild3	Mage_Guild
+necropolis	mageGuild5	common			mageGuild5			5	5	10	10	10	10	1000								mageGuild4	Mage_Guild
+necropolis	marketplace	common			marketplace			5	0	0	0	0	0	500									Marketplace
+necropolis	resourceSilo	common			resourceSilo			0	5	0	0	0	0	5000		1	1					marketplace	Resource_Silo
+necropolis	ship	special			ship			0	0	0	0	0	0	0								shipyard	
+necropolis	shipyard	special			shipyard			0	0	0	0	0	0	0									
+necropolis	special1	special			special1			0	0	0	0	0	0	0								fort	
+necropolis	special2	special			Necromancy Amplifier			0	0	0	0	0	0	1000								mageGuild1	Necromancy_Amplifier
+necropolis	special3	special			special3			0	0	0	0	0	0	0								dwellingLvl1	
+necropolis	tavern	common			tavern			5	0	0	0	0	0	500									Tavern
+necropolis	townHall	common			townHall			0	0	0	0	0	0	2500	1000							tavern,villageHall	Village_Hall
+necropolis	villageHall	common			villageHall			0	0	0	0	0	0	0	500								Village_Hall
+dungeon	blacksmith	common			blacksmith			5	0	0	0	0	0	1000									Blacksmith
+dungeon	capitol	common			capitol			0	0	0	0	0	0	10000	4000							castle,cityHall	Village_Hall
+dungeon	castle	common			castle			10	10	0	0	0	0	5000								citadel	Fort
+dungeon	citadel	common			citadel			0	5	0	0	0	0	2500								fort	Fort
+dungeon	cityHall	common			cityHall			0	0	0	0	0	0	5000	2000							blacksmith,mageGuild1,marketplace,townHall	Village_Hall
+dungeon	dwellingLvl1	dwelling	1	False	Warren	troglodyte	14	10	0	0	0	0	0	400								fort	Dungeon_creature_dwellings
+dungeon	dwellingLvl2	dwelling	2	False	Harpy Loft	harpy	8	0	0	0	0	0	0	1000								dwellingLvl1	Dungeon_creature_dwellings
+dungeon	dwellingLvl3	dwelling	3	False	Pillar of Eyes	beholder	7	1	1	1	1	1	1	1000								dwellingLvl1	Dungeon_creature_dwellings
+dungeon	dwellingLvl4	dwelling	4	False	Chapel of Stilled Voices	medusa	4	5	10	0	0	0	0	2000								dwellingLvl2,dwellingLvl3	Dungeon_creature_dwellings
+dungeon	dwellingLvl5	dwelling	5	False	Labyrinth	minotaur	3	0	10	0	0	0	10	4000								dwellingLvl4	Dungeon_creature_dwellings
+dungeon	dwellingLvl6	dwelling	6	False	Manticore Lair	manticore	2	5	5	5	5	0	0	5000								dwellingLvl4	Dungeon_creature_dwellings
+dungeon	dwellingLvl7	dwelling	7	False	Dragon Cave	redDragon	1	15	15	0	20	0	0	15000								dwellingLvl5,dwellingLvl6,mageGuild2	Dungeon_creature_dwellings
+dungeon	dwellingUpLvl1	dwelling	1	True	Upg. Warren	infernalTroglodyte	14	5	0	0	0	0	0	1000								dwellingLvl1	Dungeon_creature_dwellings
+dungeon	dwellingUpLvl2	dwelling	2	True	Upg. Harpy Loft	harpyHag	8	0	0	0	2	2	0	1000								dwellingLvl2	Dungeon_creature_dwellings
+dungeon	dwellingUpLvl3	dwelling	3	True	Upg. Pillar of Eyes	evilEye	7	1	1	1	1	1	1	1000								dwellingLvl3	Dungeon_creature_dwellings
+dungeon	dwellingUpLvl4	dwelling	4	True	Upg. Chapel of Stilled Voices	medusaQueen	4	5	0	0	0	0	0	1500								dwellingLvl4	Dungeon_creature_dwellings
+dungeon	dwellingUpLvl5	dwelling	5	True	Upg. Labyrinth	minotaurKing	3	0	5	0	0	0	5	3000								dwellingLvl5	Dungeon_creature_dwellings
+dungeon	dwellingUpLvl6	dwelling	6	True	Upg. Manticore Lair	scorpicore	2	5	5	5	5	0	0	3000								dwellingLvl6	Dungeon_creature_dwellings
+dungeon	dwellingUpLvl7	dwelling	7	True	Upg. Dragon Cave	blackDragon	1	15	15	0	20	0	0	15000								dwellingLvl7,mageGuild3	Dungeon_creature_dwellings
+dungeon	fort	common			fort			20	20	0	0	0	0	5000									Fort
+dungeon	grail	special			grail			0	0	0	0	0	0	0	5000								
+dungeon	horde1	special			horde1			0	0	0	0	0	0	0								dwellingLvl1	
+dungeon	horde1Upgr	special			horde1Upgr			0	0	0	0	0	0	0								dwellingUpLvl1,horde1	
+dungeon	mageGuild1	common			mageGuild1			5	5	0	0	0	0	2000									Mage_Guild
+dungeon	mageGuild2	common			mageGuild2			5	5	4	4	4	4	1000								mageGuild1	Mage_Guild
+dungeon	mageGuild3	common			mageGuild3			5	5	6	6	6	6	1000								mageGuild2	Mage_Guild
+dungeon	mageGuild4	common			mageGuild4			5	5	8	8	8	8	1000								mageGuild3	Mage_Guild
+dungeon	mageGuild5	common			mageGuild5			5	5	10	10	10	10	1000								mageGuild4	Mage_Guild
+dungeon	marketplace	common			marketplace			5	0	0	0	0	0	500									Marketplace
+dungeon	resourceSilo	common			resourceSilo			0	5	0	0	0	0	5000					1			marketplace	Resource_Silo
+dungeon	special1	special			special1			0	0	0	0	0	0	0								marketplace	
+dungeon	special2	special			special2			0	0	0	0	0	0	0								mageGuild1	
+dungeon	special3	special			special3			0	0	0	0	0	0	0									
+dungeon	special4	special			special4			0	0	0	0	0	0	0									
+dungeon	tavern	common			tavern			5	0	0	0	0	0	500									Tavern
+dungeon	townHall	common			townHall			0	0	0	0	0	0	2500	1000							tavern,villageHall	Village_Hall
+dungeon	villageHall	common			villageHall			0	0	0	0	0	0	0	500								Village_Hall
+stronghold	blacksmith	common			blacksmith			5	0	0	0	0	0	1000									Blacksmith
+stronghold	capitol	common			capitol			0	0	0	0	0	0	10000	4000							castle,cityHall	Village_Hall
+stronghold	castle	common			castle			10	10	0	0	0	0	5000								citadel	Fort
+stronghold	citadel	common			citadel			0	5	0	0	0	0	2500								fort	Fort
+stronghold	cityHall	common			cityHall			0	0	0	0	0	0	5000	2000							blacksmith,mageGuild1,marketplace,townHall	Village_Hall
+stronghold	dwellingLvl1	dwelling	1	False	Goblin Barracks	goblin	15	5	5	0	0	0	0	200								fort	Stronghold_creature_dwellings
+stronghold	dwellingLvl2	dwelling	2	False	Wolf Pen	goblinWolfRider	9	10	5	0	0	0	0	1000								dwellingLvl1	Stronghold_creature_dwellings
+stronghold	dwellingLvl3	dwelling	3	False	Orc Tower	orc	7	5	5	0	0	0	0	1000								dwellingLvl1	Stronghold_creature_dwellings
+stronghold	dwellingLvl4	dwelling	4	False	Ogre Fort	ogre	4	20	0	0	0	0	0	2000								dwellingLvl3	Stronghold_creature_dwellings
+stronghold	dwellingLvl5	dwelling	5	False	Cliff Nest	roc	3	0	10	0	0	0	0	2500								dwellingLvl2	Stronghold_creature_dwellings
+stronghold	dwellingLvl6	dwelling	6	False	Cyclops Cave	cyclop	2	0	20	0	0	20	0	3500								dwellingLvl4	Stronghold_creature_dwellings
+stronghold	dwellingLvl7	dwelling	7	False	Behemoth Lair	behemoth	1	10	10	0	0	10	0	10000								dwellingLvl5	Stronghold_creature_dwellings
+stronghold	dwellingUpLvl1	dwelling	1	True	Upg. Goblin Barracks	hobgoblin	15	5	5	0	0	0	0	1000								dwellingLvl1	Stronghold_creature_dwellings
+stronghold	dwellingUpLvl2	dwelling	2	True	Upg. Wolf Pen	hobgoblinWolfRider	9	5	5	0	0	0	0	1000								dwellingLvl2,dwellingUpLvl1	Stronghold_creature_dwellings
+stronghold	dwellingUpLvl3	dwelling	3	True	Upg. Orc Tower	orcChieftain	7	2	2	0	0	0	0	1000								blacksmith,dwellingLvl3	Stronghold_creature_dwellings
+stronghold	dwellingUpLvl4	dwelling	4	True	Upg. Ogre Fort	ogreMage	4	5	5	0	0	0	5	2000								dwellingLvl4,mageGuild1	Stronghold_creature_dwellings
+stronghold	dwellingUpLvl5	dwelling	5	True	Upg. Cliff Nest	thunderbird	3	5	5	0	0	0	0	2000								dwellingLvl5	Stronghold_creature_dwellings
+stronghold	dwellingUpLvl6	dwelling	6	True	Upg. Cyclops Cave	cyclopKing	2	5	5	0	0	0	0	3000								dwellingLvl6	Stronghold_creature_dwellings
+stronghold	dwellingUpLvl7	dwelling	7	True	Upg. Behemoth Lair	ancientBehemoth	1	10	10	0	0	20	0	15000								dwellingLvl7	Stronghold_creature_dwellings
+stronghold	fort	common			fort			20	20	0	0	0	0	5000									Fort
+stronghold	grail	special			grail			0	0	0	0	0	0	0	5000								
+stronghold	horde1	special			horde1			0	0	0	0	0	0	0								dwellingLvl1	
+stronghold	horde1Upgr	special			horde1Upgr			0	0	0	0	0	0	0								dwellingUpLvl1,horde1	
+stronghold	mageGuild1	common			mageGuild1			5	5	0	0	0	0	2000									Mage_Guild
+stronghold	mageGuild2	common			mageGuild2			5	5	4	4	4	4	1000								mageGuild1	Mage_Guild
+stronghold	mageGuild3	common			mageGuild3			5	5	6	6	6	6	1000								mageGuild2	Mage_Guild
+stronghold	marketplace	common			marketplace			5	0	0	0	0	0	500									Marketplace
+stronghold	resourceSilo	common			resourceSilo			0	5	0	0	0	0	5000		1	1					marketplace	Resource_Silo
+stronghold	special1	special			special1			0	0	0	0	0	0	0								fort	
+stronghold	special2	special			special2			0	0	0	0	0	0	0								marketplace	
+stronghold	special3	special			special3			0	0	0	0	0	0	0								blacksmith	
+stronghold	special4	special			special4			0	0	0	0	0	0	0								fort	
+stronghold	tavern	common			tavern			5	0	0	0	0	0	500									Tavern
+stronghold	townHall	common			townHall			0	0	0	0	0	0	2500	1000							tavern,villageHall	Village_Hall
+stronghold	villageHall	common			villageHall			0	0	0	0	0	0	0	500								Village_Hall
+fortress	blacksmith	common			blacksmith			5	0	0	0	0	0	1000									Blacksmith
+fortress	capitol	common			capitol			0	0	0	0	0	0	10000	4000							castle,cityHall	Village_Hall
+fortress	castle	common			castle			10	10	0	0	0	0	5000								citadel	Fort
+fortress	citadel	common			citadel			0	5	0	0	0	0	2500								fort	Fort
+fortress	cityHall	common			cityHall			0	0	0	0	0	0	5000	2000							blacksmith,mageGuild1,marketplace,townHall	Village_Hall
+fortress	dwellingLvl1	dwelling	1	False	Gnoll Hut	gnoll	12	10	0	0	0	0	0	400								fort	Fortress_creature_dwellings
+fortress	dwellingLvl2	dwelling	2	False	Lizard Den	lizardman	9	5	0	0	0	0	0	1000								dwellingLvl1	Fortress_creature_dwellings
+fortress	dwellingLvl3	dwelling	3	False	Serpent Fly Hive	serpentFly	8	5	0	2	2	0	0	1000								dwellingLvl1	Fortress_creature_dwellings
+fortress	dwellingLvl4	dwelling	4	False	Basilisk Pit	basilisk	4	5	10	0	0	0	0	2000								dwellingLvl3	Fortress_creature_dwellings
+fortress	dwellingLvl5	dwelling	5	False	Gorgon Lair	gorgon	3	10	10	5	5	0	0	2500								dwellingLvl2,dwellingLvl3	Fortress_creature_dwellings
+fortress	dwellingLvl6	dwelling	6	False	Wyvern Nest	wyvern	2	15	0	0	0	0	0	3500								dwellingLvl2	Fortress_creature_dwellings
+fortress	dwellingLvl7	dwelling	7	False	Hydra Pond	hydra	1	10	10	0	10	0	0	10000								dwellingLvl4,dwellingLvl6	Fortress_creature_dwellings
+fortress	dwellingUpLvl1	dwelling	1	True	Upg. Gnoll Hut	gnollMarauder	12	10	0	0	0	0	0	1000								dwellingLvl1,tavern	Fortress_creature_dwellings
+fortress	dwellingUpLvl2	dwelling	2	True	Upg. Lizard Den	lizardWarrior	9	5	0	0	0	0	0	1000								dwellingLvl2	Fortress_creature_dwellings
+fortress	dwellingUpLvl3	dwelling	3	True	Upg. Serpent Fly Hive	fireDragonFly	8	0	0	2	2	0	0	1000								dwellingLvl3	Fortress_creature_dwellings
+fortress	dwellingUpLvl4	dwelling	4	True	Upg. Basilisk Pit	greaterBasilisk	4	5	5	0	0	0	0	2000								dwellingLvl4	Fortress_creature_dwellings
+fortress	dwellingUpLvl5	dwelling	5	True	Upg. Gorgon Lair	mightyGorgon	3	5	5	0	0	0	0	2000								dwellingLvl5,resourceSilo	Fortress_creature_dwellings
+fortress	dwellingUpLvl6	dwelling	6	True	Upg. Wyvern Nest	wyvernMonarch	2	10	0	10	0	0	0	3000								dwellingLvl6	Fortress_creature_dwellings
+fortress	dwellingUpLvl7	dwelling	7	True	Upg. Hydra Pond	chaosHydra	1	10	10	0	20	0	0	15000								dwellingLvl7	Fortress_creature_dwellings
+fortress	extraCapitol	special			extraCapitol			0	0	0	0	0	0	0								capitol	
+fortress	fort	common			fort			20	20	0	0	0	0	5000									Fort
+fortress	grail	special			grail			0	0	0	0	0	0	0	5000								
+fortress	horde1	special			horde1			0	0	0	0	0	0	0								dwellingLvl1	
+fortress	horde1Upgr	special			horde1Upgr			0	0	0	0	0	0	0								dwellingUpLvl1,horde1	
+fortress	mageGuild1	common			mageGuild1			5	5	0	0	0	0	2000									Mage_Guild
+fortress	mageGuild2	common			mageGuild2			5	5	4	4	4	4	1000								mageGuild1	Mage_Guild
+fortress	mageGuild3	common			mageGuild3			5	5	6	6	6	6	1000								mageGuild2	Mage_Guild
+fortress	marketplace	common			marketplace			5	0	0	0	0	0	500									Marketplace
+fortress	resourceSilo	common			resourceSilo			0	5	0	0	0	0	5000		1	1					marketplace	Resource_Silo
+fortress	ship	special			ship			0	0	0	0	0	0	0								shipyard	
+fortress	shipyard	special			shipyard			0	0	0	0	0	0	0									
+fortress	special1	special			special1			0	0	0	0	0	0	0								special2,townHall	
+fortress	special2	special			special2			0	0	0	0	0	0	0								fort	
+fortress	special3	special			special3			0	0	0	0	0	0	0								special2	
+fortress	tavern	common			tavern			5	0	0	0	0	0	500									Tavern
+fortress	townHall	common			townHall			0	0	0	0	0	0	2500	1000							tavern,villageHall	Village_Hall
+fortress	villageHall	common			villageHall			0	0	0	0	0	0	0	500								Village_Hall
+conflux	blacksmith	common			blacksmith			5	0	0	0	0	0	1000									Blacksmith
+conflux	capitol	common			capitol			0	0	0	0	0	0	10000	4000							castle,cityHall	Village_Hall
+conflux	castle	common			castle			10	10	0	0	0	0	5000								citadel	Fort
+conflux	citadel	common			citadel			0	5	0	0	0	0	2500								fort	Fort
+conflux	cityHall	common			cityHall			0	0	0	0	0	0	5000	2000							blacksmith,mageGuild1,marketplace,townHall	Village_Hall
+conflux	dwellingLvl1	dwelling	1	False	Magic Lantern	pixie	20	5	5	0	0	0	0	300								fort	Conflux_creature_dwellings
+conflux	dwellingLvl2	dwelling	2	False	Altar of Air	airElemental	6	0	5	0	0	0	0	1500								dwellingLvl1,mageGuild1	Conflux_creature_dwellings
+conflux	dwellingLvl3	dwelling	3	False	Altar of Water	waterElemental	6	0	5	0	0	0	0	1500								dwellingLvl1,mageGuild1	Conflux_creature_dwellings
+conflux	dwellingLvl4	dwelling	4	False	Altar of Fire	fireElemental	5	5	5	0	0	0	0	2000								dwellingLvl2	Conflux_creature_dwellings
+conflux	dwellingLvl5	dwelling	5	False	Altar of Earth	earthElemental	4	0	10	0	0	0	0	2000								dwellingLvl3	Conflux_creature_dwellings
+conflux	dwellingLvl6	dwelling	6	False	Altar of Thought	psychicElemental	2	5	5	2	2	2	2	3000								dwellingLvl4,dwellingLvl5	Conflux_creature_dwellings
+conflux	dwellingLvl7	dwelling	7	False	Pyre	firebird	2	10	10	10	0	0	0	10000								dwellingLvl6	Conflux_creature_dwellings
+conflux	dwellingUpLvl1	dwelling	1	True	Upg. Magic Lantern	sprite	20	0	0	0	0	0	0	1000								dwellingLvl1	Conflux_creature_dwellings
+conflux	dwellingUpLvl2	dwelling	2	True	Upg. Altar of Air	stormElemental	6	2	0	2	0	0	2	1500								dwellingLvl2	Conflux_creature_dwellings
+conflux	dwellingUpLvl3	dwelling	3	True	Upg. Altar of Water	iceElemental	6	0	5	5	0	0	0	2000								dwellingLvl3	Conflux_creature_dwellings
+conflux	dwellingUpLvl4	dwelling	4	True	Upg. Altar of Fire	energyElemental	5	0	5	5	0	0	0	2000								dwellingLvl2,dwellingLvl4	Conflux_creature_dwellings
+conflux	dwellingUpLvl5	dwelling	5	True	Upg. Altar of Earth	magmaElemental	4	0	0	0	5	0	0	1000								dwellingLvl5	Conflux_creature_dwellings
+conflux	dwellingUpLvl6	dwelling	6	True	Upg. Altar of Thought	magicElemental	2	0	0	3	3	3	3	3000								dwellingLvl6,mageGuild2	Conflux_creature_dwellings
+conflux	dwellingUpLvl7	dwelling	7	True	Upg. Pyre	phoenix	2	20	10	10	0	0	0	15000								dwellingLvl7	Conflux_creature_dwellings
+conflux	extraCapitol	special			extraCapitol			0	0	0	0	0	0	0								capitol	
+conflux	extraCityHall	special			extraCityHall			0	0	0	0	0	0	0								cityHall	
+conflux	extraTownHall	special			extraTownHall			0	0	0	0	0	0	0								townHall	
+conflux	fort	common			fort			20	20	0	0	0	0	5000									Fort
+conflux	grail	special			grail			0	0	0	0	0	0	0	5000								
+conflux	horde1	special			horde1			0	0	0	0	0	0	0								dwellingLvl1	
+conflux	horde1Upgr	special			horde1Upgr			0	0	0	0	0	0	0								dwellingUpLvl1,horde1	
+conflux	mageGuild1	common			mageGuild1			5	5	0	0	0	0	2000									Mage_Guild
+conflux	mageGuild2	common			mageGuild2			5	5	4	4	4	4	1000								mageGuild1	Mage_Guild
+conflux	mageGuild3	common			mageGuild3			5	5	6	6	6	6	1000								mageGuild2	Mage_Guild
+conflux	mageGuild4	common			mageGuild4			5	5	8	8	8	8	1000								mageGuild3	Mage_Guild
+conflux	mageGuild5	common			mageGuild5			5	5	10	10	10	10	1000								mageGuild4	Mage_Guild
+conflux	marketplace	common			marketplace			5	0	0	0	0	0	500									Marketplace
+conflux	resourceSilo	common			resourceSilo			0	5	0	0	0	0	5000				1				marketplace	Resource_Silo
+conflux	ship	special			ship			0	0	0	0	0	0	0								shipyard	
+conflux	shipyard	special			shipyard			0	0	0	0	0	0	0									
+conflux	special1	special			special1			0	0	0	0	0	0	0								marketplace	
+conflux	special2	special			special2			0	0	0	0	0	0	0								mageGuild1	
+conflux	tavern	common			tavern			5	0	0	0	0	0	500									Tavern
+conflux	townHall	common			townHall			0	0	0	0	0	0	2500	1000							tavern,villageHall	Village_Hall
+conflux	villageHall	common			villageHall			0	0	0	0	0	0	0	500								Village_Hall

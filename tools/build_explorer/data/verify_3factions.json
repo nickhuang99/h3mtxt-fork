@@ -1,0 +1,449 @@
+{
+ "total_checks": 16,
+ "matched": 16,
+ "mismatched": 0,
+ "checks": [
+  {
+   "faction": "castle",
+   "kind": "building",
+   "key": "dwellingLvl7",
+   "field": "cost",
+   "extracted": {
+    "crystal": 10,
+    "gems": 10,
+    "gold": 20000,
+    "mercury": 10,
+    "sulfur": 10
+   },
+   "wiki_page": "Castle_creature_dwellings",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Castle_creature_dwellings.md",
+   "wiki_kb_line": 126,
+   "wiki_kb_block": "126: Portal of Glory\n127: 10\n128: 10\n129: 10\n130: 10\n131: 20000\n132: • Monastery\n133: Angel\n134: 1",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Castle_creature_dwellings",
+   "wiki_html_line": 156,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "mercury": 10,
+    "sulfur": 10,
+    "crystal": 10,
+    "gems": 10,
+    "gold": 20000
+   },
+   "match": true
+  },
+  {
+   "faction": "castle",
+   "kind": "building",
+   "key": "dwellingLvl6",
+   "field": "cost",
+   "extracted": {
+    "gold": 5000,
+    "wood": 20
+   },
+   "wiki_page": "Castle_creature_dwellings",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Castle_creature_dwellings.md",
+   "wiki_kb_line": 113,
+   "wiki_kb_block": "113: Training Grounds\n114: 20\n115: 5000\n116: • Stables\n117: • Barracks\n118: Cavalier\n119: 2",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Castle_creature_dwellings",
+   "wiki_html_line": 153,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "wood": 20,
+    "gold": 5000
+   },
+   "match": true
+  },
+  {
+   "faction": "castle",
+   "kind": "building",
+   "key": "dwellingLvl2",
+   "field": "cost",
+   "extracted": {
+    "gold": 1000,
+    "ore": 5,
+    "wood": 5
+   },
+   "wiki_page": "Castle_creature_dwellings",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Castle_creature_dwellings.md",
+   "wiki_kb_line": 50,
+   "wiki_kb_block": "50: Archers' Tower\n51: 5\n52: 5\n53: 1000\n54: • Guardhouse\n55: Archer\n56: 9",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Castle_creature_dwellings",
+   "wiki_html_line": 141,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "wood": 5,
+    "ore": 5,
+    "gold": 1000
+   },
+   "match": true
+  },
+  {
+   "faction": "castle",
+   "kind": "building",
+   "key": "dwellingLvl2",
+   "field": "produce",
+   "extracted": {
+    "creature": "archer",
+    "per_week": 9
+   },
+   "wiki_page": "Castle_creature_dwellings",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Castle_creature_dwellings.md",
+   "wiki_kb_line": 50,
+   "wiki_kb_block": "50: Archers' Tower\n51: 5\n52: 5",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Castle_creature_dwellings",
+   "wiki_html_line": 286,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "creature": "archer",
+    "per_week": 9
+   },
+   "match": true
+  },
+  {
+   "faction": "castle",
+   "kind": "creature",
+   "key": "angel",
+   "field": "stats",
+   "extracted": {
+    "attack": 20,
+    "defense": 20,
+    "dmg_min": 50,
+    "dmg_max": 50,
+    "health": 200,
+    "speed": 12,
+    "growth": 1,
+    "cost": 3000
+   },
+   "wiki_page": "Angel",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Angel.md",
+   "wiki_kb_line": 51,
+   "wiki_kb_block": "51: Cost per troop\n52: 5000\n53: 3\n54: Attack\n55: 30\n56: Defense\n57: 30\n58: Damage\n59: 50\n60: Health\n61: 250\n62: Speed\n63: 18\n64: Movement\n65: Flying\n66: Size\n67: 2\n68: Growth\n69: 1\n70: AI Value\n71: 8776",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Angel",
+   "wiki_html_line": 181,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "attack": 20,
+    "defense": 20,
+    "dmg_min": 50,
+    "dmg_max": 50,
+    "health": 200,
+    "speed": 12,
+    "growth": 1,
+    "cost": 3000
+   },
+   "match": true
+  },
+  {
+   "faction": "castle",
+   "kind": "creature",
+   "key": "cavalier",
+   "field": "stats",
+   "extracted": {
+    "attack": 15,
+    "defense": 15,
+    "health": 100,
+    "speed": 7,
+    "growth": 2,
+    "cost": 1000
+   },
+   "wiki_page": "Cavalier",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Cavalier.md",
+   "wiki_kb_line": 49,
+   "wiki_kb_block": "49: Cost per troop\n50: 1200\n51: Attack\n52: 16\n53: Defense\n54: 15\n55: Damage\n56: 20 -25\n57: Health\n58: 100\n59: Speed\n60: 9\n61: Movement\n62: Ground\n63: Size\n64: 2\n65: Growth\n66: 2\n67: AI Value\n68: 2100\n69: Special abilities:",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Cavalier",
+   "wiki_html_line": 181,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "attack": 15,
+    "defense": 15,
+    "health": 100,
+    "speed": 7,
+    "growth": 2,
+    "cost": 1000
+   },
+   "match": true
+  },
+  {
+   "faction": "castle",
+   "kind": "building",
+   "key": "townHall",
+   "field": "cost",
+   "extracted": {
+    "gold": 2500
+   },
+   "wiki_page": "Village_Hall",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Village_Hall.md",
+   "wiki_kb_line": 4,
+   "wiki_kb_block": "4: Town Hall\n5: City Hall\n6: Capitol",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Village_Hall",
+   "wiki_html_line": 76,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "gold": 2500
+   },
+   "match": true
+  },
+  {
+   "faction": "castle",
+   "kind": "building",
+   "key": "resourceSilo",
+   "field": "cost",
+   "extracted": {
+    "gold": 5000,
+    "ore": 5
+   },
+   "wiki_page": "Resource_Silo",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Resource_Silo.md",
+   "wiki_kb_line": 23,
+   "wiki_kb_block": "23: Building cost: 5000 5\n24: Buildings required: marketplace\n25: Resource silo is one of the standard buildings . It produces additional resources , depending on the town it is built in. Resource silos all produce either the resource required for that town's level 7 unit, or 1 Wood and 1 Ore. Wood and Ore resource silos might be better for building up your town (especially on maps with few resources), but a resource silo that produces magical resources, combined with a Capitol, can make Rampart and Dungeon towns self-sufficient - the town produces enough gold and resources to buy all of its units every week (provided that there isn't a special week or month ). Inferno towns are almost self-sufficient, running at a loss of only 90 per week.",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Resource_Silo",
+   "wiki_html_line": 161,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "gold": 5000,
+    "ore": 5
+   },
+   "match": true
+  },
+  {
+   "faction": "tower",
+   "kind": "building",
+   "key": "dwellingUpLvl7",
+   "field": "cost",
+   "extracted": {
+    "gems": 30,
+    "gold": 25000,
+    "ore": 5,
+    "wood": 5
+   },
+   "wiki_page": "Tower_creature_dwellings",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Tower_creature_dwellings.md",
+   "wiki_kb_line": 141,
+   "wiki_kb_block": "141: Upg. Cloud Temple\n142: 5\n143: 5\n144: 30\n145: 25000\n146: • Cloud Temple\n147: Titan\n148: 1",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Tower_creature_dwellings",
+   "wiki_html_line": 576,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "wood": 5,
+    "ore": 5,
+    "gems": 30,
+    "gold": 25000
+   },
+   "match": true
+  },
+  {
+   "faction": "tower",
+   "kind": "building",
+   "key": "dwellingLvl4",
+   "field": "cost",
+   "extracted": {
+    "crystal": 5,
+    "gems": 5,
+    "gold": 2500,
+    "mercury": 5,
+    "ore": 5,
+    "sulfur": 5,
+    "wood": 5
+   },
+   "wiki_page": "Tower_creature_dwellings",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Tower_creature_dwellings.md",
+   "wiki_kb_line": 77,
+   "wiki_kb_block": "77: Mage Tower\n78: 5\n79: 5\n80: 5\n81: 5\n82: 5\n83: 5\n84: 2500\n85: • Mage Guild\n86: • Parapet\n87: • Golem Factory",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Tower_creature_dwellings",
+   "wiki_html_line": 147,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "wood": 5,
+    "mercury": 5,
+    "ore": 5,
+    "sulfur": 5,
+    "crystal": 5,
+    "gems": 5,
+    "gold": 2500
+   },
+   "match": true
+  },
+  {
+   "faction": "tower",
+   "kind": "creature",
+   "key": "titan",
+   "field": "stats",
+   "extracted": {
+    "attack": 24,
+    "defense": 24,
+    "dmg_min": 40,
+    "dmg_max": 60,
+    "health": 300,
+    "speed": 11,
+    "growth": 1,
+    "cost": 5000
+   },
+   "wiki_page": "Titan",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Titan.md",
+   "wiki_kb_line": 50,
+   "wiki_kb_block": "50: Cost per troop\n51: 5000\n52: 2\n53: Attack\n54: 24\n55: Defense\n56: 24\n57: Damage\n58: 40–60\n59: Health\n60: 300\n61: Speed\n62: 11\n63: Movement\n64: Ground\n65: Size\n66: 1\n67: Shots\n68: 24\n69: Growth\n70: 1\n71: AI Value\n72: 7500",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Titan",
+   "wiki_html_line": 181,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "attack": 24,
+    "defense": 24,
+    "dmg_min": 40,
+    "dmg_max": 60,
+    "health": 300,
+    "speed": 11,
+    "growth": 1,
+    "cost": 5000
+   },
+   "match": true
+  },
+  {
+   "faction": "tower",
+   "kind": "building",
+   "key": "special3",
+   "field": "cost",
+   "extracted": {
+    "crystal": 5,
+    "gems": 5,
+    "gold": 1500,
+    "mercury": 5,
+    "ore": 5,
+    "sulfur": 5,
+    "wood": 5
+   },
+   "wiki_page": "Library",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Library.md",
+   "wiki_kb_line": 40,
+   "wiki_kb_block": "40: Building cost: 1500 ,\n41: x5",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Library",
+   "wiki_html_line": 227,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "gold": 1500,
+    "wood": 5,
+    "ore": 5,
+    "mercury": 5,
+    "sulfur": 5,
+    "crystal": 5,
+    "gems": 5
+   },
+   "match": true
+  },
+  {
+   "faction": "necropolis",
+   "kind": "building",
+   "key": "dwellingLvl7",
+   "field": "cost",
+   "extracted": {
+    "crystal": 5,
+    "gems": 5,
+    "gold": 10000,
+    "mercury": 5,
+    "ore": 5,
+    "sulfur": 5,
+    "wood": 5
+   },
+   "wiki_page": "Necropolis_creature_dwellings",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Necropolis_creature_dwellings.md",
+   "wiki_kb_line": 129,
+   "wiki_kb_block": "129: Dragon Vault\n130: 5\n131: 5\n132: 5\n133: 5\n134: 5\n135: 5\n136: 10000\n137: • Hall of Darkness\n138: Bone Dragon",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Necropolis_creature_dwellings",
+   "wiki_html_line": 156,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "wood": 5,
+    "ore": 5,
+    "mercury": 5,
+    "sulfur": 5,
+    "crystal": 5,
+    "gems": 5,
+    "gold": 10000
+   },
+   "match": true
+  },
+  {
+   "faction": "necropolis",
+   "kind": "building",
+   "key": "dwellingUpLvl7",
+   "field": "cost",
+   "extracted": {
+    "gold": 15000,
+    "mercury": 20,
+    "ore": 5,
+    "wood": 5
+   },
+   "wiki_page": "Necropolis_creature_dwellings",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Necropolis_creature_dwellings.md",
+   "wiki_kb_line": 140,
+   "wiki_kb_block": "140: Upg. Dragon Vault\n141: 5\n142: 20\n143: 5\n144: 15000",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Necropolis_creature_dwellings",
+   "wiki_html_line": 576,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "wood": 5,
+    "ore": 5,
+    "mercury": 20,
+    "gold": 15000
+   },
+   "match": true
+  },
+  {
+   "faction": "necropolis",
+   "kind": "creature",
+   "key": "boneDragon",
+   "field": "stats",
+   "extracted": {
+    "attack": 17,
+    "defense": 15,
+    "dmg_min": 25,
+    "dmg_max": 50,
+    "health": 150,
+    "speed": 9,
+    "growth": 1,
+    "cost": 1800
+   },
+   "wiki_page": "Bone_Dragon",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Bone_Dragon.md",
+   "wiki_kb_line": 51,
+   "wiki_kb_block": "51: Cost per troop\n52: 3000\n53: 1\n54: Attack\n55: 19\n56: Defense\n57: 17\n58: Damage\n59: 25–50\n60: Health\n61: 200\n62: Speed\n63: 14\n64: Movement\n65: Flying\n66: Size\n67: 2\n68: Growth\n69: 1\n70: AI Value\n71: 4696\n72: Special abilities:\n73: • Undead",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Bone_Dragon",
+   "wiki_html_line": 181,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "attack": 17,
+    "defense": 15,
+    "dmg_min": 25,
+    "dmg_max": 50,
+    "health": 150,
+    "speed": 9,
+    "growth": 1,
+    "cost": 1800
+   },
+   "match": true
+  },
+  {
+   "faction": "necropolis",
+   "kind": "building",
+   "key": "dwellingLvl1",
+   "field": "cost",
+   "extracted": {
+    "gold": 400,
+    "ore": 5,
+    "wood": 5
+   },
+   "wiki_page": "Necropolis_creature_dwellings",
+   "wiki_kb_path": "/home/nick/workspace/h3m-i18n/wiki-kb/pages/Necropolis_creature_dwellings.md",
+   "wiki_kb_line": 38,
+   "wiki_kb_block": "38: Cursed Temple\n39: 5\n40: 5\n41: 400\n42: • Fort\n43: Skeleton\n44: 12",
+   "wiki_html_path": "/home/nick/diabloforum/hero3/Necropolis_creature_dwellings",
+   "wiki_html_line": 138,
+   "wiki_html_needle_found": true,
+   "expect": {
+    "gold": 400,
+    "ore": 5,
+    "wood": 5
+   },
+   "match": true
+  }
+ ]
+}

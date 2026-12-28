@@ -1,0 +1,113 @@
+{
+ "buildings_per_turn_cap": 1,
+ "buildings_per_turn_cap_source_line": 313,
+ "common_cost_check_errors": [],
+ "mine_income_wiki_line": 66,
+ "mine_income_wiki_text": "Mines are adventure map locations, that can be flagged after which they will start to produce a particular resource for the player who owns the mine. There are eight different types of of mines: one for each resource type and abandoned mine. At the beginning of each day, mines produce resources as follows: Sawmill produces +2 wood → Ore Pit produces +2 ore → Crystal Cavern produces +1 crystal → Gem Pond produces +1 gem → Alchemist's Lab produces +1 mercury → Sulfur Dune produces +1 sulfur → Gold Mine produces +1000 gold → Abandoned Mine works as any other mine, but its production is randomly c",
+ "sources": {
+  "/home/nick/diabloforum/hero3/Mine": {
+   "bytes": 17033,
+   "md5": "ac57c5d7e255e724d245c899eb8ac0e3"
+  },
+  "/home/nick/workspace/01a2ba32-8a44-72a5-b9e2-0daac06c1943/tools/battlesim/creatures-by-id.json": {
+   "bytes": 70515,
+   "md5": "88ddfa4c866b894b4ce67542f06cf3e9"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/buildingsLibrary.json": {
+   "bytes": 4817,
+   "md5": "d9a773f58c32b835cfcddd66473b34f6"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/creatures/castle.json": {
+   "bytes": 6145,
+   "md5": "ea900cd642de5ad43de330b7da76c74e"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/creatures/conflux.json": {
+   "bytes": 13471,
+   "md5": "fa64f9c42a79e3f26e6d49bc3c79f286"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/creatures/dungeon.json": {
+   "bytes": 7537,
+   "md5": "e67de9f87a86a7525f904fe7a588c2d5"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/creatures/fortress.json": {
+   "bytes": 5936,
+   "md5": "705c8f3e9e7b1a45081e640f0103ae75"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/creatures/inferno.json": {
+   "bytes": 7520,
+   "md5": "d2cde7bf29afcca4182923b689b42933"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/creatures/necropolis.json": {
+   "bytes": 6760,
+   "md5": "4199fa0f8a9ec47680588bc839957f40"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/creatures/rampart.json": {
+   "bytes": 6367,
+   "md5": "a12954206955bde2cbaa4575cfe2a385"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/creatures/stronghold.json": {
+   "bytes": 5993,
+   "md5": "d89a50af0623247d647af22fa468e7ba"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/creatures/tower.json": {
+   "bytes": 7163,
+   "md5": "caaa318b03bcd69bbc6331e144fb200e"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/difficulty.json": {
+   "bytes": 1972,
+   "md5": "5e84c3ae2c20299ef2b72ccac8a95530"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/factions/castle.json": {
+   "bytes": 13042,
+   "md5": "4fa09ea8e6afd7f79379e21bf31c4f34"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/factions/conflux.json": {
+   "bytes": 13173,
+   "md5": "de9aec21b00649cb2f1bc6bf7c8e364e"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/factions/dungeon.json": {
+   "bytes": 12975,
+   "md5": "3b390386b94d6cec7426a24a1ff4b244"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/factions/fortress.json": {
+   "bytes": 13107,
+   "md5": "e2e921286308dfc60635d2363cddcf3f"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/factions/inferno.json": {
+   "bytes": 12806,
+   "md5": "a949cbd74396ccd74c68df486cb0cd3c"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/factions/necropolis.json": {
+   "bytes": 13396,
+   "md5": "1d6075b5c0797fe0c52b3db9b3dde52c"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/factions/rampart.json": {
+   "bytes": 13324,
+   "md5": "d3ed062afba48ce760cb7bb810677f04"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/factions/stronghold.json": {
+   "bytes": 12400,
+   "md5": "deed1974f4bc72cb45c69f20135bb823"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/factions/tower.json": {
+   "bytes": 12426,
+   "md5": "d0ffa925ff1b389675019c4720f80144"
+  },
+  "/home/nick/workspace/vcmi-install/share/vcmi/config/gameConfig.json": {
+   "bytes": 18278,
+   "md5": "88162aff59ece45acc9a14b688c378ca"
+  }
+ },
+ "start_resources_human_knight": {
+  "crystal": 10,
+  "gems": 10,
+  "gold": 20000,
+  "mercury": 10,
+  "mithril": 0,
+  "ore": 20,
+  "sulfur": 10,
+  "wood": 20
+ },
+ "start_resources_source": "/home/nick/workspace/vcmi-install/share/vcmi/config/difficulty.json",
+ "wiki_checks": []
+}

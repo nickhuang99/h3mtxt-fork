@@ -1,0 +1,9313 @@
+{
+ "castle": {
+  "buildings": {
+   "blacksmith": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "blacksmith",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 16,
+     "warMachine": "ballista"
+    },
+    "wiki_name": "blacksmith",
+    "wiki_page": "Blacksmith"
+   },
+   "capitol": {
+    "cost": {
+     "gold": 10000
+    },
+    "growth_bonus": null,
+    "key": "capitol",
+    "kind": "common",
+    "produce": {
+     "gold": 4000
+    },
+    "requires": [
+     "castle",
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 13,
+     "produce": {
+      "gold": 4000
+     }
+    },
+    "wiki_name": "capitol",
+    "wiki_page": "Village_Hall"
+   },
+   "castle": {
+    "cost": {
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "growth_bonus": 1.0,
+    "key": "castle",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "citadel"
+    ],
+    "vcmi_extra": {
+     "id": 9
+    },
+    "wiki_name": "castle",
+    "wiki_page": "Fort"
+   },
+   "citadel": {
+    "cost": {
+     "gold": 2500,
+     "ore": 5
+    },
+    "growth_bonus": 0.5,
+    "key": "citadel",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 8
+    },
+    "wiki_name": "citadel",
+    "wiki_page": "Fort"
+   },
+   "cityHall": {
+    "cost": {
+     "gold": 5000
+    },
+    "growth_bonus": null,
+    "key": "cityHall",
+    "kind": "common",
+    "produce": {
+     "gold": 2000
+    },
+    "requires": [
+     "blacksmith",
+     "mageGuild1",
+     "marketplace",
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 12,
+     "produce": {
+      "gold": 2000
+     }
+    },
+    "wiki_name": "cityHall",
+    "wiki_page": "Village_Hall"
+   },
+   "dwellingLvl1": {
+    "cost": {
+     "gold": 500,
+     "ore": 10
+    },
+    "creature": "pikeman",
+    "is_upgrade": false,
+    "key": "dwellingLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "pikeman",
+     "per_week": 14
+    },
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 30
+    },
+    "wiki_creature_text": "Pikeman",
+    "wiki_growth": 14,
+    "wiki_name": "Guardhouse",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingLvl2": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "archer",
+    "is_upgrade": false,
+    "key": "dwellingLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "archer",
+     "per_week": 9
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 31
+    },
+    "wiki_creature_text": "Archer",
+    "wiki_growth": 9,
+    "wiki_name": "Archers' Tower",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingLvl3": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5
+    },
+    "creature": "griffin",
+    "is_upgrade": false,
+    "key": "dwellingLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "griffin",
+     "per_week": 7
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 32
+    },
+    "wiki_creature_text": "Griffin",
+    "wiki_growth": 7,
+    "wiki_name": "Griffin Tower",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingLvl4": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5
+    },
+    "creature": "swordsman",
+    "is_upgrade": false,
+    "key": "dwellingLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "swordsman",
+     "per_week": 4
+    },
+    "requires": [
+     "blacksmith",
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 33
+    },
+    "wiki_creature_text": "Swordsman",
+    "wiki_growth": 4,
+    "wiki_name": "Barracks",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingLvl5": {
+    "cost": {
+     "crystal": 2,
+     "gems": 2,
+     "gold": 3000,
+     "mercury": 2,
+     "ore": 5,
+     "sulfur": 2,
+     "wood": 5
+    },
+    "creature": "monk",
+    "is_upgrade": false,
+    "key": "dwellingLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "monk",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl4",
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 34
+    },
+    "wiki_creature_text": "Monk",
+    "wiki_growth": 3,
+    "wiki_name": "Monastery",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingLvl6": {
+    "cost": {
+     "gold": 5000,
+     "wood": 20
+    },
+    "creature": "cavalier",
+    "is_upgrade": false,
+    "key": "dwellingLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "cavalier",
+     "per_week": 2
+    },
+    "requires": [
+     "special2"
+    ],
+    "vcmi_extra": {
+     "id": 35
+    },
+    "wiki_creature_text": "Cavalier",
+    "wiki_growth": 2,
+    "wiki_name": "Training Grounds",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingLvl7": {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 20000,
+     "mercury": 10,
+     "sulfur": 10
+    },
+    "creature": "angel",
+    "is_upgrade": false,
+    "key": "dwellingLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "angel",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 36
+    },
+    "wiki_creature_text": "Angel",
+    "wiki_growth": 1,
+    "wiki_name": "Portal of Glory",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingUpLvl1": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5
+    },
+    "creature": "halberdier",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "halberdier",
+     "per_week": 14
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 37
+    },
+    "wiki_creature_text": "Halberdier",
+    "wiki_growth": 14,
+    "wiki_name": "Upg. Guardhouse",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingUpLvl2": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "marksman",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "marksman",
+     "per_week": 9
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 38
+    },
+    "wiki_creature_text": "Marksman",
+    "wiki_growth": 9,
+    "wiki_name": "Upg. Archers' Tower",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingUpLvl3": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5
+    },
+    "creature": "royalGriffin",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "royalGriffin",
+     "per_week": 7
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 39
+    },
+    "wiki_creature_text": "Royal Griffin",
+    "wiki_growth": 7,
+    "wiki_name": "Upg. Griffin Tower",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingUpLvl4": {
+    "cost": {
+     "crystal": 5,
+     "gold": 2000,
+     "ore": 5
+    },
+    "creature": "crusader",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "crusader",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 40
+    },
+    "wiki_creature_text": "Crusader",
+    "wiki_growth": 4,
+    "wiki_name": "Upg. Barracks",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingUpLvl5": {
+    "cost": {
+     "crystal": 2,
+     "gems": 2,
+     "gold": 1000,
+     "mercury": 2,
+     "ore": 2,
+     "sulfur": 2,
+     "wood": 2
+    },
+    "creature": "zealot",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "zealot",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 41
+    },
+    "wiki_creature_text": "Zealot",
+    "wiki_growth": 3,
+    "wiki_name": "Upg. Monastery",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingUpLvl6": {
+    "cost": {
+     "gold": 3000,
+     "wood": 10
+    },
+    "creature": "champion",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "champion",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 42
+    },
+    "wiki_creature_text": "Champion",
+    "wiki_growth": 2,
+    "wiki_name": "Upg. Training Grounds",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "dwellingUpLvl7": {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 20000,
+     "mercury": 10,
+     "sulfur": 10
+    },
+    "creature": "archangel",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "archangel",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl7"
+    ],
+    "vcmi_extra": {
+     "id": 43
+    },
+    "wiki_creature_text": "Archangel",
+    "wiki_growth": 1,
+    "wiki_name": "Upg. Portal of Glory",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   "fort": {
+    "cost": {
+     "gold": 5000,
+     "ore": 20,
+     "wood": 20
+    },
+    "growth_bonus": null,
+    "key": "fort",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 7
+    },
+    "wiki_name": "fort",
+    "wiki_page": "Fort"
+   },
+   "grail": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "grail",
+    "kind": "special",
+    "produce": {
+     "gold": 5000
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "MORALE",
+       "val": 2
+      }
+     ],
+     "id": 26,
+     "mode": "grail",
+     "produce": {
+      "gold": 5000
+     }
+    },
+    "wiki_name": "grail",
+    "wiki_page": ""
+   },
+   "horde1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 18
+    },
+    "wiki_name": "horde1",
+    "wiki_page": ""
+   },
+   "horde1Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl3",
+     "horde1"
+    ],
+    "vcmi_extra": {
+     "id": 19,
+     "mode": "auto"
+    },
+    "wiki_name": "horde1Upgr",
+    "wiki_page": ""
+   },
+   "mageGuild1": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild1",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 0
+    },
+    "wiki_name": "mageGuild1",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild2": {
+    "cost": {
+     "crystal": 4,
+     "gems": 4,
+     "gold": 1000,
+     "mercury": 4,
+     "ore": 5,
+     "sulfur": 4,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild2",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 1
+    },
+    "wiki_name": "mageGuild2",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild3": {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 1000,
+     "mercury": 6,
+     "ore": 5,
+     "sulfur": 6,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild3",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 2
+    },
+    "wiki_name": "mageGuild3",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild4": {
+    "cost": {
+     "crystal": 8,
+     "gems": 8,
+     "gold": 1000,
+     "mercury": 8,
+     "ore": 5,
+     "sulfur": 8,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild4",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild3"
+    ],
+    "vcmi_extra": {
+     "id": 3
+    },
+    "wiki_name": "mageGuild4",
+    "wiki_page": "Mage_Guild"
+   },
+   "marketplace": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "marketplace",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 14,
+     "marketModes": [
+      "resource-resource",
+      "resource-player"
+     ]
+    },
+    "wiki_name": "marketplace",
+    "wiki_page": "Marketplace"
+   },
+   "resourceSilo": {
+    "cost": {
+     "gold": 5000,
+     "ore": 5
+    },
+    "growth_bonus": null,
+    "key": "resourceSilo",
+    "kind": "common",
+    "produce": {
+     "ore": 1,
+     "wood": 1
+    },
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "id": 15,
+     "produce": {
+      "ore": 1,
+      "wood": 1
+     }
+    },
+    "wiki_name": "resourceSilo",
+    "wiki_page": "Resource_Silo"
+   },
+   "ship": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "ship",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "shipyard"
+    ],
+    "vcmi_extra": {
+     "id": 20
+    },
+    "wiki_name": "ship",
+    "wiki_page": ""
+   },
+   "shipyard": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "shipyard",
+    "kind": "special",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 6
+    },
+    "wiki_name": "shipyard",
+    "wiki_page": ""
+   },
+   "special1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "shipyard"
+    ],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "subtype": "heroMovementSea",
+       "type": "MOVEMENT",
+       "val": 500
+      }
+     ]
+    },
+    "wiki_name": "special1",
+    "wiki_page": ""
+   },
+   "special2": {
+    "cost": {
+     "gold": 2000,
+     "wood": 10
+    },
+    "growth_bonus": null,
+    "key": "special2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "configuration": {
+      "rewards": [
+       {
+        "bonuses": [
+         {
+          "duration": "ONE_WEEK",
+          "subtype": "heroMovementLand",
+          "type": "MOVEMENT",
+          "val": 400,
+          "valueType": "ADDITIVE_VALUE"
+         }
+        ],
+        "message": "@core.genrltxt.580",
+        "movePoints": 400
+       }
+      ],
+      "visitMode": "bonus"
+     }
+    },
+    "wiki_name": "Stables",
+    "wiki_page": "Stables"
+   },
+   "special3": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special3",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "tavern"
+    ],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "MORALE",
+       "val": 2
+      }
+     ]
+    },
+    "wiki_name": "special3",
+    "wiki_page": ""
+   },
+   "tavern": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "tavern",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "MORALE",
+       "val": 1
+      },
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "THIEVES_GUILD_ACCESS",
+       "val": 1
+      }
+     ],
+     "id": 5
+    },
+    "wiki_name": "tavern",
+    "wiki_page": "Tavern"
+   },
+   "townHall": {
+    "cost": {
+     "gold": 2500
+    },
+    "growth_bonus": null,
+    "key": "townHall",
+    "kind": "common",
+    "produce": {
+     "gold": 1000
+    },
+    "requires": [
+     "tavern",
+     "villageHall"
+    ],
+    "vcmi_extra": {
+     "id": 11,
+     "produce": {
+      "gold": 1000
+     }
+    },
+    "wiki_name": "townHall",
+    "wiki_page": "Village_Hall"
+   },
+   "villageHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "villageHall",
+    "kind": "common",
+    "produce": {
+     "gold": 500
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 10,
+     "mode": "auto",
+     "produce": {
+      "gold": 500
+     }
+    },
+    "wiki_name": "villageHall",
+    "wiki_page": "Village_Hall"
+   }
+  },
+  "dwelling_table_raw": [
+   {
+    "cost": {
+     "gold": 500,
+     "ore": 10
+    },
+    "creature_text": "Pikeman",
+    "growth": 14,
+    "requirements_text": "• Fort",
+    "wiki_name": "Guardhouse",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5
+    },
+    "creature_text": "Halberdier",
+    "growth": 14,
+    "requirements_text": "• Guardhouse",
+    "wiki_name": "Upg. Guardhouse",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Archer",
+    "growth": 9,
+    "requirements_text": "• Guardhouse",
+    "wiki_name": "Archers' Tower",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Marksman",
+    "growth": 9,
+    "requirements_text": "• Archers' Tower",
+    "wiki_name": "Upg. Archers' Tower",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5
+    },
+    "creature_text": "Griffin",
+    "growth": 7,
+    "requirements_text": "• Barracks",
+    "wiki_name": "Griffin Tower",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5
+    },
+    "creature_text": "Royal Griffin",
+    "growth": 7,
+    "requirements_text": "• Griffin Tower",
+    "wiki_name": "Upg. Griffin Tower",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 5
+    },
+    "creature_text": "Swordsman",
+    "growth": 4,
+    "requirements_text": "• Guardhouse • Blacksmith",
+    "wiki_name": "Barracks",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 5,
+     "gold": 2000,
+     "ore": 5
+    },
+    "creature_text": "Crusader",
+    "growth": 4,
+    "requirements_text": "• Barracks",
+    "wiki_name": "Upg. Barracks",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 2,
+     "gems": 2,
+     "gold": 3000,
+     "mercury": 2,
+     "ore": 5,
+     "sulfur": 2,
+     "wood": 5
+    },
+    "creature_text": "Monk",
+    "growth": 3,
+    "requirements_text": "• Mage guild • Barracks",
+    "wiki_name": "Monastery",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 2,
+     "gems": 2,
+     "gold": 1000,
+     "mercury": 2,
+     "ore": 2,
+     "sulfur": 2,
+     "wood": 2
+    },
+    "creature_text": "Zealot",
+    "growth": 3,
+    "requirements_text": "• Monastery",
+    "wiki_name": "Upg. Monastery",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 5000,
+     "wood": 20
+    },
+    "creature_text": "Cavalier",
+    "growth": 2,
+    "requirements_text": "• Stables • Barracks",
+    "wiki_name": "Training Grounds",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 3000,
+     "wood": 10
+    },
+    "creature_text": "Champion",
+    "growth": 2,
+    "requirements_text": "• Training Grounds",
+    "wiki_name": "Upg. Training Grounds",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 20000,
+     "mercury": 10,
+     "sulfur": 10
+    },
+    "creature_text": "Angel",
+    "growth": 1,
+    "requirements_text": "• Monastery",
+    "wiki_name": "Portal of Glory",
+    "wiki_page": "Castle_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 20000,
+     "mercury": 10,
+     "sulfur": 10
+    },
+    "creature_text": "Archangel",
+    "growth": 1,
+    "requirements_text": "• Portal of Glory",
+    "wiki_name": "Upg. Portal of Glory",
+    "wiki_page": "Castle_creature_dwellings"
+   }
+  ],
+  "faction": "castle"
+ },
+ "conflux": {
+  "buildings": {
+   "blacksmith": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "blacksmith",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 16,
+     "warMachine": "ballista"
+    },
+    "wiki_name": "blacksmith",
+    "wiki_page": "Blacksmith"
+   },
+   "capitol": {
+    "cost": {
+     "gold": 10000
+    },
+    "growth_bonus": null,
+    "key": "capitol",
+    "kind": "common",
+    "produce": {
+     "gold": 4000
+    },
+    "requires": [
+     "castle",
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 13,
+     "produce": {
+      "gold": 4000
+     }
+    },
+    "wiki_name": "capitol",
+    "wiki_page": "Village_Hall"
+   },
+   "castle": {
+    "cost": {
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "growth_bonus": 1.0,
+    "key": "castle",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "citadel"
+    ],
+    "vcmi_extra": {
+     "id": 9
+    },
+    "wiki_name": "castle",
+    "wiki_page": "Fort"
+   },
+   "citadel": {
+    "cost": {
+     "gold": 2500,
+     "ore": 5
+    },
+    "growth_bonus": 0.5,
+    "key": "citadel",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 8
+    },
+    "wiki_name": "citadel",
+    "wiki_page": "Fort"
+   },
+   "cityHall": {
+    "cost": {
+     "gold": 5000
+    },
+    "growth_bonus": null,
+    "key": "cityHall",
+    "kind": "common",
+    "produce": {
+     "gold": 2000
+    },
+    "requires": [
+     "blacksmith",
+     "mageGuild1",
+     "marketplace",
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 12,
+     "produce": {
+      "gold": 2000
+     }
+    },
+    "wiki_name": "cityHall",
+    "wiki_page": "Village_Hall"
+   },
+   "dwellingLvl1": {
+    "cost": {
+     "gold": 300,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "pixie",
+    "is_upgrade": false,
+    "key": "dwellingLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "pixie",
+     "per_week": 20
+    },
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 30
+    },
+    "wiki_creature_text": "Pixie",
+    "wiki_growth": 20,
+    "wiki_name": "Magic Lantern",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingLvl2": {
+    "cost": {
+     "gold": 1500,
+     "ore": 5
+    },
+    "creature": "airElemental",
+    "is_upgrade": false,
+    "key": "dwellingLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "airElemental",
+     "per_week": 6
+    },
+    "requires": [
+     "dwellingLvl1",
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 31
+    },
+    "wiki_creature_text": "Air Elemental",
+    "wiki_growth": 6,
+    "wiki_name": "Altar of Air",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingLvl3": {
+    "cost": {
+     "gold": 1500,
+     "ore": 5
+    },
+    "creature": "waterElemental",
+    "is_upgrade": false,
+    "key": "dwellingLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "waterElemental",
+     "per_week": 6
+    },
+    "requires": [
+     "dwellingLvl1",
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 32
+    },
+    "wiki_creature_text": "Water Elemental",
+    "wiki_growth": 6,
+    "wiki_name": "Altar of Water",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingLvl4": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "fireElemental",
+    "is_upgrade": false,
+    "key": "dwellingLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "fireElemental",
+     "per_week": 5
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 33
+    },
+    "wiki_creature_text": "Fire Elemental",
+    "wiki_growth": 5,
+    "wiki_name": "Altar of Fire",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingLvl5": {
+    "cost": {
+     "gold": 2000,
+     "ore": 10
+    },
+    "creature": "earthElemental",
+    "is_upgrade": false,
+    "key": "dwellingLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "earthElemental",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 34
+    },
+    "wiki_creature_text": "Earth Elemental",
+    "wiki_growth": 4,
+    "wiki_name": "Altar of Earth",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingLvl6": {
+    "cost": {
+     "crystal": 2,
+     "gems": 2,
+     "gold": 3000,
+     "mercury": 2,
+     "ore": 5,
+     "sulfur": 2,
+     "wood": 5
+    },
+    "creature": "psychicElemental",
+    "is_upgrade": false,
+    "key": "dwellingLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "psychicElemental",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl4",
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 35
+    },
+    "wiki_creature_text": "Psychic Elemental",
+    "wiki_growth": 2,
+    "wiki_name": "Altar of Thought",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingLvl7": {
+    "cost": {
+     "gold": 10000,
+     "mercury": 10,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature": "firebird",
+    "is_upgrade": false,
+    "key": "dwellingLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "firebird",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 36
+    },
+    "wiki_creature_text": "Firebird",
+    "wiki_growth": 2,
+    "wiki_name": "Pyre",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingUpLvl1": {
+    "cost": {
+     "gold": 1000
+    },
+    "creature": "sprite",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "sprite",
+     "per_week": 20
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 37
+    },
+    "wiki_creature_text": "Sprite",
+    "wiki_growth": 20,
+    "wiki_name": "Upg. Magic Lantern",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingUpLvl2": {
+    "cost": {
+     "gems": 2,
+     "gold": 1500,
+     "mercury": 2,
+     "wood": 2
+    },
+    "creature": "stormElemental",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "stormElemental",
+     "per_week": 6
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 38
+    },
+    "wiki_creature_text": "Storm Elemental",
+    "wiki_growth": 6,
+    "wiki_name": "Upg. Altar of Air",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingUpLvl3": {
+    "cost": {
+     "gold": 2000,
+     "mercury": 5,
+     "ore": 5
+    },
+    "creature": "iceElemental",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "iceElemental",
+     "per_week": 6
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 39
+    },
+    "wiki_creature_text": "Ice Elemental",
+    "wiki_growth": 6,
+    "wiki_name": "Upg. Altar of Water",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingUpLvl4": {
+    "cost": {
+     "gold": 2000,
+     "mercury": 5,
+     "ore": 5
+    },
+    "creature": "energyElemental",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "energyElemental",
+     "per_week": 5
+    },
+    "requires": [
+     "dwellingLvl2",
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 40
+    },
+    "wiki_creature_text": "Energy Elemental",
+    "wiki_growth": 5,
+    "wiki_name": "Upg. Altar of Fire",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingUpLvl5": {
+    "cost": {
+     "gold": 1000,
+     "sulfur": 5
+    },
+    "creature": "magmaElemental",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "magmaElemental",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 41
+    },
+    "wiki_creature_text": "Magma Elemental",
+    "wiki_growth": 4,
+    "wiki_name": "Upg. Altar of Earth",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingUpLvl6": {
+    "cost": {
+     "crystal": 3,
+     "gems": 3,
+     "gold": 3000,
+     "mercury": 3,
+     "sulfur": 3
+    },
+    "creature": "magicElemental",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "magicElemental",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl6",
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 42
+    },
+    "wiki_creature_text": "Magic Elemental",
+    "wiki_growth": 2,
+    "wiki_name": "Upg. Altar of Thought",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "dwellingUpLvl7": {
+    "cost": {
+     "gold": 15000,
+     "mercury": 10,
+     "ore": 10,
+     "wood": 20
+    },
+    "creature": "phoenix",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "phoenix",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl7"
+    ],
+    "vcmi_extra": {
+     "id": 43
+    },
+    "wiki_creature_text": "Phoenix",
+    "wiki_growth": 2,
+    "wiki_name": "Upg. Pyre",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   "extraCapitol": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "extraCapitol",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "capitol"
+    ],
+    "vcmi_extra": {
+     "id": 29,
+     "mode": "auto"
+    },
+    "wiki_name": "extraCapitol",
+    "wiki_page": ""
+   },
+   "extraCityHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "extraCityHall",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 28,
+     "mode": "auto"
+    },
+    "wiki_name": "extraCityHall",
+    "wiki_page": ""
+   },
+   "extraTownHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "extraTownHall",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 27,
+     "mode": "auto"
+    },
+    "wiki_name": "extraTownHall",
+    "wiki_page": ""
+   },
+   "fort": {
+    "cost": {
+     "gold": 5000,
+     "ore": 20,
+     "wood": 20
+    },
+    "growth_bonus": null,
+    "key": "fort",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 7
+    },
+    "wiki_name": "fort",
+    "wiki_page": "Fort"
+   },
+   "grail": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "grail",
+    "kind": "special",
+    "produce": {
+     "gold": 5000
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 26,
+     "mode": "grail",
+     "produce": {
+      "gold": 5000
+     }
+    },
+    "wiki_name": "grail",
+    "wiki_page": ""
+   },
+   "horde1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 18
+    },
+    "wiki_name": "horde1",
+    "wiki_page": ""
+   },
+   "horde1Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl1",
+     "horde1"
+    ],
+    "vcmi_extra": {
+     "id": 19,
+     "mode": "auto"
+    },
+    "wiki_name": "horde1Upgr",
+    "wiki_page": ""
+   },
+   "mageGuild1": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild1",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 0
+    },
+    "wiki_name": "mageGuild1",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild2": {
+    "cost": {
+     "crystal": 4,
+     "gems": 4,
+     "gold": 1000,
+     "mercury": 4,
+     "ore": 5,
+     "sulfur": 4,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild2",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 1
+    },
+    "wiki_name": "mageGuild2",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild3": {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 1000,
+     "mercury": 6,
+     "ore": 5,
+     "sulfur": 6,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild3",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 2
+    },
+    "wiki_name": "mageGuild3",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild4": {
+    "cost": {
+     "crystal": 8,
+     "gems": 8,
+     "gold": 1000,
+     "mercury": 8,
+     "ore": 5,
+     "sulfur": 8,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild4",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild3"
+    ],
+    "vcmi_extra": {
+     "id": 3
+    },
+    "wiki_name": "mageGuild4",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild5": {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 1000,
+     "mercury": 10,
+     "ore": 5,
+     "sulfur": 10,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild5",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild4"
+    ],
+    "vcmi_extra": {
+     "id": 4
+    },
+    "wiki_name": "mageGuild5",
+    "wiki_page": "Mage_Guild"
+   },
+   "marketplace": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "marketplace",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 14,
+     "marketModes": [
+      "resource-resource",
+      "resource-player"
+     ]
+    },
+    "wiki_name": "marketplace",
+    "wiki_page": "Marketplace"
+   },
+   "resourceSilo": {
+    "cost": {
+     "gold": 5000,
+     "ore": 5
+    },
+    "growth_bonus": null,
+    "key": "resourceSilo",
+    "kind": "common",
+    "produce": {
+     "mercury": 1
+    },
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "id": 15,
+     "produce": {
+      "mercury": 1
+     }
+    },
+    "wiki_name": "resourceSilo",
+    "wiki_page": "Resource_Silo"
+   },
+   "ship": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "ship",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "shipyard"
+    ],
+    "vcmi_extra": {
+     "id": 20
+    },
+    "wiki_name": "ship",
+    "wiki_page": ""
+   },
+   "shipyard": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "shipyard",
+    "kind": "special",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 6
+    },
+    "wiki_name": "shipyard",
+    "wiki_page": ""
+   },
+   "special1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "marketModes": [
+      "resource-artifact",
+      "artifact-resource"
+     ]
+    },
+    "wiki_name": "special1",
+    "wiki_page": ""
+   },
+   "special2": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "marketModes": [
+      "resource-skill"
+     ]
+    },
+    "wiki_name": "special2",
+    "wiki_page": ""
+   },
+   "tavern": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "tavern",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "MORALE",
+       "val": 1
+      },
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "THIEVES_GUILD_ACCESS",
+       "val": 1
+      }
+     ],
+     "id": 5
+    },
+    "wiki_name": "tavern",
+    "wiki_page": "Tavern"
+   },
+   "townHall": {
+    "cost": {
+     "gold": 2500
+    },
+    "growth_bonus": null,
+    "key": "townHall",
+    "kind": "common",
+    "produce": {
+     "gold": 1000
+    },
+    "requires": [
+     "tavern",
+     "villageHall"
+    ],
+    "vcmi_extra": {
+     "id": 11,
+     "produce": {
+      "gold": 1000
+     }
+    },
+    "wiki_name": "townHall",
+    "wiki_page": "Village_Hall"
+   },
+   "villageHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "villageHall",
+    "kind": "common",
+    "produce": {
+     "gold": 500
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 10,
+     "mode": "auto",
+     "produce": {
+      "gold": 500
+     }
+    },
+    "wiki_name": "villageHall",
+    "wiki_page": "Village_Hall"
+   }
+  },
+  "dwelling_table_raw": [
+   {
+    "cost": {
+     "gold": 300,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Pixie",
+    "growth": 20,
+    "requirements_text": "• Fort",
+    "wiki_name": "Magic Lantern",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000
+    },
+    "creature_text": "Sprite",
+    "growth": 20,
+    "requirements_text": "• Magic Lantern",
+    "wiki_name": "Upg. Magic Lantern",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500,
+     "ore": 5
+    },
+    "creature_text": "Air Elemental",
+    "growth": 6,
+    "requirements_text": "• Magic Lantern • Mage Guild Level 1",
+    "wiki_name": "Altar of Air",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gems": 2,
+     "gold": 1500,
+     "mercury": 2,
+     "wood": 2
+    },
+    "creature_text": "Storm Elemental",
+    "growth": 6,
+    "requirements_text": "• Altar of Air",
+    "wiki_name": "Upg. Altar of Air",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500,
+     "ore": 5
+    },
+    "creature_text": "Water Elemental",
+    "growth": 6,
+    "requirements_text": "• Magic Lantern • Mage Guild Level 1",
+    "wiki_name": "Altar of Water",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "mercury": 5,
+     "ore": 5
+    },
+    "creature_text": "Ice Elemental",
+    "growth": 6,
+    "requirements_text": "• Altar of Water",
+    "wiki_name": "Upg. Altar of Water",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Fire Elemental",
+    "growth": 5,
+    "requirements_text": "• Altar of Air",
+    "wiki_name": "Altar of Fire",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "mercury": 5,
+     "ore": 5
+    },
+    "creature_text": "Energy Elemental",
+    "growth": 5,
+    "requirements_text": "• Altar of Fire • Upg. Altar of Air",
+    "wiki_name": "Upg. Altar of Fire",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 10
+    },
+    "creature_text": "Earth Elemental",
+    "growth": 4,
+    "requirements_text": "• Altar of Water",
+    "wiki_name": "Altar of Earth",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "sulfur": 5
+    },
+    "creature_text": "Magma Elemental",
+    "growth": 4,
+    "requirements_text": "• Altar of Earth",
+    "wiki_name": "Upg. Altar of Earth",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 2,
+     "gems": 2,
+     "gold": 3000,
+     "mercury": 2,
+     "ore": 5,
+     "sulfur": 2,
+     "wood": 5
+    },
+    "creature_text": "Psychic Elemental",
+    "growth": 2,
+    "requirements_text": "• Altar of Earth • Altar of Fire",
+    "wiki_name": "Altar of Thought",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 3,
+     "gems": 3,
+     "gold": 3000,
+     "mercury": 3,
+     "sulfur": 3
+    },
+    "creature_text": "Magic Elemental",
+    "growth": 2,
+    "requirements_text": "• Altar of Thought • Mage Guild Level 2",
+    "wiki_name": "Upg. Altar of Thought",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 10000,
+     "mercury": 10,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature_text": "Firebird",
+    "growth": 2,
+    "requirements_text": "• Altar of Thought",
+    "wiki_name": "Pyre",
+    "wiki_page": "Conflux_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 15000,
+     "mercury": 10,
+     "ore": 10,
+     "wood": 20
+    },
+    "creature_text": "Phoenix",
+    "growth": 2,
+    "requirements_text": "• Pyre",
+    "wiki_name": "Upg. Pyre",
+    "wiki_page": "Conflux_creature_dwellings"
+   }
+  ],
+  "faction": "conflux"
+ },
+ "dungeon": {
+  "buildings": {
+   "blacksmith": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "blacksmith",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 16,
+     "warMachine": "ballista"
+    },
+    "wiki_name": "blacksmith",
+    "wiki_page": "Blacksmith"
+   },
+   "capitol": {
+    "cost": {
+     "gold": 10000
+    },
+    "growth_bonus": null,
+    "key": "capitol",
+    "kind": "common",
+    "produce": {
+     "gold": 4000
+    },
+    "requires": [
+     "castle",
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 13,
+     "produce": {
+      "gold": 4000
+     }
+    },
+    "wiki_name": "capitol",
+    "wiki_page": "Village_Hall"
+   },
+   "castle": {
+    "cost": {
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "growth_bonus": 1.0,
+    "key": "castle",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "citadel"
+    ],
+    "vcmi_extra": {
+     "id": 9
+    },
+    "wiki_name": "castle",
+    "wiki_page": "Fort"
+   },
+   "citadel": {
+    "cost": {
+     "gold": 2500,
+     "ore": 5
+    },
+    "growth_bonus": 0.5,
+    "key": "citadel",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 8
+    },
+    "wiki_name": "citadel",
+    "wiki_page": "Fort"
+   },
+   "cityHall": {
+    "cost": {
+     "gold": 5000
+    },
+    "growth_bonus": null,
+    "key": "cityHall",
+    "kind": "common",
+    "produce": {
+     "gold": 2000
+    },
+    "requires": [
+     "blacksmith",
+     "mageGuild1",
+     "marketplace",
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 12,
+     "produce": {
+      "gold": 2000
+     }
+    },
+    "wiki_name": "cityHall",
+    "wiki_page": "Village_Hall"
+   },
+   "dwellingLvl1": {
+    "cost": {
+     "gold": 400,
+     "wood": 10
+    },
+    "creature": "troglodyte",
+    "is_upgrade": false,
+    "key": "dwellingLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "troglodyte",
+     "per_week": 14
+    },
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 30
+    },
+    "wiki_creature_text": "Troglodyte",
+    "wiki_growth": 14,
+    "wiki_name": "Warren",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingLvl2": {
+    "cost": {
+     "gold": 1000
+    },
+    "creature": "harpy",
+    "is_upgrade": false,
+    "key": "dwellingLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "harpy",
+     "per_week": 8
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 31
+    },
+    "wiki_creature_text": "Harpy",
+    "wiki_growth": 8,
+    "wiki_name": "Harpy Loft",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingLvl3": {
+    "cost": {
+     "crystal": 1,
+     "gems": 1,
+     "gold": 1000,
+     "mercury": 1,
+     "ore": 1,
+     "sulfur": 1,
+     "wood": 1
+    },
+    "creature": "beholder",
+    "is_upgrade": false,
+    "key": "dwellingLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "beholder",
+     "per_week": 7
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 32
+    },
+    "wiki_creature_text": "Beholder",
+    "wiki_growth": 7,
+    "wiki_name": "Pillar of Eyes",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingLvl4": {
+    "cost": {
+     "gold": 2000,
+     "ore": 10,
+     "wood": 5
+    },
+    "creature": "medusa",
+    "is_upgrade": false,
+    "key": "dwellingLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "medusa",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl2",
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 33
+    },
+    "wiki_creature_text": "Medusa",
+    "wiki_growth": 4,
+    "wiki_name": "Chapel of Stilled Voices",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingLvl5": {
+    "cost": {
+     "gems": 10,
+     "gold": 4000,
+     "ore": 10
+    },
+    "creature": "minotaur",
+    "is_upgrade": false,
+    "key": "dwellingLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "minotaur",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 34
+    },
+    "wiki_creature_text": "Minotaur",
+    "wiki_growth": 3,
+    "wiki_name": "Labyrinth",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingLvl6": {
+    "cost": {
+     "gold": 5000,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5,
+     "wood": 5
+    },
+    "creature": "manticore",
+    "is_upgrade": false,
+    "key": "dwellingLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "manticore",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 35
+    },
+    "wiki_creature_text": "Manticore",
+    "wiki_growth": 2,
+    "wiki_name": "Manticore Lair",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingLvl7": {
+    "cost": {
+     "gold": 15000,
+     "ore": 15,
+     "sulfur": 20,
+     "wood": 15
+    },
+    "creature": "redDragon",
+    "is_upgrade": false,
+    "key": "dwellingLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "redDragon",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl5",
+     "dwellingLvl6",
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 36
+    },
+    "wiki_creature_text": "Red Dragon",
+    "wiki_growth": 1,
+    "wiki_name": "Dragon Cave",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingUpLvl1": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature": "infernalTroglodyte",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "infernalTroglodyte",
+     "per_week": 14
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 37
+    },
+    "wiki_creature_text": "Infernal Troglodyte",
+    "wiki_growth": 14,
+    "wiki_name": "Upg. Warren",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingUpLvl2": {
+    "cost": {
+     "crystal": 2,
+     "gold": 1000,
+     "sulfur": 2
+    },
+    "creature": "harpyHag",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "harpyHag",
+     "per_week": 8
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 38
+    },
+    "wiki_creature_text": "Harpy Hag",
+    "wiki_growth": 8,
+    "wiki_name": "Upg. Harpy Loft",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingUpLvl3": {
+    "cost": {
+     "crystal": 1,
+     "gems": 1,
+     "gold": 1000,
+     "mercury": 1,
+     "ore": 1,
+     "sulfur": 1,
+     "wood": 1
+    },
+    "creature": "evilEye",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "evilEye",
+     "per_week": 7
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 39
+    },
+    "wiki_creature_text": "Evil Eye",
+    "wiki_growth": 7,
+    "wiki_name": "Upg. Pillar of Eyes",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingUpLvl4": {
+    "cost": {
+     "gold": 1500,
+     "wood": 5
+    },
+    "creature": "medusaQueen",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "medusaQueen",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 40
+    },
+    "wiki_creature_text": "Medusa Queen",
+    "wiki_growth": 4,
+    "wiki_name": "Upg. Chapel of Stilled Voices",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingUpLvl5": {
+    "cost": {
+     "gems": 5,
+     "gold": 3000,
+     "ore": 5
+    },
+    "creature": "minotaurKing",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "minotaurKing",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 41
+    },
+    "wiki_creature_text": "Minotaur King",
+    "wiki_growth": 3,
+    "wiki_name": "Upg. Labyrinth",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingUpLvl6": {
+    "cost": {
+     "gold": 3000,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5,
+     "wood": 5
+    },
+    "creature": "scorpicore",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "scorpicore",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 42
+    },
+    "wiki_creature_text": "Scorpicore",
+    "wiki_growth": 2,
+    "wiki_name": "Upg. Manticore Lair",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "dwellingUpLvl7": {
+    "cost": {
+     "gold": 15000,
+     "ore": 15,
+     "sulfur": 20,
+     "wood": 15
+    },
+    "creature": "blackDragon",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "blackDragon",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl7",
+     "mageGuild3"
+    ],
+    "vcmi_extra": {
+     "id": 43
+    },
+    "wiki_creature_text": "Black Dragon",
+    "wiki_growth": 1,
+    "wiki_name": "Upg. Dragon Cave",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   "fort": {
+    "cost": {
+     "gold": 5000,
+     "ore": 20,
+     "wood": 20
+    },
+    "growth_bonus": null,
+    "key": "fort",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 7
+    },
+    "wiki_name": "fort",
+    "wiki_page": "Fort"
+   },
+   "grail": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "grail",
+    "kind": "special",
+    "produce": {
+     "gold": 5000
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "subtype": "primarySkill.spellpower",
+       "type": "PRIMARY_SKILL",
+       "val": 12
+      }
+     ],
+     "id": 26,
+     "mode": "grail",
+     "produce": {
+      "gold": 5000
+     }
+    },
+    "wiki_name": "grail",
+    "wiki_page": ""
+   },
+   "horde1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 18
+    },
+    "wiki_name": "horde1",
+    "wiki_page": ""
+   },
+   "horde1Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl1",
+     "horde1"
+    ],
+    "vcmi_extra": {
+     "id": 19,
+     "mode": "auto"
+    },
+    "wiki_name": "horde1Upgr",
+    "wiki_page": ""
+   },
+   "mageGuild1": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild1",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 0
+    },
+    "wiki_name": "mageGuild1",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild2": {
+    "cost": {
+     "crystal": 4,
+     "gems": 4,
+     "gold": 1000,
+     "mercury": 4,
+     "ore": 5,
+     "sulfur": 4,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild2",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 1
+    },
+    "wiki_name": "mageGuild2",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild3": {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 1000,
+     "mercury": 6,
+     "ore": 5,
+     "sulfur": 6,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild3",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 2
+    },
+    "wiki_name": "mageGuild3",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild4": {
+    "cost": {
+     "crystal": 8,
+     "gems": 8,
+     "gold": 1000,
+     "mercury": 8,
+     "ore": 5,
+     "sulfur": 8,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild4",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild3"
+    ],
+    "vcmi_extra": {
+     "id": 3
+    },
+    "wiki_name": "mageGuild4",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild5": {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 1000,
+     "mercury": 10,
+     "ore": 5,
+     "sulfur": 10,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild5",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild4"
+    ],
+    "vcmi_extra": {
+     "id": 4
+    },
+    "wiki_name": "mageGuild5",
+    "wiki_page": "Mage_Guild"
+   },
+   "marketplace": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "marketplace",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 14,
+     "marketModes": [
+      "resource-resource",
+      "resource-player"
+     ]
+    },
+    "wiki_name": "marketplace",
+    "wiki_page": "Marketplace"
+   },
+   "resourceSilo": {
+    "cost": {
+     "gold": 5000,
+     "ore": 5
+    },
+    "growth_bonus": null,
+    "key": "resourceSilo",
+    "kind": "common",
+    "produce": {
+     "sulfur": 1
+    },
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "id": 15,
+     "produce": {
+      "sulfur": 1
+     }
+    },
+    "wiki_name": "resourceSilo",
+    "wiki_page": "Resource_Silo"
+   },
+   "special1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "marketModes": [
+      "resource-artifact",
+      "artifact-resource"
+     ]
+    },
+    "wiki_name": "special1",
+    "wiki_page": ""
+   },
+   "special2": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "configuration": {
+      "resetParameters": {
+       "period": 7,
+       "visitors": true
+      },
+      "rewards": [
+       {
+        "limiter": {
+         "noneOf": [
+          {
+           "manaPercentage": 200
+          }
+         ]
+        },
+        "manaPercentage": 200,
+        "message": "@core.genrltxt.579"
+       }
+      ],
+      "visitMode": "once"
+     }
+    },
+    "wiki_name": "special2",
+    "wiki_page": ""
+   },
+   "special3": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special3",
+    "kind": "special",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "type": "portalOfSummoning"
+    },
+    "wiki_name": "special3",
+    "wiki_page": ""
+   },
+   "special4": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special4",
+    "kind": "special",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "configuration": {
+      "rewards": [
+       {
+        "heroExperience": 1000,
+        "message": "@core.genrltxt.583"
+       }
+      ],
+      "visitMode": "hero"
+     }
+    },
+    "wiki_name": "special4",
+    "wiki_page": ""
+   },
+   "tavern": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "tavern",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "MORALE",
+       "val": 1
+      },
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "THIEVES_GUILD_ACCESS",
+       "val": 1
+      }
+     ],
+     "id": 5
+    },
+    "wiki_name": "tavern",
+    "wiki_page": "Tavern"
+   },
+   "townHall": {
+    "cost": {
+     "gold": 2500
+    },
+    "growth_bonus": null,
+    "key": "townHall",
+    "kind": "common",
+    "produce": {
+     "gold": 1000
+    },
+    "requires": [
+     "tavern",
+     "villageHall"
+    ],
+    "vcmi_extra": {
+     "id": 11,
+     "produce": {
+      "gold": 1000
+     }
+    },
+    "wiki_name": "townHall",
+    "wiki_page": "Village_Hall"
+   },
+   "villageHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "villageHall",
+    "kind": "common",
+    "produce": {
+     "gold": 500
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 10,
+     "mode": "auto",
+     "produce": {
+      "gold": 500
+     }
+    },
+    "wiki_name": "villageHall",
+    "wiki_page": "Village_Hall"
+   }
+  },
+  "dwelling_table_raw": [
+   {
+    "cost": {
+     "gold": 400,
+     "wood": 10
+    },
+    "creature_text": "Troglodyte",
+    "growth": 14,
+    "requirements_text": "• Fort",
+    "wiki_name": "Warren",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature_text": "Infernal Troglodyte",
+    "growth": 14,
+    "requirements_text": "• Warren",
+    "wiki_name": "Upg. Warren",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000
+    },
+    "creature_text": "Harpy",
+    "growth": 8,
+    "requirements_text": "• Warren",
+    "wiki_name": "Harpy Loft",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 2,
+     "gold": 1000,
+     "sulfur": 2
+    },
+    "creature_text": "Harpy Hag",
+    "growth": 8,
+    "requirements_text": "• Harpy Loft",
+    "wiki_name": "Upg. Harpy Loft",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 1,
+     "gems": 1,
+     "gold": 1000,
+     "mercury": 1,
+     "ore": 1,
+     "sulfur": 1,
+     "wood": 1
+    },
+    "creature_text": "Beholder",
+    "growth": 7,
+    "requirements_text": "• Warren",
+    "wiki_name": "Pillar of Eyes",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 1,
+     "gems": 1,
+     "gold": 1000,
+     "mercury": 1,
+     "ore": 1,
+     "sulfur": 1,
+     "wood": 1
+    },
+    "creature_text": "Evil Eye",
+    "growth": 7,
+    "requirements_text": "• Pillar of Eyes",
+    "wiki_name": "Upg. Pillar of Eyes",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 10,
+     "wood": 5
+    },
+    "creature_text": "Medusa",
+    "growth": 4,
+    "requirements_text": "• Harpy Loft • Pillar or Eyes",
+    "wiki_name": "Chapel of Stilled Voices",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500,
+     "wood": 5
+    },
+    "creature_text": "Medusa Queen",
+    "growth": 4,
+    "requirements_text": "• Chapel of Stilled Voices",
+    "wiki_name": "Upg. Chapel of Stilled Voices",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gems": 10,
+     "gold": 4000,
+     "ore": 10
+    },
+    "creature_text": "Minotaur",
+    "growth": 3,
+    "requirements_text": "• Chapel of Stilled Voices",
+    "wiki_name": "Labyrinth",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gems": 5,
+     "gold": 3000,
+     "ore": 5
+    },
+    "creature_text": "Minotaur King",
+    "growth": 3,
+    "requirements_text": "• Labyrinth",
+    "wiki_name": "Upg. Labyrinth",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 5000,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5,
+     "wood": 5
+    },
+    "creature_text": "Manticore",
+    "growth": 2,
+    "requirements_text": "• Chapel of Stilled Voices",
+    "wiki_name": "Manticore Lair",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 3000,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5,
+     "wood": 5
+    },
+    "creature_text": "Scorpicore",
+    "growth": 2,
+    "requirements_text": "• Manticore Lair",
+    "wiki_name": "Upg. Manticore Lair",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 15000,
+     "ore": 15,
+     "sulfur": 20,
+     "wood": 15
+    },
+    "creature_text": "Red Dragon",
+    "growth": 1,
+    "requirements_text": "• Mage Guild Level 2 • Labyrinth • Manticore Lair",
+    "wiki_name": "Dragon Cave",
+    "wiki_page": "Dungeon_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 15000,
+     "ore": 15,
+     "sulfur": 20,
+     "wood": 15
+    },
+    "creature_text": "Black Dragon",
+    "growth": 1,
+    "requirements_text": "• Dragon Cave • Mage Guild Level 3",
+    "wiki_name": "Upg. Dragon Cave",
+    "wiki_page": "Dungeon_creature_dwellings"
+   }
+  ],
+  "faction": "dungeon"
+ },
+ "fortress": {
+  "buildings": {
+   "blacksmith": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "blacksmith",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 16,
+     "warMachine": "firstAidTent"
+    },
+    "wiki_name": "blacksmith",
+    "wiki_page": "Blacksmith"
+   },
+   "capitol": {
+    "cost": {
+     "gold": 10000
+    },
+    "growth_bonus": null,
+    "key": "capitol",
+    "kind": "common",
+    "produce": {
+     "gold": 4000
+    },
+    "requires": [
+     "castle",
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 13,
+     "produce": {
+      "gold": 4000
+     }
+    },
+    "wiki_name": "capitol",
+    "wiki_page": "Village_Hall"
+   },
+   "castle": {
+    "cost": {
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "growth_bonus": 1.0,
+    "key": "castle",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "citadel"
+    ],
+    "vcmi_extra": {
+     "id": 9
+    },
+    "wiki_name": "castle",
+    "wiki_page": "Fort"
+   },
+   "citadel": {
+    "cost": {
+     "gold": 2500,
+     "ore": 5
+    },
+    "growth_bonus": 0.5,
+    "key": "citadel",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 8
+    },
+    "wiki_name": "citadel",
+    "wiki_page": "Fort"
+   },
+   "cityHall": {
+    "cost": {
+     "gold": 5000
+    },
+    "growth_bonus": null,
+    "key": "cityHall",
+    "kind": "common",
+    "produce": {
+     "gold": 2000
+    },
+    "requires": [
+     "blacksmith",
+     "mageGuild1",
+     "marketplace",
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 12,
+     "produce": {
+      "gold": 2000
+     }
+    },
+    "wiki_name": "cityHall",
+    "wiki_page": "Village_Hall"
+   },
+   "dwellingLvl1": {
+    "cost": {
+     "gold": 400,
+     "wood": 10
+    },
+    "creature": "gnoll",
+    "is_upgrade": false,
+    "key": "dwellingLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "gnoll",
+     "per_week": 12
+    },
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 30
+    },
+    "wiki_creature_text": "Gnoll",
+    "wiki_growth": 12,
+    "wiki_name": "Gnoll Hut",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingLvl2": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature": "lizardman",
+    "is_upgrade": false,
+    "key": "dwellingLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "lizardman",
+     "per_week": 9
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 31
+    },
+    "wiki_creature_text": "Lizardman",
+    "wiki_growth": 9,
+    "wiki_name": "Lizard Den",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingLvl3": {
+    "cost": {
+     "gold": 1000,
+     "mercury": 2,
+     "sulfur": 2,
+     "wood": 5
+    },
+    "creature": "serpentFly",
+    "is_upgrade": false,
+    "key": "dwellingLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "serpentFly",
+     "per_week": 8
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 32
+    },
+    "wiki_creature_text": "Serpent Fly",
+    "wiki_growth": 8,
+    "wiki_name": "Serpent Fly Hive",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingLvl4": {
+    "cost": {
+     "gold": 2000,
+     "ore": 10,
+     "wood": 5
+    },
+    "creature": "basilisk",
+    "is_upgrade": false,
+    "key": "dwellingLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "basilisk",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 33
+    },
+    "wiki_creature_text": "Basilisk",
+    "wiki_growth": 4,
+    "wiki_name": "Basilisk Pit",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingLvl5": {
+    "cost": {
+     "gold": 2500,
+     "mercury": 5,
+     "ore": 10,
+     "sulfur": 5,
+     "wood": 10
+    },
+    "creature": "gorgon",
+    "is_upgrade": false,
+    "key": "dwellingLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "gorgon",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl2",
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 34
+    },
+    "wiki_creature_text": "Gorgon",
+    "wiki_growth": 3,
+    "wiki_name": "Gorgon Lair",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingLvl6": {
+    "cost": {
+     "gold": 3500,
+     "wood": 15
+    },
+    "creature": "wyvern",
+    "is_upgrade": false,
+    "key": "dwellingLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "wyvern",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 35
+    },
+    "wiki_creature_text": "Wyvern",
+    "wiki_growth": 2,
+    "wiki_name": "Wyvern Nest",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingLvl7": {
+    "cost": {
+     "gold": 10000,
+     "ore": 10,
+     "sulfur": 10,
+     "wood": 10
+    },
+    "creature": "hydra",
+    "is_upgrade": false,
+    "key": "dwellingLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "hydra",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl4",
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 36
+    },
+    "wiki_creature_text": "Hydra",
+    "wiki_growth": 1,
+    "wiki_name": "Hydra Pond",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingUpLvl1": {
+    "cost": {
+     "gold": 1000,
+     "wood": 10
+    },
+    "creature": "gnollMarauder",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "gnollMarauder",
+     "per_week": 12
+    },
+    "requires": [
+     "dwellingLvl1",
+     "tavern"
+    ],
+    "vcmi_extra": {
+     "id": 37
+    },
+    "wiki_creature_text": "Gnoll Marauder",
+    "wiki_growth": 12,
+    "wiki_name": "Upg. Gnoll Hut",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingUpLvl2": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature": "lizardWarrior",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "lizardWarrior",
+     "per_week": 9
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 38
+    },
+    "wiki_creature_text": "Lizard Warrior",
+    "wiki_growth": 9,
+    "wiki_name": "Upg. Lizard Den",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingUpLvl3": {
+    "cost": {
+     "gold": 1000,
+     "mercury": 2,
+     "sulfur": 2
+    },
+    "creature": "fireDragonFly",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "fireDragonFly",
+     "per_week": 8
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 39
+    },
+    "wiki_creature_text": "Dragon Fly",
+    "wiki_growth": 8,
+    "wiki_name": "Upg. Serpent Fly Hive",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingUpLvl4": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "greaterBasilisk",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "greaterBasilisk",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 40
+    },
+    "wiki_creature_text": "Greater Basilisk",
+    "wiki_growth": 4,
+    "wiki_name": "Upg. Basilisk Pit",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingUpLvl5": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "mightyGorgon",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "mightyGorgon",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl5",
+     "resourceSilo"
+    ],
+    "vcmi_extra": {
+     "id": 41
+    },
+    "wiki_creature_text": "Mighty Gorgon",
+    "wiki_growth": 3,
+    "wiki_name": "Upg. Gorgon Lair",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingUpLvl6": {
+    "cost": {
+     "gold": 3000,
+     "mercury": 10,
+     "wood": 10
+    },
+    "creature": "wyvernMonarch",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "wyvernMonarch",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 42
+    },
+    "wiki_creature_text": "Wyvern Monarch",
+    "wiki_growth": 2,
+    "wiki_name": "Upg. Wyvern Nest",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "dwellingUpLvl7": {
+    "cost": {
+     "gold": 15000,
+     "ore": 10,
+     "sulfur": 20,
+     "wood": 10
+    },
+    "creature": "chaosHydra",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "chaosHydra",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl7"
+    ],
+    "vcmi_extra": {
+     "id": 43
+    },
+    "wiki_creature_text": "Chaos Hydra",
+    "wiki_growth": 1,
+    "wiki_name": "Upg. Hydra Pond",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   "extraCapitol": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "extraCapitol",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "capitol"
+    ],
+    "vcmi_extra": {
+     "id": 29,
+     "mode": "auto"
+    },
+    "wiki_name": "extraCapitol",
+    "wiki_page": ""
+   },
+   "fort": {
+    "cost": {
+     "gold": 5000,
+     "ore": 20,
+     "wood": 20
+    },
+    "growth_bonus": null,
+    "key": "fort",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 7
+    },
+    "wiki_name": "fort",
+    "wiki_page": "Fort"
+   },
+   "grail": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "grail",
+    "kind": "special",
+    "produce": {
+     "gold": 5000
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "subtype": "primarySkill.attack",
+       "type": "PRIMARY_SKILL",
+       "val": 10
+      },
+      {
+       "subtype": "primarySkill.defence",
+       "type": "PRIMARY_SKILL",
+       "val": 10
+      }
+     ],
+     "id": 26,
+     "mode": "grail",
+     "produce": {
+      "gold": 5000
+     }
+    },
+    "wiki_name": "grail",
+    "wiki_page": ""
+   },
+   "horde1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 18
+    },
+    "wiki_name": "horde1",
+    "wiki_page": ""
+   },
+   "horde1Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl1",
+     "horde1"
+    ],
+    "vcmi_extra": {
+     "id": 19,
+     "mode": "auto"
+    },
+    "wiki_name": "horde1Upgr",
+    "wiki_page": ""
+   },
+   "mageGuild1": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild1",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 0
+    },
+    "wiki_name": "mageGuild1",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild2": {
+    "cost": {
+     "crystal": 4,
+     "gems": 4,
+     "gold": 1000,
+     "mercury": 4,
+     "ore": 5,
+     "sulfur": 4,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild2",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 1
+    },
+    "wiki_name": "mageGuild2",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild3": {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 1000,
+     "mercury": 6,
+     "ore": 5,
+     "sulfur": 6,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild3",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 2
+    },
+    "wiki_name": "mageGuild3",
+    "wiki_page": "Mage_Guild"
+   },
+   "marketplace": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "marketplace",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 14,
+     "marketModes": [
+      "resource-resource",
+      "resource-player"
+     ]
+    },
+    "wiki_name": "marketplace",
+    "wiki_page": "Marketplace"
+   },
+   "resourceSilo": {
+    "cost": {
+     "gold": 5000,
+     "ore": 5
+    },
+    "growth_bonus": null,
+    "key": "resourceSilo",
+    "kind": "common",
+    "produce": {
+     "ore": 1,
+     "wood": 1
+    },
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "id": 15,
+     "produce": {
+      "ore": 1,
+      "wood": 1
+     }
+    },
+    "wiki_name": "resourceSilo",
+    "wiki_page": "Resource_Silo"
+   },
+   "ship": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "ship",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "shipyard"
+    ],
+    "vcmi_extra": {
+     "id": 20
+    },
+    "wiki_name": "ship",
+    "wiki_page": ""
+   },
+   "shipyard": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "shipyard",
+    "kind": "special",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 6
+    },
+    "wiki_name": "shipyard",
+    "wiki_page": ""
+   },
+   "special1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "special2",
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "configuration": {
+      "rewards": [
+       {
+        "message": "@core.genrltxt.585",
+        "primary": {
+         "defence": 1
+        }
+       }
+      ],
+      "visitMode": "hero"
+     }
+    },
+    "wiki_name": "special1",
+    "wiki_page": ""
+   },
+   "special2": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "subtype": "primarySkill.attack",
+       "type": "PRIMARY_SKILL",
+       "val": 2
+      }
+     ]
+    },
+    "wiki_name": "special2",
+    "wiki_page": ""
+   },
+   "special3": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special3",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "special2"
+    ],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "subtype": "primarySkill.defence",
+       "type": "PRIMARY_SKILL",
+       "val": 2
+      }
+     ]
+    },
+    "wiki_name": "special3",
+    "wiki_page": ""
+   },
+   "tavern": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "tavern",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "MORALE",
+       "val": 1
+      },
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "THIEVES_GUILD_ACCESS",
+       "val": 1
+      }
+     ],
+     "id": 5
+    },
+    "wiki_name": "tavern",
+    "wiki_page": "Tavern"
+   },
+   "townHall": {
+    "cost": {
+     "gold": 2500
+    },
+    "growth_bonus": null,
+    "key": "townHall",
+    "kind": "common",
+    "produce": {
+     "gold": 1000
+    },
+    "requires": [
+     "tavern",
+     "villageHall"
+    ],
+    "vcmi_extra": {
+     "id": 11,
+     "produce": {
+      "gold": 1000
+     }
+    },
+    "wiki_name": "townHall",
+    "wiki_page": "Village_Hall"
+   },
+   "villageHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "villageHall",
+    "kind": "common",
+    "produce": {
+     "gold": 500
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 10,
+     "mode": "auto",
+     "produce": {
+      "gold": 500
+     }
+    },
+    "wiki_name": "villageHall",
+    "wiki_page": "Village_Hall"
+   }
+  },
+  "dwelling_table_raw": [
+   {
+    "cost": {
+     "gold": 400,
+     "wood": 10
+    },
+    "creature_text": "Gnoll",
+    "growth": 12,
+    "requirements_text": "• Fort",
+    "wiki_name": "Gnoll Hut",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "wood": 10
+    },
+    "creature_text": "Gnoll Marauder",
+    "growth": 12,
+    "requirements_text": "• Gnoll Hut • Tavern",
+    "wiki_name": "Upg. Gnoll Hut",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature_text": "Lizardman",
+    "growth": 9,
+    "requirements_text": "• Gnoll Hut",
+    "wiki_name": "Lizard Den",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature_text": "Lizard Warrior",
+    "growth": 9,
+    "requirements_text": "• Lizard Den",
+    "wiki_name": "Upg. Lizard Den",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "mercury": 2,
+     "sulfur": 2,
+     "wood": 5
+    },
+    "creature_text": "Serpent Fly",
+    "growth": 8,
+    "requirements_text": "• Gnoll Hut",
+    "wiki_name": "Serpent Fly Hive",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "mercury": 2,
+     "sulfur": 2
+    },
+    "creature_text": "Dragon Fly",
+    "growth": 8,
+    "requirements_text": "• Serpent Fly Hive",
+    "wiki_name": "Upg. Serpent Fly Hive",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 10,
+     "wood": 5
+    },
+    "creature_text": "Basilisk",
+    "growth": 4,
+    "requirements_text": "• Serpent Fly Hive",
+    "wiki_name": "Basilisk Pit",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Greater Basilisk",
+    "growth": 4,
+    "requirements_text": "• Basilisk Pit",
+    "wiki_name": "Upg. Basilisk Pit",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2500,
+     "mercury": 5,
+     "ore": 10,
+     "sulfur": 5,
+     "wood": 10
+    },
+    "creature_text": "Gorgon",
+    "growth": 3,
+    "requirements_text": "• Lizard Den • Serpent Fly Hive",
+    "wiki_name": "Gorgon Lair",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Mighty Gorgon",
+    "growth": 3,
+    "requirements_text": "• Gorgon Lair • Resource Silo",
+    "wiki_name": "Upg. Gorgon Lair",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 3500,
+     "wood": 15
+    },
+    "creature_text": "Wyvern",
+    "growth": 2,
+    "requirements_text": "• Lizard Den",
+    "wiki_name": "Wyvern Nest",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 3000,
+     "mercury": 10,
+     "wood": 10
+    },
+    "creature_text": "Wyvern Monarch",
+    "growth": 2,
+    "requirements_text": "• Wyvern Nest",
+    "wiki_name": "Upg. Wyvern Nest",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 10000,
+     "ore": 10,
+     "sulfur": 10,
+     "wood": 10
+    },
+    "creature_text": "Hydra",
+    "growth": 1,
+    "requirements_text": "• Basilisk Pit • Wyvern Lair",
+    "wiki_name": "Hydra Pond",
+    "wiki_page": "Fortress_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 15000,
+     "ore": 10,
+     "sulfur": 20,
+     "wood": 10
+    },
+    "creature_text": "Chaos Hydra",
+    "growth": 1,
+    "requirements_text": "• Hydra Pond",
+    "wiki_name": "Upg. Hydra Pond",
+    "wiki_page": "Fortress_creature_dwellings"
+   }
+  ],
+  "faction": "fortress"
+ },
+ "inferno": {
+  "buildings": {
+   "blacksmith": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "blacksmith",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 16,
+     "warMachine": "ammoCart"
+    },
+    "wiki_name": "blacksmith",
+    "wiki_page": "Blacksmith"
+   },
+   "capitol": {
+    "cost": {
+     "gold": 10000
+    },
+    "growth_bonus": null,
+    "key": "capitol",
+    "kind": "common",
+    "produce": {
+     "gold": 4000
+    },
+    "requires": [
+     "castle",
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 13,
+     "produce": {
+      "gold": 4000
+     }
+    },
+    "wiki_name": "capitol",
+    "wiki_page": "Village_Hall"
+   },
+   "castle": {
+    "cost": {
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "growth_bonus": 1.0,
+    "key": "castle",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "citadel"
+    ],
+    "vcmi_extra": {
+     "id": 9
+    },
+    "wiki_name": "castle",
+    "wiki_page": "Fort"
+   },
+   "citadel": {
+    "cost": {
+     "gold": 2500,
+     "ore": 5
+    },
+    "growth_bonus": 0.5,
+    "key": "citadel",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 8
+    },
+    "wiki_name": "citadel",
+    "wiki_page": "Fort"
+   },
+   "cityHall": {
+    "cost": {
+     "gold": 5000
+    },
+    "growth_bonus": null,
+    "key": "cityHall",
+    "kind": "common",
+    "produce": {
+     "gold": 2000
+    },
+    "requires": [
+     "blacksmith",
+     "mageGuild1",
+     "marketplace",
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 12,
+     "produce": {
+      "gold": 2000
+     }
+    },
+    "wiki_name": "cityHall",
+    "wiki_page": "Village_Hall"
+   },
+   "dwellingLvl1": {
+    "cost": {
+     "gold": 300,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "imp",
+    "is_upgrade": false,
+    "key": "dwellingLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "imp",
+     "per_week": 15
+    },
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 30
+    },
+    "wiki_creature_text": "Imp",
+    "wiki_growth": 15,
+    "wiki_name": "Imp Crucible",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingLvl2": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5
+    },
+    "creature": "gog",
+    "is_upgrade": false,
+    "key": "dwellingLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "gog",
+     "per_week": 8
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 31
+    },
+    "wiki_creature_text": "Gog",
+    "wiki_growth": 8,
+    "wiki_name": "Hall of Sins",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingLvl3": {
+    "cost": {
+     "gold": 1500,
+     "wood": 10
+    },
+    "creature": "hellHound",
+    "is_upgrade": false,
+    "key": "dwellingLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "hellHound",
+     "per_week": 5
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 32
+    },
+    "wiki_creature_text": "Hell Hound",
+    "wiki_growth": 5,
+    "wiki_name": "Kennels",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingLvl4": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "demon",
+    "is_upgrade": false,
+    "key": "dwellingLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "demon",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 33
+    },
+    "wiki_creature_text": "Demon",
+    "wiki_growth": 4,
+    "wiki_name": "Demon Gate",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingLvl5": {
+    "cost": {
+     "gold": 3000
+    },
+    "creature": "pitFiend",
+    "is_upgrade": false,
+    "key": "dwellingLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "pitFiend",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 34
+    },
+    "wiki_creature_text": "Pit Fiend",
+    "wiki_growth": 3,
+    "wiki_name": "Hell Hole",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingLvl6": {
+    "cost": {
+     "gems": 3,
+     "gold": 4000,
+     "mercury": 3,
+     "ore": 10,
+     "sulfur": 3
+    },
+    "creature": "efreet",
+    "is_upgrade": false,
+    "key": "dwellingLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "efreet",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl4",
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 35
+    },
+    "wiki_creature_text": "Efreet",
+    "wiki_growth": 2,
+    "wiki_name": "Fire Lake",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingLvl7": {
+    "cost": {
+     "gold": 15000,
+     "mercury": 20,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature": "devil",
+    "is_upgrade": false,
+    "key": "dwellingLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "devil",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl5",
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 36
+    },
+    "wiki_creature_text": "Devil",
+    "wiki_growth": 1,
+    "wiki_name": "Forsaken Palace",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingUpLvl1": {
+    "cost": {
+     "gold": 1000
+    },
+    "creature": "familiar",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "familiar",
+     "per_week": 15
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 37
+    },
+    "wiki_creature_text": "Familiar",
+    "wiki_growth": 15,
+    "wiki_name": "Upg. Imp Crucible",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingUpLvl2": {
+    "cost": {
+     "gold": 1000,
+     "mercury": 5
+    },
+    "creature": "magog",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "magog",
+     "per_week": 8
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 38
+    },
+    "wiki_creature_text": "Magog",
+    "wiki_growth": 8,
+    "wiki_name": "Upg. Hall of Sins",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingUpLvl3": {
+    "cost": {
+     "gold": 1500,
+     "sulfur": 5
+    },
+    "creature": "cerberus",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "cerberus",
+     "per_week": 5
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 39
+    },
+    "wiki_creature_text": "Cerberus",
+    "wiki_growth": 5,
+    "wiki_name": "Upg. Kennels",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingUpLvl4": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "hornedDemon",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "hornedDemon",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 40
+    },
+    "wiki_creature_text": "Horned Demon",
+    "wiki_growth": 4,
+    "wiki_name": "Upg. Demon Gate",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingUpLvl5": {
+    "cost": {
+     "gold": 3000,
+     "mercury": 5,
+     "sulfur": 5
+    },
+    "creature": "pitLord",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "pitLord",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl5",
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 41
+    },
+    "wiki_creature_text": "Pit Lord",
+    "wiki_growth": 3,
+    "wiki_name": "Upg. Hell Hole",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingUpLvl6": {
+    "cost": {
+     "gems": 5,
+     "gold": 3000,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5
+    },
+    "creature": "efreetSultan",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "efreetSultan",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 42
+    },
+    "wiki_creature_text": "Efreet Sultan",
+    "wiki_growth": 2,
+    "wiki_name": "Upg. Fire Lake",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "dwellingUpLvl7": {
+    "cost": {
+     "gold": 20000,
+     "mercury": 20,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "archDevil",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "archDevil",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl7"
+    ],
+    "vcmi_extra": {
+     "id": 43
+    },
+    "wiki_creature_text": "Arch Devil",
+    "wiki_growth": 1,
+    "wiki_name": "Upg. Forsaken Palace",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   "fort": {
+    "cost": {
+     "gold": 5000,
+     "ore": 20,
+     "wood": 20
+    },
+    "growth_bonus": null,
+    "key": "fort",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 7
+    },
+    "wiki_name": "fort",
+    "wiki_page": "Fort"
+   },
+   "grail": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "grail",
+    "kind": "special",
+    "produce": {
+     "gold": 5000
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 26,
+     "mode": "grail",
+     "produce": {
+      "gold": 5000
+     }
+    },
+    "wiki_name": "grail",
+    "wiki_page": ""
+   },
+   "horde1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 18
+    },
+    "wiki_name": "horde1",
+    "wiki_page": ""
+   },
+   "horde1Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl1",
+     "horde1"
+    ],
+    "vcmi_extra": {
+     "id": 19,
+     "mode": "auto"
+    },
+    "wiki_name": "horde1Upgr",
+    "wiki_page": ""
+   },
+   "horde2": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 24
+    },
+    "wiki_name": "horde2",
+    "wiki_page": ""
+   },
+   "horde2Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde2Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl3",
+     "horde2"
+    ],
+    "vcmi_extra": {
+     "id": 25,
+     "mode": "auto"
+    },
+    "wiki_name": "horde2Upgr",
+    "wiki_page": ""
+   },
+   "mageGuild1": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild1",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 0
+    },
+    "wiki_name": "mageGuild1",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild2": {
+    "cost": {
+     "crystal": 4,
+     "gems": 4,
+     "gold": 1000,
+     "mercury": 4,
+     "ore": 5,
+     "sulfur": 4,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild2",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 1
+    },
+    "wiki_name": "mageGuild2",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild3": {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 1000,
+     "mercury": 6,
+     "ore": 5,
+     "sulfur": 6,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild3",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 2
+    },
+    "wiki_name": "mageGuild3",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild4": {
+    "cost": {
+     "crystal": 8,
+     "gems": 8,
+     "gold": 1000,
+     "mercury": 8,
+     "ore": 5,
+     "sulfur": 8,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild4",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild3"
+    ],
+    "vcmi_extra": {
+     "id": 3
+    },
+    "wiki_name": "mageGuild4",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild5": {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 1000,
+     "mercury": 10,
+     "ore": 5,
+     "sulfur": 10,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild5",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild4"
+    ],
+    "vcmi_extra": {
+     "id": 4
+    },
+    "wiki_name": "mageGuild5",
+    "wiki_page": "Mage_Guild"
+   },
+   "marketplace": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "marketplace",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 14,
+     "marketModes": [
+      "resource-resource",
+      "resource-player"
+     ]
+    },
+    "wiki_name": "marketplace",
+    "wiki_page": "Marketplace"
+   },
+   "resourceSilo": {
+    "cost": {
+     "gold": 5000,
+     "ore": 5
+    },
+    "growth_bonus": null,
+    "key": "resourceSilo",
+    "kind": "common",
+    "produce": {
+     "mercury": 1
+    },
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "id": 15,
+     "produce": {
+      "mercury": 1
+     }
+    },
+    "wiki_name": "resourceSilo",
+    "wiki_page": "Resource_Silo"
+   },
+   "special2": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "subtype": "primarySkill.spellpower",
+       "type": "PRIMARY_SKILL",
+       "val": 2
+      }
+     ]
+    },
+    "wiki_name": "special2",
+    "wiki_page": ""
+   },
+   "special3": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special3",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "citadel"
+    ],
+    "vcmi_extra": {
+     "type": "castleGate"
+    },
+    "wiki_name": "special3",
+    "wiki_page": ""
+   },
+   "special4": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special4",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "configuration": {
+      "rewards": [
+       {
+        "message": "@core.genrltxt.582",
+        "primary": {
+         "spellpower": 1
+        }
+       }
+      ],
+      "visitMode": "hero"
+     }
+    },
+    "wiki_name": "special4",
+    "wiki_page": ""
+   },
+   "tavern": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "tavern",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "MORALE",
+       "val": 1
+      },
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "THIEVES_GUILD_ACCESS",
+       "val": 1
+      }
+     ],
+     "id": 5
+    },
+    "wiki_name": "tavern",
+    "wiki_page": "Tavern"
+   },
+   "townHall": {
+    "cost": {
+     "gold": 2500
+    },
+    "growth_bonus": null,
+    "key": "townHall",
+    "kind": "common",
+    "produce": {
+     "gold": 1000
+    },
+    "requires": [
+     "tavern",
+     "villageHall"
+    ],
+    "vcmi_extra": {
+     "id": 11,
+     "produce": {
+      "gold": 1000
+     }
+    },
+    "wiki_name": "townHall",
+    "wiki_page": "Village_Hall"
+   },
+   "villageHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "villageHall",
+    "kind": "common",
+    "produce": {
+     "gold": 500
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 10,
+     "mode": "auto",
+     "produce": {
+      "gold": 500
+     }
+    },
+    "wiki_name": "villageHall",
+    "wiki_page": "Village_Hall"
+   }
+  },
+  "dwelling_table_raw": [
+   {
+    "cost": {
+     "gold": 300,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Imp",
+    "growth": 15,
+    "requirements_text": "• Fort",
+    "wiki_name": "Imp Crucible",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000
+    },
+    "creature_text": "Familiar",
+    "growth": 15,
+    "requirements_text": "• Imp Crucible",
+    "wiki_name": "Upg. Imp Crucible",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5
+    },
+    "creature_text": "Gog",
+    "growth": 8,
+    "requirements_text": "• Imp Crucible",
+    "wiki_name": "Hall of Sins",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "mercury": 5
+    },
+    "creature_text": "Magog",
+    "growth": 8,
+    "requirements_text": "• Hall of Sins",
+    "wiki_name": "Upg. Hall of Sins",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500,
+     "wood": 10
+    },
+    "creature_text": "Hell Hound",
+    "growth": 5,
+    "requirements_text": "• Imp Crucible",
+    "wiki_name": "Kennels",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500,
+     "sulfur": 5
+    },
+    "creature_text": "Cerberus",
+    "growth": 5,
+    "requirements_text": "• Kennels",
+    "wiki_name": "Upg. Kennels",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Demon",
+    "growth": 4,
+    "requirements_text": "• Hall of Sins",
+    "wiki_name": "Demon Gate",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Horned Demon",
+    "growth": 4,
+    "requirements_text": "• Demon Gate",
+    "wiki_name": "Upg. Demon Gate",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 3000
+    },
+    "creature_text": "Pit Fiend",
+    "growth": 3,
+    "requirements_text": "• Demon Gate",
+    "wiki_name": "Hell Hole",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 3000,
+     "mercury": 5,
+     "sulfur": 5
+    },
+    "creature_text": "Pit Lord",
+    "growth": 3,
+    "requirements_text": "• Hell Hole • Mage Guild Level 2",
+    "wiki_name": "Upg. Hell Hole",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gems": 3,
+     "gold": 4000,
+     "mercury": 3,
+     "ore": 10,
+     "sulfur": 3
+    },
+    "creature_text": "Efreet",
+    "growth": 2,
+    "requirements_text": "• Demon Gate • Mage Guild Level 1",
+    "wiki_name": "Fire Lake",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gems": 5,
+     "gold": 3000,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5
+    },
+    "creature_text": "Efreet Sultan",
+    "growth": 2,
+    "requirements_text": "• Fire Lake",
+    "wiki_name": "Upg. Fire Lake",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 15000,
+     "mercury": 20,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature_text": "Devil",
+    "growth": 1,
+    "requirements_text": "• Hell Hole • Fire Lake",
+    "wiki_name": "Forsaken Palace",
+    "wiki_page": "Inferno_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 20000,
+     "mercury": 20,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Arch Devil",
+    "growth": 1,
+    "requirements_text": "• Forsaken Palace",
+    "wiki_name": "Upg. Forsaken Palace",
+    "wiki_page": "Inferno_creature_dwellings"
+   }
+  ],
+  "faction": "inferno"
+ },
+ "necropolis": {
+  "buildings": {
+   "blacksmith": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "blacksmith",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 16,
+     "warMachine": "firstAidTent"
+    },
+    "wiki_name": "blacksmith",
+    "wiki_page": "Blacksmith"
+   },
+   "capitol": {
+    "cost": {
+     "gold": 10000
+    },
+    "growth_bonus": null,
+    "key": "capitol",
+    "kind": "common",
+    "produce": {
+     "gold": 4000
+    },
+    "requires": [
+     "castle",
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 13,
+     "produce": {
+      "gold": 4000
+     }
+    },
+    "wiki_name": "capitol",
+    "wiki_page": "Village_Hall"
+   },
+   "castle": {
+    "cost": {
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "growth_bonus": 1.0,
+    "key": "castle",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "citadel"
+    ],
+    "vcmi_extra": {
+     "id": 9
+    },
+    "wiki_name": "castle",
+    "wiki_page": "Fort"
+   },
+   "citadel": {
+    "cost": {
+     "gold": 2500,
+     "ore": 5
+    },
+    "growth_bonus": 0.5,
+    "key": "citadel",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 8
+    },
+    "wiki_name": "citadel",
+    "wiki_page": "Fort"
+   },
+   "cityHall": {
+    "cost": {
+     "gold": 5000
+    },
+    "growth_bonus": null,
+    "key": "cityHall",
+    "kind": "common",
+    "produce": {
+     "gold": 2000
+    },
+    "requires": [
+     "blacksmith",
+     "mageGuild1",
+     "marketplace",
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 12,
+     "produce": {
+      "gold": 2000
+     }
+    },
+    "wiki_name": "cityHall",
+    "wiki_page": "Village_Hall"
+   },
+   "dwellingLvl1": {
+    "cost": {
+     "gold": 400,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "skeleton",
+    "is_upgrade": false,
+    "key": "dwellingLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "skeleton",
+     "per_week": 12
+    },
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 30
+    },
+    "wiki_creature_text": "Skeleton",
+    "wiki_growth": 12,
+    "wiki_name": "Cursed Temple",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingLvl2": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5
+    },
+    "creature": "walkingDead",
+    "is_upgrade": false,
+    "key": "dwellingLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "walkingDead",
+     "per_week": 8
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 31
+    },
+    "wiki_creature_text": "Walking Dead",
+    "wiki_growth": 8,
+    "wiki_name": "Graveyard",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingLvl3": {
+    "cost": {
+     "gold": 1500,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "wight",
+    "is_upgrade": false,
+    "key": "dwellingLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "wight",
+     "per_week": 7
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 32
+    },
+    "wiki_creature_text": "Wight",
+    "wiki_growth": 7,
+    "wiki_name": "Tomb of Souls",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingLvl4": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "vampire",
+    "is_upgrade": false,
+    "key": "dwellingLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "vampire",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 33
+    },
+    "wiki_creature_text": "Vampire",
+    "wiki_growth": 4,
+    "wiki_name": "Estate",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingLvl5": {
+    "cost": {
+     "gold": 2000,
+     "ore": 10,
+     "sulfur": 10
+    },
+    "creature": "lich",
+    "is_upgrade": false,
+    "key": "dwellingLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "lich",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl2",
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 34
+    },
+    "wiki_creature_text": "Lich",
+    "wiki_growth": 3,
+    "wiki_name": "Mausoleum",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingLvl6": {
+    "cost": {
+     "gold": 6000,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature": "blackKnight",
+    "is_upgrade": false,
+    "key": "dwellingLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "blackKnight",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl4",
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 35
+    },
+    "wiki_creature_text": "Black Knight",
+    "wiki_growth": 2,
+    "wiki_name": "Hall of Darkness",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingLvl7": {
+    "cost": {
+     "crystal": 5,
+     "gems": 5,
+     "gold": 10000,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5,
+     "wood": 5
+    },
+    "creature": "boneDragon",
+    "is_upgrade": false,
+    "key": "dwellingLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "boneDragon",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 36
+    },
+    "wiki_creature_text": "Bone Dragon",
+    "wiki_growth": 1,
+    "wiki_name": "Dragon Vault",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingUpLvl1": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "skeletonWarrior",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "skeletonWarrior",
+     "per_week": 12
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 37
+    },
+    "wiki_creature_text": "Skeleton Warrior",
+    "wiki_growth": 12,
+    "wiki_name": "Upg. Cursed Temple",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingUpLvl2": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "zombieLord",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "zombieLord",
+     "per_week": 8
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 38
+    },
+    "wiki_creature_text": "Zombie",
+    "wiki_growth": 8,
+    "wiki_name": "Upg. Graveyard",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingUpLvl3": {
+    "cost": {
+     "gold": 1500,
+     "mercury": 5
+    },
+    "creature": "wraith",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "wraith",
+     "per_week": 7
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 39
+    },
+    "wiki_creature_text": "Wraith",
+    "wiki_growth": 7,
+    "wiki_name": "Upg. Tomb of Souls",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingUpLvl4": {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 2000,
+     "wood": 10
+    },
+    "creature": "vampireLord",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "vampireLord",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl4",
+     "special2"
+    ],
+    "vcmi_extra": {
+     "id": 40
+    },
+    "wiki_creature_text": "Vampire Lord",
+    "wiki_growth": 4,
+    "wiki_name": "Upg. Estate",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingUpLvl5": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "sulfur": 5
+    },
+    "creature": "powerLich",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "powerLich",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 41
+    },
+    "wiki_creature_text": "Power Lich",
+    "wiki_growth": 3,
+    "wiki_name": "Upg. Mausoleum",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingUpLvl6": {
+    "cost": {
+     "crystal": 2,
+     "gems": 2,
+     "gold": 3000,
+     "mercury": 2,
+     "ore": 5,
+     "sulfur": 2,
+     "wood": 5
+    },
+    "creature": "dreadKnight",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "dreadKnight",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 42
+    },
+    "wiki_creature_text": "Dread Knight",
+    "wiki_growth": 2,
+    "wiki_name": "Upg. Hall of Darkness",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "dwellingUpLvl7": {
+    "cost": {
+     "gold": 15000,
+     "mercury": 20,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "ghostDragon",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "ghostDragon",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl7"
+    ],
+    "vcmi_extra": {
+     "id": 43
+    },
+    "wiki_creature_text": "Ghost Dragon",
+    "wiki_growth": 1,
+    "wiki_name": "Upg. Dragon Vault",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   "extraCapitol": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "extraCapitol",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "capitol"
+    ],
+    "vcmi_extra": {
+     "id": 29,
+     "mode": "auto"
+    },
+    "wiki_name": "extraCapitol",
+    "wiki_page": ""
+   },
+   "extraCityHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "extraCityHall",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 28,
+     "mode": "auto"
+    },
+    "wiki_name": "extraCityHall",
+    "wiki_page": ""
+   },
+   "extraTownHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "extraTownHall",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 27,
+     "mode": "auto"
+    },
+    "wiki_name": "extraTownHall",
+    "wiki_page": ""
+   },
+   "fort": {
+    "cost": {
+     "gold": 5000,
+     "ore": 20,
+     "wood": 20
+    },
+    "growth_bonus": null,
+    "key": "fort",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 7
+    },
+    "wiki_name": "fort",
+    "wiki_page": "Fort"
+   },
+   "grail": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "grail",
+    "kind": "special",
+    "produce": {
+     "gold": 5000
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "UNDEAD_RAISE_PERCENTAGE",
+       "val": 20
+      }
+     ],
+     "id": 26,
+     "mode": "grail",
+     "produce": {
+      "gold": 5000
+     }
+    },
+    "wiki_name": "grail",
+    "wiki_page": ""
+   },
+   "horde1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl1",
+     "special3"
+    ],
+    "vcmi_extra": {
+     "id": 18
+    },
+    "wiki_name": "horde1",
+    "wiki_page": ""
+   },
+   "horde1Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl1",
+     "horde1"
+    ],
+    "vcmi_extra": {
+     "id": 19,
+     "mode": "auto"
+    },
+    "wiki_name": "horde1Upgr",
+    "wiki_page": ""
+   },
+   "mageGuild1": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild1",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 0
+    },
+    "wiki_name": "mageGuild1",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild2": {
+    "cost": {
+     "crystal": 4,
+     "gems": 4,
+     "gold": 1000,
+     "mercury": 4,
+     "ore": 5,
+     "sulfur": 4,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild2",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 1
+    },
+    "wiki_name": "mageGuild2",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild3": {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 1000,
+     "mercury": 6,
+     "ore": 5,
+     "sulfur": 6,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild3",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 2
+    },
+    "wiki_name": "mageGuild3",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild4": {
+    "cost": {
+     "crystal": 8,
+     "gems": 8,
+     "gold": 1000,
+     "mercury": 8,
+     "ore": 5,
+     "sulfur": 8,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild4",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild3"
+    ],
+    "vcmi_extra": {
+     "id": 3
+    },
+    "wiki_name": "mageGuild4",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild5": {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 1000,
+     "mercury": 10,
+     "ore": 5,
+     "sulfur": 10,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild5",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild4"
+    ],
+    "vcmi_extra": {
+     "id": 4
+    },
+    "wiki_name": "mageGuild5",
+    "wiki_page": "Mage_Guild"
+   },
+   "marketplace": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "marketplace",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 14,
+     "marketModes": [
+      "resource-resource",
+      "resource-player"
+     ]
+    },
+    "wiki_name": "marketplace",
+    "wiki_page": "Marketplace"
+   },
+   "resourceSilo": {
+    "cost": {
+     "gold": 5000,
+     "ore": 5
+    },
+    "growth_bonus": null,
+    "key": "resourceSilo",
+    "kind": "common",
+    "produce": {
+     "ore": 1,
+     "wood": 1
+    },
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "id": 15,
+     "produce": {
+      "ore": 1,
+      "wood": 1
+     }
+    },
+    "wiki_name": "resourceSilo",
+    "wiki_page": "Resource_Silo"
+   },
+   "ship": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "ship",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "shipyard"
+    ],
+    "vcmi_extra": {
+     "id": 20
+    },
+    "wiki_name": "ship",
+    "wiki_page": ""
+   },
+   "shipyard": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "shipyard",
+    "kind": "special",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 6
+    },
+    "wiki_name": "shipyard",
+    "wiki_page": ""
+   },
+   "special1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "DARKNESS",
+       "val": 20
+      }
+     ]
+    },
+    "wiki_name": "special1",
+    "wiki_page": ""
+   },
+   "special2": {
+    "cost": {
+     "gold": 1000
+    },
+    "growth_bonus": null,
+    "key": "special2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "UNDEAD_RAISE_PERCENTAGE",
+       "val": 10
+      }
+     ]
+    },
+    "wiki_name": "Necromancy Amplifier",
+    "wiki_page": "Necromancy_Amplifier"
+   },
+   "special3": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special3",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "marketModes": [
+      "creature-undead"
+     ]
+    },
+    "wiki_name": "special3",
+    "wiki_page": ""
+   },
+   "tavern": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "tavern",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "MORALE",
+       "val": 1
+      },
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "THIEVES_GUILD_ACCESS",
+       "val": 1
+      }
+     ],
+     "id": 5
+    },
+    "wiki_name": "tavern",
+    "wiki_page": "Tavern"
+   },
+   "townHall": {
+    "cost": {
+     "gold": 2500
+    },
+    "growth_bonus": null,
+    "key": "townHall",
+    "kind": "common",
+    "produce": {
+     "gold": 1000
+    },
+    "requires": [
+     "tavern",
+     "villageHall"
+    ],
+    "vcmi_extra": {
+     "id": 11,
+     "produce": {
+      "gold": 1000
+     }
+    },
+    "wiki_name": "townHall",
+    "wiki_page": "Village_Hall"
+   },
+   "villageHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "villageHall",
+    "kind": "common",
+    "produce": {
+     "gold": 500
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 10,
+     "mode": "auto",
+     "produce": {
+      "gold": 500
+     }
+    },
+    "wiki_name": "villageHall",
+    "wiki_page": "Village_Hall"
+   }
+  },
+  "dwelling_table_raw": [
+   {
+    "cost": {
+     "gold": 400,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Skeleton",
+    "growth": 12,
+    "requirements_text": "• Fort",
+    "wiki_name": "Cursed Temple",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Skeleton Warrior",
+    "growth": 12,
+    "requirements_text": "• Cursed Temple",
+    "wiki_name": "Upg. Cursed Temple",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5
+    },
+    "creature_text": "Walking Dead",
+    "growth": 8,
+    "requirements_text": "• Cursed Temple",
+    "wiki_name": "Graveyard",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Zombie",
+    "growth": 8,
+    "requirements_text": "• Graveyard",
+    "wiki_name": "Upg. Graveyard",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Wight",
+    "growth": 7,
+    "requirements_text": "• Cursed Temple",
+    "wiki_name": "Tomb of Souls",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500,
+     "mercury": 5
+    },
+    "creature_text": "Wraith",
+    "growth": 7,
+    "requirements_text": "• Tomb of Souls",
+    "wiki_name": "Upg. Tomb of Souls",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Vampire",
+    "growth": 4,
+    "requirements_text": "• Graveyard",
+    "wiki_name": "Estate",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 2000,
+     "wood": 10
+    },
+    "creature_text": "Vampire Lord",
+    "growth": 4,
+    "requirements_text": "• Estate • Mage Guild Level 1 • Necromancy Amplifier",
+    "wiki_name": "Upg. Estate",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 10,
+     "sulfur": 10
+    },
+    "creature_text": "Lich",
+    "growth": 3,
+    "requirements_text": "• Mage Guild Level 1 • Graveyard",
+    "wiki_name": "Mausoleum",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "sulfur": 5
+    },
+    "creature_text": "Power Lich",
+    "growth": 3,
+    "requirements_text": "• Mausoleum",
+    "wiki_name": "Upg. Mausoleum",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 6000,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature_text": "Black Knight",
+    "growth": 2,
+    "requirements_text": "• Estate • Mausoleum",
+    "wiki_name": "Hall of Darkness",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 2,
+     "gems": 2,
+     "gold": 3000,
+     "mercury": 2,
+     "ore": 5,
+     "sulfur": 2,
+     "wood": 5
+    },
+    "creature_text": "Dread Knight",
+    "growth": 2,
+    "requirements_text": "• Hall of Darkness",
+    "wiki_name": "Upg. Hall of Darkness",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 5,
+     "gems": 5,
+     "gold": 10000,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5,
+     "wood": 5
+    },
+    "creature_text": "Bone Dragon",
+    "growth": 1,
+    "requirements_text": "• Hall of Darkness",
+    "wiki_name": "Dragon Vault",
+    "wiki_page": "Necropolis_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 15000,
+     "mercury": 20,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Ghost Dragon",
+    "growth": 1,
+    "requirements_text": "• Dragon Vault",
+    "wiki_name": "Upg. Dragon Vault",
+    "wiki_page": "Necropolis_creature_dwellings"
+   }
+  ],
+  "faction": "necropolis"
+ },
+ "rampart": {
+  "buildings": {
+   "blacksmith": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "blacksmith",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 16,
+     "warMachine": "firstAidTent"
+    },
+    "wiki_name": "blacksmith",
+    "wiki_page": "Blacksmith"
+   },
+   "capitol": {
+    "cost": {
+     "gold": 10000
+    },
+    "growth_bonus": null,
+    "key": "capitol",
+    "kind": "common",
+    "produce": {
+     "gold": 4000
+    },
+    "requires": [
+     "castle",
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 13,
+     "produce": {
+      "gold": 4000
+     }
+    },
+    "wiki_name": "capitol",
+    "wiki_page": "Village_Hall"
+   },
+   "castle": {
+    "cost": {
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "growth_bonus": 1.0,
+    "key": "castle",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "citadel"
+    ],
+    "vcmi_extra": {
+     "id": 9
+    },
+    "wiki_name": "castle",
+    "wiki_page": "Fort"
+   },
+   "citadel": {
+    "cost": {
+     "gold": 2500,
+     "ore": 5
+    },
+    "growth_bonus": 0.5,
+    "key": "citadel",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 8
+    },
+    "wiki_name": "citadel",
+    "wiki_page": "Fort"
+   },
+   "cityHall": {
+    "cost": {
+     "gold": 5000
+    },
+    "growth_bonus": null,
+    "key": "cityHall",
+    "kind": "common",
+    "produce": {
+     "gold": 2000
+    },
+    "requires": [
+     "blacksmith",
+     "mageGuild1",
+     "marketplace",
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 12,
+     "produce": {
+      "gold": 2000
+     }
+    },
+    "wiki_name": "cityHall",
+    "wiki_page": "Village_Hall"
+   },
+   "dwellingLvl1": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "creature": "centaur",
+    "is_upgrade": false,
+    "key": "dwellingLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "centaur",
+     "per_week": 14
+    },
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 30
+    },
+    "wiki_creature_text": "Centaur",
+    "wiki_growth": 14,
+    "wiki_name": "Centaur Stables",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingLvl2": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature": "dwarf",
+    "is_upgrade": false,
+    "key": "dwellingLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "dwarf",
+     "per_week": 8
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 31
+    },
+    "wiki_creature_text": "Dwarf",
+    "wiki_growth": 8,
+    "wiki_name": "Dwarf Cottage",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingLvl3": {
+    "cost": {
+     "gold": 1500,
+     "wood": 10
+    },
+    "creature": "woodElf",
+    "is_upgrade": false,
+    "key": "dwellingLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "woodElf",
+     "per_week": 7
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 32
+    },
+    "wiki_creature_text": "Wood Elf",
+    "wiki_growth": 7,
+    "wiki_name": "Homestead",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingLvl4": {
+    "cost": {
+     "crystal": 10,
+     "gold": 2000
+    },
+    "creature": "pegasus",
+    "is_upgrade": false,
+    "key": "dwellingLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "pegasus",
+     "per_week": 5
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 33
+    },
+    "wiki_creature_text": "Pegasus",
+    "wiki_growth": 5,
+    "wiki_name": "Enchanted Spring",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingLvl5": {
+    "cost": {
+     "gold": 2500
+    },
+    "creature": "dendroidGuard",
+    "is_upgrade": false,
+    "key": "dwellingLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "dendroidGuard",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 34
+    },
+    "wiki_creature_text": "Dendroid Guard",
+    "wiki_growth": 3,
+    "wiki_name": "Dendroid Arches",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingLvl6": {
+    "cost": {
+     "gems": 10,
+     "gold": 4000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "unicorn",
+    "is_upgrade": false,
+    "key": "dwellingLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "unicorn",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl4",
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 35
+    },
+    "wiki_creature_text": "Unicorn",
+    "wiki_growth": 2,
+    "wiki_name": "Unicorn Glade",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingLvl7": {
+    "cost": {
+     "crystal": 20,
+     "gold": 10000,
+     "ore": 30
+    },
+    "creature": "greenDragon",
+    "is_upgrade": false,
+    "key": "dwellingLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "greenDragon",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl6",
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 36
+    },
+    "wiki_creature_text": "Green Dragon",
+    "wiki_growth": 1,
+    "wiki_name": "Dragon Cliffs",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingUpLvl1": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature": "centaurCaptain",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "centaurCaptain",
+     "per_week": 14
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 37
+    },
+    "wiki_creature_text": "Centaur Captain",
+    "wiki_growth": 14,
+    "wiki_name": "Upg. Centaur Stables",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingUpLvl2": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature": "battleDwarf",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "battleDwarf",
+     "per_week": 8
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 38
+    },
+    "wiki_creature_text": "Battle Dwarf",
+    "wiki_growth": 8,
+    "wiki_name": "Upg. Dwarf Cottage",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingUpLvl3": {
+    "cost": {
+     "gold": 1500,
+     "wood": 10
+    },
+    "creature": "grandElf",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "grandElf",
+     "per_week": 7
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 39
+    },
+    "wiki_creature_text": "Grand Elf",
+    "wiki_growth": 7,
+    "wiki_name": "Upg. Homestead",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingUpLvl4": {
+    "cost": {
+     "crystal": 5,
+     "gold": 2000
+    },
+    "creature": "silverPegasus",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "silverPegasus",
+     "per_week": 5
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 40
+    },
+    "wiki_creature_text": "Silver Pegasus",
+    "wiki_growth": 5,
+    "wiki_name": "Upg. Enchanted Spring",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingUpLvl5": {
+    "cost": {
+     "gold": 1500
+    },
+    "creature": "dendroidSoldier",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "dendroidSoldier",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 41
+    },
+    "wiki_creature_text": "Dendroid Soldier",
+    "wiki_growth": 3,
+    "wiki_name": "Upg. Dendroid Arches",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingUpLvl6": {
+    "cost": {
+     "gems": 5,
+     "gold": 3000
+    },
+    "creature": "warUnicorn",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "warUnicorn",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 42
+    },
+    "wiki_creature_text": "War Unicorn",
+    "wiki_growth": 2,
+    "wiki_name": "Upg. Unicorn Glade",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "dwellingUpLvl7": {
+    "cost": {
+     "crystal": 20,
+     "gold": 20000,
+     "ore": 30
+    },
+    "creature": "goldDragon",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "goldDragon",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl7",
+     "mageGuild3"
+    ],
+    "vcmi_extra": {
+     "id": 43
+    },
+    "wiki_creature_text": "Gold Dragon",
+    "wiki_growth": 1,
+    "wiki_name": "Upg. Dragon Cliffs",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   "extraCapitol": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "extraCapitol",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "capitol"
+    ],
+    "vcmi_extra": {
+     "id": 29,
+     "mode": "auto"
+    },
+    "wiki_name": "extraCapitol",
+    "wiki_page": ""
+   },
+   "extraCityHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "extraCityHall",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 28,
+     "mode": "auto"
+    },
+    "wiki_name": "extraCityHall",
+    "wiki_page": ""
+   },
+   "extraTownHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "extraTownHall",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 27,
+     "mode": "auto"
+    },
+    "wiki_name": "extraTownHall",
+    "wiki_page": ""
+   },
+   "fort": {
+    "cost": {
+     "gold": 5000,
+     "ore": 20,
+     "wood": 20
+    },
+    "growth_bonus": null,
+    "key": "fort",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 7
+    },
+    "wiki_name": "fort",
+    "wiki_page": "Fort"
+   },
+   "grail": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "grail",
+    "kind": "special",
+    "produce": {
+     "gold": 5000
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "LUCK",
+       "val": 2
+      }
+     ],
+     "id": 26,
+     "mode": "grail",
+     "produce": {
+      "gold": 5000
+     }
+    },
+    "wiki_name": "grail",
+    "wiki_page": ""
+   },
+   "horde1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 18
+    },
+    "wiki_name": "horde1",
+    "wiki_page": ""
+   },
+   "horde1Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl2",
+     "horde1"
+    ],
+    "vcmi_extra": {
+     "id": 19,
+     "mode": "auto"
+    },
+    "wiki_name": "horde1Upgr",
+    "wiki_page": ""
+   },
+   "horde2": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 24
+    },
+    "wiki_name": "horde2",
+    "wiki_page": ""
+   },
+   "horde2Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde2Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl5",
+     "horde2"
+    ],
+    "vcmi_extra": {
+     "id": 25,
+     "mode": "auto"
+    },
+    "wiki_name": "horde2Upgr",
+    "wiki_page": ""
+   },
+   "mageGuild1": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild1",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 0
+    },
+    "wiki_name": "mageGuild1",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild2": {
+    "cost": {
+     "crystal": 4,
+     "gems": 4,
+     "gold": 1000,
+     "mercury": 4,
+     "ore": 5,
+     "sulfur": 4,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild2",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 1
+    },
+    "wiki_name": "mageGuild2",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild3": {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 1000,
+     "mercury": 6,
+     "ore": 5,
+     "sulfur": 6,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild3",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 2
+    },
+    "wiki_name": "mageGuild3",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild4": {
+    "cost": {
+     "crystal": 8,
+     "gems": 8,
+     "gold": 1000,
+     "mercury": 8,
+     "ore": 5,
+     "sulfur": 8,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild4",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild3"
+    ],
+    "vcmi_extra": {
+     "id": 3
+    },
+    "wiki_name": "mageGuild4",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild5": {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 1000,
+     "mercury": 10,
+     "ore": 5,
+     "sulfur": 10,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild5",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild4"
+    ],
+    "vcmi_extra": {
+     "id": 4
+    },
+    "wiki_name": "mageGuild5",
+    "wiki_page": "Mage_Guild"
+   },
+   "marketplace": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "marketplace",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 14,
+     "marketModes": [
+      "resource-resource",
+      "resource-player"
+     ]
+    },
+    "wiki_name": "marketplace",
+    "wiki_page": "Marketplace"
+   },
+   "resourceSilo": {
+    "cost": {
+     "gold": 5000,
+     "ore": 5
+    },
+    "growth_bonus": null,
+    "key": "resourceSilo",
+    "kind": "common",
+    "produce": {
+     "crystal": 1
+    },
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "id": 15,
+     "produce": {
+      "crystal": 1
+     }
+    },
+    "wiki_name": "resourceSilo",
+    "wiki_page": "Resource_Silo"
+   },
+   "special1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special1",
+    "kind": "special",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "type": "mysticPond"
+    },
+    "wiki_name": "special1",
+    "wiki_page": ""
+   },
+   "special2": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "special1"
+    ],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "LUCK",
+       "val": 2
+      }
+     ]
+    },
+    "wiki_name": "special2",
+    "wiki_page": ""
+   },
+   "special3": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special3",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "horde1"
+    ],
+    "vcmi_extra": {
+     "type": "treasury"
+    },
+    "wiki_name": "special3",
+    "wiki_page": ""
+   },
+   "tavern": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "tavern",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "MORALE",
+       "val": 1
+      },
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "THIEVES_GUILD_ACCESS",
+       "val": 1
+      }
+     ],
+     "id": 5
+    },
+    "wiki_name": "tavern",
+    "wiki_page": "Tavern"
+   },
+   "townHall": {
+    "cost": {
+     "gold": 2500
+    },
+    "growth_bonus": null,
+    "key": "townHall",
+    "kind": "common",
+    "produce": {
+     "gold": 1000
+    },
+    "requires": [
+     "tavern",
+     "villageHall"
+    ],
+    "vcmi_extra": {
+     "id": 11,
+     "produce": {
+      "gold": 1000
+     }
+    },
+    "wiki_name": "townHall",
+    "wiki_page": "Village_Hall"
+   },
+   "villageHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "villageHall",
+    "kind": "common",
+    "produce": {
+     "gold": 500
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 10,
+     "mode": "auto",
+     "produce": {
+      "gold": 500
+     }
+    },
+    "wiki_name": "villageHall",
+    "wiki_page": "Village_Hall"
+   }
+  },
+  "dwelling_table_raw": [
+   {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "creature_text": "Centaur",
+    "growth": 14,
+    "requirements_text": "• Fort",
+    "wiki_name": "Centaur Stables",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature_text": "Centaur Captain",
+    "growth": 14,
+    "requirements_text": "• Centaur Stables",
+    "wiki_name": "Upg. Centaur Stables",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature_text": "Dwarf",
+    "growth": 8,
+    "requirements_text": "• Centaur Stables",
+    "wiki_name": "Dwarf Cottage",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "creature_text": "Battle Dwarf",
+    "growth": 8,
+    "requirements_text": "• Dwarf Cottage",
+    "wiki_name": "Upg. Dwarf Cottage",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500,
+     "wood": 10
+    },
+    "creature_text": "Wood Elf",
+    "growth": 7,
+    "requirements_text": "• Centaur Stables",
+    "wiki_name": "Homestead",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500,
+     "wood": 10
+    },
+    "creature_text": "Grand Elf",
+    "growth": 7,
+    "requirements_text": "• Homestead",
+    "wiki_name": "Upg. Homestead",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 10,
+     "gold": 2000
+    },
+    "creature_text": "Pegasus",
+    "growth": 5,
+    "requirements_text": "• Homestead",
+    "wiki_name": "Enchanted Spring",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 5,
+     "gold": 2000
+    },
+    "creature_text": "Silver Pegasus",
+    "growth": 5,
+    "requirements_text": "• Enchanted Spring",
+    "wiki_name": "Upg. Enchanted Spring",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2500
+    },
+    "creature_text": "Dendroid Guard",
+    "growth": 3,
+    "requirements_text": "• Homestead",
+    "wiki_name": "Dendroid Arches",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500
+    },
+    "creature_text": "Dendroid Soldier",
+    "growth": 3,
+    "requirements_text": "• Dendroid Arches",
+    "wiki_name": "Upg. Dendroid Arches",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gems": 10,
+     "gold": 4000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Unicorn",
+    "growth": 2,
+    "requirements_text": "• Enchanted Spring • Dendroid Arches",
+    "wiki_name": "Unicorn Glade",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gems": 5,
+     "gold": 3000
+    },
+    "creature_text": "War Unicorn",
+    "growth": 2,
+    "requirements_text": "• Unicorn Glade",
+    "wiki_name": "Upg. Unicorn Glade",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 20,
+     "gold": 10000,
+     "ore": 30
+    },
+    "creature_text": "Green Dragon",
+    "growth": 1,
+    "requirements_text": "• Mage Guild Level 2 • Unicorn Glade",
+    "wiki_name": "Dragon Cliffs",
+    "wiki_page": "Rampart_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 20,
+     "gold": 20000,
+     "ore": 30
+    },
+    "creature_text": "Gold Dragon",
+    "growth": 1,
+    "requirements_text": "• Dragon Cliffs • Mage Guild Level 3",
+    "wiki_name": "Upg. Dragon Cliffs",
+    "wiki_page": "Rampart_creature_dwellings"
+   }
+  ],
+  "faction": "rampart"
+ },
+ "stronghold": {
+  "buildings": {
+   "blacksmith": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "blacksmith",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 16,
+     "warMachine": "ammoCart"
+    },
+    "wiki_name": "blacksmith",
+    "wiki_page": "Blacksmith"
+   },
+   "capitol": {
+    "cost": {
+     "gold": 10000
+    },
+    "growth_bonus": null,
+    "key": "capitol",
+    "kind": "common",
+    "produce": {
+     "gold": 4000
+    },
+    "requires": [
+     "castle",
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 13,
+     "produce": {
+      "gold": 4000
+     }
+    },
+    "wiki_name": "capitol",
+    "wiki_page": "Village_Hall"
+   },
+   "castle": {
+    "cost": {
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "growth_bonus": 1.0,
+    "key": "castle",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "citadel"
+    ],
+    "vcmi_extra": {
+     "id": 9
+    },
+    "wiki_name": "castle",
+    "wiki_page": "Fort"
+   },
+   "citadel": {
+    "cost": {
+     "gold": 2500,
+     "ore": 5
+    },
+    "growth_bonus": 0.5,
+    "key": "citadel",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 8
+    },
+    "wiki_name": "citadel",
+    "wiki_page": "Fort"
+   },
+   "cityHall": {
+    "cost": {
+     "gold": 5000
+    },
+    "growth_bonus": null,
+    "key": "cityHall",
+    "kind": "common",
+    "produce": {
+     "gold": 2000
+    },
+    "requires": [
+     "blacksmith",
+     "mageGuild1",
+     "marketplace",
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 12,
+     "produce": {
+      "gold": 2000
+     }
+    },
+    "wiki_name": "cityHall",
+    "wiki_page": "Village_Hall"
+   },
+   "dwellingLvl1": {
+    "cost": {
+     "gold": 200,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "goblin",
+    "is_upgrade": false,
+    "key": "dwellingLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "goblin",
+     "per_week": 15
+    },
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 30
+    },
+    "wiki_creature_text": "Goblin",
+    "wiki_growth": 15,
+    "wiki_name": "Goblin Barracks",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingLvl2": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 10
+    },
+    "creature": "goblinWolfRider",
+    "is_upgrade": false,
+    "key": "dwellingLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "goblinWolfRider",
+     "per_week": 9
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 31
+    },
+    "wiki_creature_text": "Wolf Rider",
+    "wiki_growth": 9,
+    "wiki_name": "Wolf Pen",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingLvl3": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "orc",
+    "is_upgrade": false,
+    "key": "dwellingLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "orc",
+     "per_week": 7
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 32
+    },
+    "wiki_creature_text": "Orc",
+    "wiki_growth": 7,
+    "wiki_name": "Orc Tower",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingLvl4": {
+    "cost": {
+     "gold": 2000,
+     "wood": 20
+    },
+    "creature": "ogre",
+    "is_upgrade": false,
+    "key": "dwellingLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "ogre",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 33
+    },
+    "wiki_creature_text": "Ogre",
+    "wiki_growth": 4,
+    "wiki_name": "Ogre Fort",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingLvl5": {
+    "cost": {
+     "gold": 2500,
+     "ore": 10
+    },
+    "creature": "roc",
+    "is_upgrade": false,
+    "key": "dwellingLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "roc",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 34
+    },
+    "wiki_creature_text": "Roc",
+    "wiki_growth": 3,
+    "wiki_name": "Cliff Nest",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingLvl6": {
+    "cost": {
+     "crystal": 20,
+     "gold": 3500,
+     "ore": 20
+    },
+    "creature": "cyclop",
+    "is_upgrade": false,
+    "key": "dwellingLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "cyclop",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 35
+    },
+    "wiki_creature_text": "Cyclops",
+    "wiki_growth": 2,
+    "wiki_name": "Cyclops Cave",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingLvl7": {
+    "cost": {
+     "crystal": 10,
+     "gold": 10000,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature": "behemoth",
+    "is_upgrade": false,
+    "key": "dwellingLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "behemoth",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 36
+    },
+    "wiki_creature_text": "Behemoth",
+    "wiki_growth": 1,
+    "wiki_name": "Behemoth Lair",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingUpLvl1": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "hobgoblin",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "hobgoblin",
+     "per_week": 15
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 37
+    },
+    "wiki_creature_text": "Hobgoblin",
+    "wiki_growth": 15,
+    "wiki_name": "Upg. Goblin Barracks",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingUpLvl2": {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "hobgoblinWolfRider",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "hobgoblinWolfRider",
+     "per_week": 9
+    },
+    "requires": [
+     "dwellingLvl2",
+     "dwellingUpLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 38
+    },
+    "wiki_creature_text": "Wolf Raider",
+    "wiki_growth": 9,
+    "wiki_name": "Upg. Wolf Pen",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingUpLvl3": {
+    "cost": {
+     "gold": 1000,
+     "ore": 2,
+     "wood": 2
+    },
+    "creature": "orcChieftain",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "orcChieftain",
+     "per_week": 7
+    },
+    "requires": [
+     "blacksmith",
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 39
+    },
+    "wiki_creature_text": "Orc Chieftain",
+    "wiki_growth": 7,
+    "wiki_name": "Upg. Orc Tower",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingUpLvl4": {
+    "cost": {
+     "gems": 5,
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "ogreMage",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "ogreMage",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl4",
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 40
+    },
+    "wiki_creature_text": "Ogre Mage",
+    "wiki_growth": 4,
+    "wiki_name": "Upg. Ogre Fort",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingUpLvl5": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "thunderbird",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "thunderbird",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 41
+    },
+    "wiki_creature_text": "Thunderbird",
+    "wiki_growth": 3,
+    "wiki_name": "Upg. Cliff Nest",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingUpLvl6": {
+    "cost": {
+     "gold": 3000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "cyclopKing",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "cyclopKing",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 42
+    },
+    "wiki_creature_text": "Cyclops King",
+    "wiki_growth": 2,
+    "wiki_name": "Upg. Cyclops Cave",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "dwellingUpLvl7": {
+    "cost": {
+     "crystal": 20,
+     "gold": 15000,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature": "ancientBehemoth",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "ancientBehemoth",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl7"
+    ],
+    "vcmi_extra": {
+     "id": 43
+    },
+    "wiki_creature_text": "Ancient Behemoth",
+    "wiki_growth": 1,
+    "wiki_name": "Upg. Behemoth Lair",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   "fort": {
+    "cost": {
+     "gold": 5000,
+     "ore": 20,
+     "wood": 20
+    },
+    "growth_bonus": null,
+    "key": "fort",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 7
+    },
+    "wiki_name": "fort",
+    "wiki_page": "Fort"
+   },
+   "grail": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "grail",
+    "kind": "special",
+    "produce": {
+     "gold": 5000
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "subtype": "primarySkill.attack",
+       "type": "PRIMARY_SKILL",
+       "val": 20
+      }
+     ],
+     "id": 26,
+     "mode": "grail",
+     "produce": {
+      "gold": 5000
+     }
+    },
+    "wiki_name": "grail",
+    "wiki_page": ""
+   },
+   "horde1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 18
+    },
+    "wiki_name": "horde1",
+    "wiki_page": ""
+   },
+   "horde1Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl1",
+     "horde1"
+    ],
+    "vcmi_extra": {
+     "id": 19,
+     "mode": "auto"
+    },
+    "wiki_name": "horde1Upgr",
+    "wiki_page": ""
+   },
+   "mageGuild1": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild1",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 0
+    },
+    "wiki_name": "mageGuild1",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild2": {
+    "cost": {
+     "crystal": 4,
+     "gems": 4,
+     "gold": 1000,
+     "mercury": 4,
+     "ore": 5,
+     "sulfur": 4,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild2",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 1
+    },
+    "wiki_name": "mageGuild2",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild3": {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 1000,
+     "mercury": 6,
+     "ore": 5,
+     "sulfur": 6,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild3",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 2
+    },
+    "wiki_name": "mageGuild3",
+    "wiki_page": "Mage_Guild"
+   },
+   "marketplace": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "marketplace",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 14,
+     "marketModes": [
+      "resource-resource",
+      "resource-player"
+     ]
+    },
+    "wiki_name": "marketplace",
+    "wiki_page": "Marketplace"
+   },
+   "resourceSilo": {
+    "cost": {
+     "gold": 5000,
+     "ore": 5
+    },
+    "growth_bonus": null,
+    "key": "resourceSilo",
+    "kind": "common",
+    "produce": {
+     "ore": 1,
+     "wood": 1
+    },
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "id": 15,
+     "produce": {
+      "ore": 1,
+      "wood": 1
+     }
+    },
+    "wiki_name": "resourceSilo",
+    "wiki_page": "Resource_Silo"
+   },
+   "special1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "type": "escapeTunnel"
+    },
+    "wiki_name": "special1",
+    "wiki_page": ""
+   },
+   "special2": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "marketModes": [
+      "creature-resource"
+     ]
+    },
+    "wiki_name": "special2",
+    "wiki_page": ""
+   },
+   "special3": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special3",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "blacksmith"
+    ],
+    "vcmi_extra": {
+     "warMachine": "ballista"
+    },
+    "wiki_name": "special3",
+    "wiki_page": ""
+   },
+   "special4": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special4",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "configuration": {
+      "rewards": [
+       {
+        "message": "@core.genrltxt.584",
+        "primary": {
+         "attack": 1
+        }
+       }
+      ],
+      "visitMode": "hero"
+     }
+    },
+    "wiki_name": "special4",
+    "wiki_page": ""
+   },
+   "tavern": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "tavern",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "MORALE",
+       "val": 1
+      },
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "THIEVES_GUILD_ACCESS",
+       "val": 1
+      }
+     ],
+     "id": 5
+    },
+    "wiki_name": "tavern",
+    "wiki_page": "Tavern"
+   },
+   "townHall": {
+    "cost": {
+     "gold": 2500
+    },
+    "growth_bonus": null,
+    "key": "townHall",
+    "kind": "common",
+    "produce": {
+     "gold": 1000
+    },
+    "requires": [
+     "tavern",
+     "villageHall"
+    ],
+    "vcmi_extra": {
+     "id": 11,
+     "produce": {
+      "gold": 1000
+     }
+    },
+    "wiki_name": "townHall",
+    "wiki_page": "Village_Hall"
+   },
+   "villageHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "villageHall",
+    "kind": "common",
+    "produce": {
+     "gold": 500
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 10,
+     "mode": "auto",
+     "produce": {
+      "gold": 500
+     }
+    },
+    "wiki_name": "villageHall",
+    "wiki_page": "Village_Hall"
+   }
+  },
+  "dwelling_table_raw": [
+   {
+    "cost": {
+     "gold": 200,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Goblin",
+    "growth": 15,
+    "requirements_text": "• Fort",
+    "wiki_name": "Goblin Barracks",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Hobgoblin",
+    "growth": 15,
+    "requirements_text": "• Goblin Barracks",
+    "wiki_name": "Upg. Goblin Barracks",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 10
+    },
+    "creature_text": "Wolf Rider",
+    "growth": 9,
+    "requirements_text": "• Goblin Barracks",
+    "wiki_name": "Wolf Pen",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Wolf Raider",
+    "growth": 9,
+    "requirements_text": "• Wolf Pen • Upg. Goblin Barracks",
+    "wiki_name": "Upg. Wolf Pen",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Orc",
+    "growth": 7,
+    "requirements_text": "• Goblin Barracks",
+    "wiki_name": "Orc Tower",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 2,
+     "wood": 2
+    },
+    "creature_text": "Orc Chieftain",
+    "growth": 7,
+    "requirements_text": "• Orc Tower • Blacksmith",
+    "wiki_name": "Upg. Orc Tower",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "wood": 20
+    },
+    "creature_text": "Ogre",
+    "growth": 4,
+    "requirements_text": "• Orc Tower",
+    "wiki_name": "Ogre Fort",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gems": 5,
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Ogre Mage",
+    "growth": 4,
+    "requirements_text": "• Ogre Fort • Mage Guild",
+    "wiki_name": "Upg. Ogre Fort",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2500,
+     "ore": 10
+    },
+    "creature_text": "Roc",
+    "growth": 3,
+    "requirements_text": "• Wolf Pen",
+    "wiki_name": "Cliff Nest",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Thunderbird",
+    "growth": 3,
+    "requirements_text": "• Cliff Nest",
+    "wiki_name": "Upg. Cliff Nest",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 20,
+     "gold": 3500,
+     "ore": 20
+    },
+    "creature_text": "Cyclops",
+    "growth": 2,
+    "requirements_text": "• Ogre Fort",
+    "wiki_name": "Cyclops Cave",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 3000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Cyclops King",
+    "growth": 2,
+    "requirements_text": "• Cyclops Cave",
+    "wiki_name": "Upg. Cyclops Cave",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 10,
+     "gold": 10000,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature_text": "Behemoth",
+    "growth": 1,
+    "requirements_text": "• Cliff Nest",
+    "wiki_name": "Behemoth Lair",
+    "wiki_page": "Stronghold_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 20,
+     "gold": 15000,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature_text": "Ancient Behemoth",
+    "growth": 1,
+    "requirements_text": "• Behemoth Lair",
+    "wiki_name": "Upg. Behemoth Lair",
+    "wiki_page": "Stronghold_creature_dwellings"
+   }
+  ],
+  "faction": "stronghold"
+ },
+ "tower": {
+  "buildings": {
+   "blacksmith": {
+    "cost": {
+     "gold": 1000,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "blacksmith",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 16,
+     "warMachine": "ammoCart"
+    },
+    "wiki_name": "blacksmith",
+    "wiki_page": "Blacksmith"
+   },
+   "capitol": {
+    "cost": {
+     "gold": 10000
+    },
+    "growth_bonus": null,
+    "key": "capitol",
+    "kind": "common",
+    "produce": {
+     "gold": 4000
+    },
+    "requires": [
+     "castle",
+     "cityHall"
+    ],
+    "vcmi_extra": {
+     "id": 13,
+     "produce": {
+      "gold": 4000
+     }
+    },
+    "wiki_name": "capitol",
+    "wiki_page": "Village_Hall"
+   },
+   "castle": {
+    "cost": {
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "growth_bonus": 1.0,
+    "key": "castle",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "citadel"
+    ],
+    "vcmi_extra": {
+     "id": 9
+    },
+    "wiki_name": "castle",
+    "wiki_page": "Fort"
+   },
+   "citadel": {
+    "cost": {
+     "gold": 2500,
+     "ore": 5
+    },
+    "growth_bonus": 0.5,
+    "key": "citadel",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 8
+    },
+    "wiki_name": "citadel",
+    "wiki_page": "Fort"
+   },
+   "cityHall": {
+    "cost": {
+     "gold": 5000
+    },
+    "growth_bonus": null,
+    "key": "cityHall",
+    "kind": "common",
+    "produce": {
+     "gold": 2000
+    },
+    "requires": [
+     "blacksmith",
+     "mageGuild1",
+     "marketplace",
+     "townHall"
+    ],
+    "vcmi_extra": {
+     "id": 12,
+     "produce": {
+      "gold": 2000
+     }
+    },
+    "wiki_name": "cityHall",
+    "wiki_page": "Village_Hall"
+   },
+   "dwellingLvl1": {
+    "cost": {
+     "gold": 300,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "gremlin",
+    "is_upgrade": false,
+    "key": "dwellingLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "gremlin",
+     "per_week": 16
+    },
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {
+     "id": 30
+    },
+    "wiki_creature_text": "Gremlin",
+    "wiki_growth": 16,
+    "wiki_name": "Workshop",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingLvl2": {
+    "cost": {
+     "gold": 1000,
+     "ore": 10
+    },
+    "creature": "stoneGargoyle",
+    "is_upgrade": false,
+    "key": "dwellingLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "stoneGargoyle",
+     "per_week": 9
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 31
+    },
+    "wiki_creature_text": "Stone Gargoyle",
+    "wiki_growth": 9,
+    "wiki_name": "Parapet",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingLvl3": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "ironGolem",
+    "is_upgrade": false,
+    "key": "dwellingLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "ironGolem",
+     "per_week": 6
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 32
+    },
+    "wiki_creature_text": "Stone Golem",
+    "wiki_growth": 6,
+    "wiki_name": "Golem Factory",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingLvl4": {
+    "cost": {
+     "crystal": 5,
+     "gems": 5,
+     "gold": 2500,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5,
+     "wood": 5
+    },
+    "creature": "mage",
+    "is_upgrade": false,
+    "key": "dwellingLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "mage",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl2",
+     "dwellingLvl3",
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 33
+    },
+    "wiki_creature_text": "Mage",
+    "wiki_growth": 4,
+    "wiki_name": "Mage Tower",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingLvl5": {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 3000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "genie",
+    "is_upgrade": false,
+    "key": "dwellingLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "genie",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 34
+    },
+    "wiki_creature_text": "Genie",
+    "wiki_growth": 3,
+    "wiki_name": "Altar of Wishes",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingLvl6": {
+    "cost": {
+     "crystal": 2,
+     "gems": 2,
+     "gold": 4000,
+     "mercury": 2,
+     "ore": 5,
+     "sulfur": 2,
+     "wood": 5
+    },
+    "creature": "naga",
+    "is_upgrade": false,
+    "key": "dwellingLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "naga",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl4"
+    ],
+    "vcmi_extra": {
+     "id": 35
+    },
+    "wiki_creature_text": "Naga",
+    "wiki_growth": 2,
+    "wiki_name": "Golden Pavilion",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingLvl7": {
+    "cost": {
+     "gems": 10,
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature": "giant",
+    "is_upgrade": false,
+    "key": "dwellingLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "giant",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl5",
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 36
+    },
+    "wiki_creature_text": "Giant",
+    "wiki_growth": 1,
+    "wiki_name": "Cloud Temple",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingUpLvl1": {
+    "cost": {
+     "gold": 1000
+    },
+    "creature": "masterGremlin",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl1",
+    "kind": "dwelling",
+    "level": 1,
+    "produce": {
+     "creature": "masterGremlin",
+     "per_week": 16
+    },
+    "requires": [
+     "dwellingLvl1"
+    ],
+    "vcmi_extra": {
+     "id": 37
+    },
+    "wiki_creature_text": "Master Gremlin",
+    "wiki_growth": 16,
+    "wiki_name": "Upg. Workshop",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingUpLvl2": {
+    "cost": {
+     "gold": 1500,
+     "ore": 5
+    },
+    "creature": "obsidianGargoyle",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl2",
+    "kind": "dwelling",
+    "level": 2,
+    "produce": {
+     "creature": "obsidianGargoyle",
+     "per_week": 9
+    },
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 38
+    },
+    "wiki_creature_text": "Obsidian Gargoyle",
+    "wiki_growth": 9,
+    "wiki_name": "Upg. Parapet",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingUpLvl3": {
+    "cost": {
+     "gold": 2000,
+     "mercury": 5,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "stoneGolem",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl3",
+    "kind": "dwelling",
+    "level": 3,
+    "produce": {
+     "creature": "stoneGolem",
+     "per_week": 6
+    },
+    "requires": [
+     "dwellingLvl3"
+    ],
+    "vcmi_extra": {
+     "id": 39
+    },
+    "wiki_creature_text": "Iron Golem",
+    "wiki_growth": 6,
+    "wiki_name": "Upg. Golem Factory",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingUpLvl4": {
+    "cost": {
+     "gold": 2000,
+     "wood": 5
+    },
+    "creature": "archMage",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl4",
+    "kind": "dwelling",
+    "level": 4,
+    "produce": {
+     "creature": "archMage",
+     "per_week": 4
+    },
+    "requires": [
+     "dwellingLvl4",
+     "special3"
+    ],
+    "vcmi_extra": {
+     "id": 40
+    },
+    "wiki_creature_text": "Arch Mage",
+    "wiki_growth": 4,
+    "wiki_name": "Upg. Mage Tower",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingUpLvl5": {
+    "cost": {
+     "gold": 2000,
+     "wood": 5
+    },
+    "creature": "masterGenie",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl5",
+    "kind": "dwelling",
+    "level": 5,
+    "produce": {
+     "creature": "masterGenie",
+     "per_week": 3
+    },
+    "requires": [
+     "dwellingLvl5"
+    ],
+    "vcmi_extra": {
+     "id": 41
+    },
+    "wiki_creature_text": "Master Genie",
+    "wiki_growth": 3,
+    "wiki_name": "Upg. Altar of Wishes",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingUpLvl6": {
+    "cost": {
+     "crystal": 3,
+     "gems": 3,
+     "gold": 3000,
+     "mercury": 3,
+     "sulfur": 3
+    },
+    "creature": "nagaQueen",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl6",
+    "kind": "dwelling",
+    "level": 6,
+    "produce": {
+     "creature": "nagaQueen",
+     "per_week": 2
+    },
+    "requires": [
+     "dwellingLvl6"
+    ],
+    "vcmi_extra": {
+     "id": 42
+    },
+    "wiki_creature_text": "Naga Queen",
+    "wiki_growth": 2,
+    "wiki_name": "Upg. Golden Pavilion",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "dwellingUpLvl7": {
+    "cost": {
+     "gems": 30,
+     "gold": 25000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature": "titan",
+    "is_upgrade": true,
+    "key": "dwellingUpLvl7",
+    "kind": "dwelling",
+    "level": 7,
+    "produce": {
+     "creature": "titan",
+     "per_week": 1
+    },
+    "requires": [
+     "dwellingLvl7"
+    ],
+    "vcmi_extra": {
+     "id": 43
+    },
+    "wiki_creature_text": "Titan",
+    "wiki_growth": 1,
+    "wiki_name": "Upg. Cloud Temple",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   "fort": {
+    "cost": {
+     "gold": 5000,
+     "ore": 20,
+     "wood": 20
+    },
+    "growth_bonus": null,
+    "key": "fort",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 7
+    },
+    "wiki_name": "fort",
+    "wiki_page": "Fort"
+   },
+   "grail": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "grail",
+    "kind": "special",
+    "produce": {
+     "gold": 5000
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "subtype": "primarySkill.knowledge",
+       "type": "PRIMARY_SKILL",
+       "val": 15
+      }
+     ],
+     "produce": {
+      "gold": 5000
+     }
+    },
+    "wiki_name": "grail",
+    "wiki_page": ""
+   },
+   "horde1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingLvl2"
+    ],
+    "vcmi_extra": {
+     "id": 18
+    },
+    "wiki_name": "horde1",
+    "wiki_page": ""
+   },
+   "horde1Upgr": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "horde1Upgr",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "dwellingUpLvl2",
+     "horde1"
+    ],
+    "vcmi_extra": {
+     "id": 19,
+     "mode": "auto"
+    },
+    "wiki_name": "horde1Upgr",
+    "wiki_page": ""
+   },
+   "mageGuild1": {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild1",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 0
+    },
+    "wiki_name": "mageGuild1",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild2": {
+    "cost": {
+     "crystal": 4,
+     "gems": 4,
+     "gold": 1000,
+     "mercury": 4,
+     "ore": 5,
+     "sulfur": 4,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild2",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "id": 1
+    },
+    "wiki_name": "mageGuild2",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild3": {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 1000,
+     "mercury": 6,
+     "ore": 5,
+     "sulfur": 6,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild3",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild2"
+    ],
+    "vcmi_extra": {
+     "id": 2
+    },
+    "wiki_name": "mageGuild3",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild4": {
+    "cost": {
+     "crystal": 8,
+     "gems": 8,
+     "gold": 1000,
+     "mercury": 8,
+     "ore": 5,
+     "sulfur": 8,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild4",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild3"
+    ],
+    "vcmi_extra": {
+     "id": 3
+    },
+    "wiki_name": "mageGuild4",
+    "wiki_page": "Mage_Guild"
+   },
+   "mageGuild5": {
+    "cost": {
+     "crystal": 10,
+     "gems": 10,
+     "gold": 1000,
+     "mercury": 10,
+     "ore": 5,
+     "sulfur": 10,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "mageGuild5",
+    "kind": "common",
+    "produce": {},
+    "requires": [
+     "mageGuild4"
+    ],
+    "vcmi_extra": {
+     "id": 4
+    },
+    "wiki_name": "mageGuild5",
+    "wiki_page": "Mage_Guild"
+   },
+   "marketplace": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "marketplace",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "id": 14,
+     "marketModes": [
+      "resource-resource",
+      "resource-player"
+     ]
+    },
+    "wiki_name": "marketplace",
+    "wiki_page": "Marketplace"
+   },
+   "resourceSilo": {
+    "cost": {
+     "gold": 5000,
+     "ore": 5
+    },
+    "growth_bonus": null,
+    "key": "resourceSilo",
+    "kind": "common",
+    "produce": {
+     "gems": 1
+    },
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "id": 15,
+     "produce": {
+      "gems": 1
+     }
+    },
+    "wiki_name": "resourceSilo",
+    "wiki_page": "Resource_Silo"
+   },
+   "special1": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special1",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "marketplace"
+    ],
+    "vcmi_extra": {
+     "marketModes": [
+      "resource-artifact",
+      "artifact-resource"
+     ]
+    },
+    "wiki_name": "special1",
+    "wiki_page": ""
+   },
+   "special2": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special2",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "fort"
+    ],
+    "vcmi_extra": {},
+    "wiki_name": "special2",
+    "wiki_page": ""
+   },
+   "special3": {
+    "cost": {
+     "crystal": 5,
+     "gems": 5,
+     "gold": 1500,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "special3",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "type": "library"
+    },
+    "wiki_name": "Library",
+    "wiki_page": "Library"
+   },
+   "special4": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "special4",
+    "kind": "special",
+    "produce": {},
+    "requires": [
+     "mageGuild1"
+    ],
+    "vcmi_extra": {
+     "configuration": {
+      "rewards": [
+       {
+        "message": "@core.genrltxt.581",
+        "primary": {
+         "knowledge": 1
+        }
+       }
+      ],
+      "visitMode": "hero"
+     }
+    },
+    "wiki_name": "special4",
+    "wiki_page": ""
+   },
+   "tavern": {
+    "cost": {
+     "gold": 500,
+     "wood": 5
+    },
+    "growth_bonus": null,
+    "key": "tavern",
+    "kind": "common",
+    "produce": {},
+    "requires": [],
+    "vcmi_extra": {
+     "bonuses": [
+      {
+       "type": "MORALE",
+       "val": 1
+      },
+      {
+       "propagator": "PLAYER_PROPAGATOR",
+       "type": "THIEVES_GUILD_ACCESS",
+       "val": 1
+      }
+     ],
+     "id": 5
+    },
+    "wiki_name": "tavern",
+    "wiki_page": "Tavern"
+   },
+   "townHall": {
+    "cost": {
+     "gold": 2500
+    },
+    "growth_bonus": null,
+    "key": "townHall",
+    "kind": "common",
+    "produce": {
+     "gold": 1000
+    },
+    "requires": [
+     "tavern",
+     "villageHall"
+    ],
+    "vcmi_extra": {
+     "id": 11,
+     "produce": {
+      "gold": 1000
+     }
+    },
+    "wiki_name": "townHall",
+    "wiki_page": "Village_Hall"
+   },
+   "villageHall": {
+    "cost": {},
+    "growth_bonus": null,
+    "key": "villageHall",
+    "kind": "common",
+    "produce": {
+     "gold": 500
+    },
+    "requires": [],
+    "vcmi_extra": {
+     "id": 10,
+     "mode": "auto",
+     "produce": {
+      "gold": 500
+     }
+    },
+    "wiki_name": "villageHall",
+    "wiki_page": "Village_Hall"
+   }
+  },
+  "dwelling_table_raw": [
+   {
+    "cost": {
+     "gold": 300,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Gremlin",
+    "growth": 16,
+    "requirements_text": "• Fort",
+    "wiki_name": "Workshop",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000
+    },
+    "creature_text": "Master Gremlin",
+    "growth": 16,
+    "requirements_text": "• Workshop",
+    "wiki_name": "Upg. Workshop",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1000,
+     "ore": 10
+    },
+    "creature_text": "Stone Gargoyle",
+    "growth": 9,
+    "requirements_text": "• Workshop",
+    "wiki_name": "Parapet",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 1500,
+     "ore": 5
+    },
+    "creature_text": "Obsidian Gargoyle",
+    "growth": 9,
+    "requirements_text": "• Parapet",
+    "wiki_name": "Upg. Parapet",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Stone Golem",
+    "growth": 6,
+    "requirements_text": "• Workshop",
+    "wiki_name": "Golem Factory",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "mercury": 5,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Iron Golem",
+    "growth": 6,
+    "requirements_text": "• Golem Factory",
+    "wiki_name": "Upg. Golem Factory",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 5,
+     "gems": 5,
+     "gold": 2500,
+     "mercury": 5,
+     "ore": 5,
+     "sulfur": 5,
+     "wood": 5
+    },
+    "creature_text": "Mage",
+    "growth": 4,
+    "requirements_text": "• Mage Guild • Parapet • Golem Factory",
+    "wiki_name": "Mage Tower",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "wood": 5
+    },
+    "creature_text": "Arch Mage",
+    "growth": 4,
+    "requirements_text": "• Mage Tower • Library",
+    "wiki_name": "Upg. Mage Tower",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 6,
+     "gems": 6,
+     "gold": 3000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Genie",
+    "growth": 3,
+    "requirements_text": "• Mage Tower",
+    "wiki_name": "Altar of Wishes",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gold": 2000,
+     "wood": 5
+    },
+    "creature_text": "Master Genie",
+    "growth": 3,
+    "requirements_text": "• Altar of Wishes",
+    "wiki_name": "Upg. Altar of Wishes",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 2,
+     "gems": 2,
+     "gold": 4000,
+     "mercury": 2,
+     "ore": 5,
+     "sulfur": 2,
+     "wood": 5
+    },
+    "creature_text": "Naga",
+    "growth": 2,
+    "requirements_text": "• Mage Tower",
+    "wiki_name": "Golden Pavilion",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "crystal": 3,
+     "gems": 3,
+     "gold": 3000,
+     "mercury": 3,
+     "sulfur": 3
+    },
+    "creature_text": "Naga Queen",
+    "growth": 2,
+    "requirements_text": "• Golden Pavilion",
+    "wiki_name": "Upg. Golden Pavilion",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gems": 10,
+     "gold": 5000,
+     "ore": 10,
+     "wood": 10
+    },
+    "creature_text": "Giant",
+    "growth": 1,
+    "requirements_text": "• Altar of Wishes • Golden Pavilion",
+    "wiki_name": "Cloud Temple",
+    "wiki_page": "Tower_creature_dwellings"
+   },
+   {
+    "cost": {
+     "gems": 30,
+     "gold": 25000,
+     "ore": 5,
+     "wood": 5
+    },
+    "creature_text": "Titan",
+    "growth": 1,
+    "requirements_text": "• Cloud Temple",
+    "wiki_name": "Upg. Cloud Temple",
+    "wiki_page": "Tower_creature_dwellings"
+   }
+  ],
+  "faction": "tower"
+ }
+}

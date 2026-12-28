@@ -1,0 +1,127 @@
+faction	key	id	name	level	upgrades_key	attack	defense	dmg_min	dmg_max	health	speed	growth	cost	ai_value	ranged	shots	flying	special
+castle	pikeman	0	Pikeman	1	halberdier	4	5	1	3	10	4	14	60	80	False	0	False	Immune to jousting
+castle	halberdier	1	Halberdier	1		6	5	2	3	10	5	14	75	115	False	0	False	Immune to jousting
+castle	archer	2	Archer	2	marksman	6	3	2	3	10	4	9	100	126	True	12	False	Ranged attack
+castle	marksman	3	Marksman	2		6	3	2	3	10	6	9	150	184	True	24	False	Ranged attack; Double attack
+castle	griffin	4	Griffin	3	royalGriffin	8	8	3	6	25	6	7	200	351	False	0	True	Two retaliations
+castle	royalGriffin	5	Royal Griffin	3		9	9	3	6	25	9	7	240	448	False	0	True	Unlimited retaliations
+castle	swordsman	6	Swordsman	4	crusader	10	12	6	9	35	5	4	300	445	False	0	False	
+castle	crusader	7	Crusader	4		12	12	7	10	35	6	4	400	588	False	0	False	Double attack
+castle	monk	8	Monk	5	zealot	12	7	10	12	30	5	3	400	485	True	12	False	Ranged attack
+castle	zealot	9	Zealot	5		12	10	10	12	30	7	3	450	750	True	24	False	Ranged attack; No melee penalty
+castle	cavalier	10	Cavalier	6	champion	15	15	15	25	100	7	2	1000	1946	False	0	False	Jousting bonus
+castle	champion	11	Champion	6		16	15	20	25	100	9	2	1200	2100	False	0	False	Jousting bonus
+castle	angel	12	Angel	7	archangel	20	20	50	50	200	12	1	3000	5019	False	0	True	Hates devils; +1 morale to creatures in hero's army
+castle	archangel	13	Archangel	7		30	30	50	50	250	18	1	5000	8776	False	0	True	Hates devils; +1 morale to creatures in hero's army; Can cast resurrection
+rampart	centaur	14	Centaur	1	centaurCaptain	5	3	2	3	8	6	14	70	100	False	0	False	
+rampart	centaurCaptain	15	Centaur Captain	1		6	3	2	3	10	8	14	90	138	False	0	False	
+rampart	dwarf	16	Dwarf	2	battleDwarf	6	7	2	4	20	3	8	120	138	False	0	False	Magic resistance 20%
+rampart	battleDwarf	17	Battle Dwarf	2		7	7	2	4	20	5	8	150	209	False	0	False	Magic resistance 40%
+rampart	woodElf	18	Wood Elf	3	grandElf	9	5	3	5	15	6	7	200	234	True	24	False	Ranged attack
+rampart	grandElf	19	Grand Elf	3		9	5	3	5	15	7	7	225	331	True	24	False	Ranged attack; Double attack
+rampart	pegasus	20	Pegasus	4	silverPegasus	9	8	5	9	30	8	5	250	518	False	0	True	Magic damper
+rampart	silverPegasus	21	Silver Pegasus	4		9	10	5	9	30	12	5	275	532	False	0	True	Magic damper
+rampart	dendroidGuard	22	Dendroid Guard	5	dendroidSoldier	9	12	10	14	55	3	3	350	517	False	0	False	Binding
+rampart	dendroidSoldier	23	Dendroid Soldier	5		9	12	10	14	65	4	3	425	803	False	0	False	Binding
+rampart	unicorn	24	Unicorn	6	warUnicorn	15	14	18	22	90	7	2	850	1806	False	0	False	Blinding 20%; Aura of magic resistance 20%
+rampart	warUnicorn	25	War Unicorn	6		15	14	18	22	110	9	2	950	2030	False	0	False	Blinding 20%; Aura of magic resistance 20%
+rampart	greenDragon	26	Green Dragon	7	goldDragon	18	18	40	50	180	10	1	2400	4872	False	0	True	Breath attack; Immune to level 1–3 spells; Counts as dragon
+rampart	goldDragon	27	Gold Dragon	7		27	27	40	50	250	16	1	4000	8613	False	0	True	Breath attack; Immune to level 1–4 spells; Counts as dragon
+tower	gremlin	28	Gremlin	1	masterGremlin	3	3	1	2	4	4	16	30	44	False	0	False	
+tower	masterGremlin	29	Master Gremlin	1		4	4	1	2	4	5	16	40	66	True	8	False	Ranged attack
+tower	stoneGargoyle	30	Stone Gargoyle	2	obsidianGargoyle	6	6	2	3	16	6	9	130	165	False	0	True	Non-living
+tower	obsidianGargoyle	31	Obsidian Gargoyle	2		7	7	2	3	16	9	9	160	201	False	0	True	Non-living
+tower	ironGolem	32	Stone Golem	3	stoneGolem	7	10	4	5	30	3	6	150	250	False	0	False	Spell damage resistance 50%; Golem
+tower	stoneGolem	33	Iron Golem	3		9	10	4	5	35	5	6	200	412	False	0	False	Spell damage resistance 75%; Golem
+tower	mage	34	Mage	4	archMage	11	8	7	9	25	5	4	350	570	True	24	False	Ranged attack; No melee penalty; Hero's combat spells cost 2 less mana; No Obstacle penalty
+tower	archMage	35	Arch Mage	4		12	9	7	9	30	7	4	450	680	True	24	False	Ranged attack; No melee penalty; Hero's combat spells cost 2 less mana; No Obstacle penalty
+tower	genie	36	Genie	5	masterGenie	12	12	13	16	40	7	3	550	884	False	0	True	Hates efreeti
+tower	masterGenie	37	Master Genie	5		12	12	13	16	40	11	3	600	942	False	0	True	Hates efreeti; Spellcaster
+tower	naga	38	Naga	6	nagaQueen	16	13	20	20	110	5	2	1100	2016	False	0	False	No enemy retaliation
+tower	nagaQueen	39	Naga Queen	6		16	13	30	30	110	7	2	1600	2840	False	0	False	No enemy retaliation
+tower	giant	40	Giant	7	titan	19	16	40	60	150	7	1	2000	3718	False	0	False	Immunity to mind spells
+tower	titan	41	Titan	7		24	24	40	60	300	11	1	5000	7500	True	24	False	Ranged attack; Immunity to mind spells; No melee Penalty; Hates Black Dragons
+inferno	imp	42	Imp	1	familiar	2	3	1	2	4	5	15	50	50	False	0	False	
+inferno	familiar	43	Familiar	1		4	4	1	2	4	7	15	60	60	False	0	False	Magic channel
+inferno	gog	44	Gog	2	magog	6	4	2	4	13	4	8	125	159	True	12	False	Ranged attack
+inferno	magog	45	Magog	2		7	4	2	4	13	6	8	175	240	True	24	False	Ranged attack; Fireball Attack
+inferno	hellHound	46	Hell Hound	3	cerberus	10	6	2	7	25	7	5	200	357	False	0	False	
+inferno	cerberus	47	Cerberus	3		10	8	2	7	25	8	5	250	392	False	0	False	3-headed attack; No enemy retaliation
+inferno	demon	48	Demon	4	hornedDemon	10	10	7	9	35	5	4	250	445	False	0	False	
+inferno	hornedDemon	49	Horned Demon	4		10	10	7	9	40	6	4	270	480	False	0	False	
+inferno	pitFiend	50	Pit Fiend	5	pitLord	13	13	13	17	45	6	3	500	765	False	0	False	
+inferno	pitLord	51	Pit Lord	5		13	13	13	17	45	7	3	700	1224	False	0	False	Summon demons
+inferno	efreet	52	Efreeti	6	efreetSultan	16	12	16	24	90	9	2	900	1670	False	0	True	Immune to fire ( Magic Arrow included); Hates genies
+inferno	efreetSultan	53	Efreet Sultan	6		16	14	16	24	90	13	2	1100	1848	False	0	True	Immune to fire ( Magic Arrow included); Hates genies; Fire Shield
+inferno	devil	54	Devil	7	archDevil	19	21	30	40	160	11	1	2700	5101	False	0	False	-1 to enemy luck + no enemy retaliation + Hates angels
+inferno	archDevil	55	Arch Devil	7		26	28	30	40	200	17	1	4500	7115	False	0	False	-1 to enemy luck + no enemy retaliation + Hates angels
+necropolis	skeleton	56	Skeleton	1	skeletonWarrior	5	4	1	3	6	4	12	60	60	False	0	False	Undead
+necropolis	skeletonWarrior	57	Skeleton Warrior	1		6	6	1	3	6	5	12	70	85	False	0	False	Undead
+necropolis	walkingDead	58	Walking Dead	2	zombieLord	5	5	2	3	15	3	8	100	98	False	0	False	Undead
+necropolis	zombieLord	59	Zombie	2		5	5	2	3	20	4	8	125	128	False	0	False	Undead; Disease
+necropolis	wight	60	Wight	3	wraith	7	7	3	5	18	5	7	200	252	False	0	True	Undead; Regeneration
+necropolis	wraith	61	Wraith	3		7	7	3	5	18	7	7	230	315	False	0	True	Undead; Regeneration; Mana drain
+necropolis	vampire	62	Vampire	4	vampireLord	10	9	5	8	30	6	4	360	555	False	0	True	Undead; No enemy retaliation
+necropolis	vampireLord	63	Vampire Lord	4		10	10	5	8	40	9	4	500	783	False	0	True	Undead; No enemy retaliation; Life drain
+necropolis	lich	64	Lich	5	powerLich	13	10	11	13	30	6	3	550	848	True	12	False	Undead; Ranged attack; Death cloud
+necropolis	powerLich	65	Power Lich	5		13	10	11	15	40	7	3	600	1079	True	24	False	Undead; Ranged attack; Death cloud
+necropolis	blackKnight	66	Black Knight	6	dreadKnight	16	16	15	30	120	7	2	1200	2087	False	0	False	Undead; Curses enemies
+necropolis	dreadKnight	67	Dread Knight	6		18	18	15	30	120	9	2	1500	2382	False	0	False	Undead; Curses enemies; Death blow attack
+necropolis	boneDragon	68	Bone Dragon	7	ghostDragon	17	15	25	50	150	9	1	1800	3388	False	0	True	Undead; Decreases enemy morale by -1; Dragon
+necropolis	ghostDragon	69	Ghost Dragon	7		19	17	25	50	200	14	1	3000	4696	False	0	True	Undead; Decreases enemy morale by -1; Dragon; Aging 20%
+dungeon	troglodyte	70	Troglodyte	1	infernalTroglodyte	4	3	1	3	5	4	14	50	59	False	0	False	Immune to blinding .; Immune to petrification .
+dungeon	infernalTroglodyte	71	Infernal Troglodyte	1		5	4	1	3	6	5	14	65	84	False	0	False	Immune to blinding .; Immune to petrification .
+dungeon	harpy	72	Harpy	2	harpyHag	6	5	1	4	14	6	8	130	154	False	0	True	Strike and return
+dungeon	harpyHag	73	Harpy Hag	2		6	6	1	4	14	9	8	170	238	False	0	True	Strike and return; No enemy retaliation
+dungeon	beholder	74	Beholder	3	evilEye	9	7	3	5	22	5	7	250	336	True	12	False	Ranged attack; No melee penalty
+dungeon	evilEye	75	Evil Eye	3		10	8	3	5	22	7	7	280	367	True	24	False	Ranged attack; No melee penalty
+dungeon	medusa	76	Medusa	4	medusaQueen	9	9	6	8	25	5	4	300	517	True	4	False	Ranged attack; No melee penalty; Stone gaze 20%
+dungeon	medusaQueen	77	Medusa Queen	4		10	10	6	8	30	6	4	330	577	True	8	False	Ranged attack; No melee penalty; Stone gaze 20%
+dungeon	minotaur	78	Minotaur	5	minotaurKing	14	12	12	20	50	6	3	500	835	False	0	False	Permanent morale +1
+dungeon	minotaurKing	79	Minotaur King	5		15	15	12	20	50	8	3	575	1068	False	0	False	Permanent morale +1
+dungeon	manticore	80	Manticore	6	scorpicore	15	13	14	20	80	7	2	850	1547	False	0	True	
+dungeon	scorpicore	81	Scorpicore	6		16	14	14	20	80	11	2	1050	1589	False	0	True	Paralyzing Venom
+dungeon	redDragon	82	Red Dragon	7	blackDragon	19	19	40	50	180	11	1	2500	4702	False	0	True	Dragon; Breath attack; Immune to spells level 1–3
+dungeon	blackDragon	83	Black Dragon	7		25	25	40	50	300	15	1	4000	8721	False	0	True	Dragon; Breath attack; Immune to all spells; Hates Titans
+stronghold	goblin	84	Goblin	1	hobgoblin	4	2	1	2	5	5	15	40	60	False	0	False	
+stronghold	hobgoblin	85	Hobgoblin	1		5	3	1	2	5	7	15	50	78	False	0	False	
+stronghold	goblinWolfRider	86	Wolf Rider	2	hobgoblinWolfRider	7	5	2	4	10	6	9	100	130	False	0	False	
+stronghold	hobgoblinWolfRider	87	Wolf Raider	2		8	5	3	4	10	8	9	140	203	False	0	False	Double attack
+stronghold	orc	88	Orc	3	orcChieftain	8	4	2	5	15	4	7	150	192	True	12	False	Ranged attack
+stronghold	orcChieftain	89	Orc Chieftain	3		8	4	2	5	20	5	7	165	240	True	24	False	Ranged attack
+stronghold	ogre	90	Ogre	4	ogreMage	13	7	6	12	40	4	4	300	416	False	0	False	
+stronghold	ogreMage	91	Ogre Mage	4		13	7	6	12	60	5	4	400	672	False	0	False	Spellcaster ( Bloodlust )
+stronghold	roc	92	Roc	5	thunderbird	13	11	11	15	60	7	3	600	1027	False	0	True	
+stronghold	thunderbird	93	Thunderbird	5		13	11	11	15	60	11	3	700	1106	False	0	True	Lightning strike
+stronghold	cyclop	94	Cyclops	6	cyclopKing	15	12	16	20	70	6	2	750	1266	True	16	False	Ranged attack; Can attack siege walls
+stronghold	cyclopKing	95	Cyclops King	6		17	13	16	20	70	8	2	1100	1443	True	24	False	Ranged attack; Can attack siege walls
+stronghold	behemoth	96	Behemoth	7	ancientBehemoth	17	17	30	50	160	6	1	1500	3162	False	0	False	Attack reduces enemy's defense by 40% temporarily
+stronghold	ancientBehemoth	97	Ancient Behemoth	7		19	19	30	50	300	9	1	3000	6168	False	0	False	Attack reduces enemy's defense by 80% temporarily
+fortress	gnoll	98	Gnoll	1	gnollMarauder	3	5	2	3	6	4	12	50	56	False	0	False	
+fortress	gnollMarauder	99	Gnoll Marauder	1		4	6	2	3	6	5	12	70	90	False	0	False	
+fortress	lizardman	100	Lizardman	2	lizardWarrior	5	6	2	3	14	4	9	110	126	True	12	False	Ranged attack
+fortress	lizardWarrior	101	Lizard Warrior	2		6	8	2	5	15	5	9	140	156	True	24	False	Ranged attack
+fortress	serpentFly	104	Serpent Fly	3	fireDragonFly	7	9	2	5	20	9	8	220	268	False	0	True	Dispels benefical spells
+fortress	fireDragonFly	105	Dragon Fly	3		8	10	2	5	20	13	8	240	312	False	0	True	Dispels benefical spells; Inflicts weakness
+fortress	basilisk	106	Basilisk	4	greaterBasilisk	11	11	6	10	35	5	4	325	552	False	0	False	Petrifying attack 20%
+fortress	greaterBasilisk	107	Greater Basilisk	4		12	12	6	10	40	7	4	400	714	False	0	False	Petrifying attack 20%
+fortress	gorgon	102	Gorgon	5	mightyGorgon	10	14	12	16	70	5	3	525	890	False	0	False	
+fortress	mightyGorgon	103	Mighty Gorgon	5		11	16	12	16	70	6	3	600	1028	False	0	False	Death stare
+fortress	wyvern	108	Wyvern	6	wyvernMonarch	14	14	14	18	70	7	2	800	1350	False	0	True	
+fortress	wyvernMonarch	109	Wyvern Monarch	6		14	14	18	22	70	11	2	1100	1518	False	0	True	Poisonous
+fortress	hydra	110	Hydra	7	chaosHydra	16	18	25	45	175	5	1	2200	4120	False	0	False	Attack all adjacent enemies; No enemy retaliation
+fortress	chaosHydra	111	Chaos Hydra	7		18	20	25	45	250	7	1	3500	5931	False	0	False	Attack all adjacent enemies; No enemy retaliation
+conflux	pixie	118	Pixie	1	sprite	2	2	1	2	3	7	20	25	55	False	0	True	
+conflux	sprite	119	Sprite	1		2	2	1	3	3	9	20	30	95	False	0	True	No enemy retaliation
+conflux	airElemental	112	Air Elemental	2	stormElemental	9	9	2	8	25	7	6	250	356	False	0	False	Elemental; Immune to Meteor Shower; Vulnerable to Lightning Bolt , Chain Lightning and Armageddon
+conflux	stormElemental	127	Storm Elemental	2		9	9	2	8	25	8	6	275	486	True	24	False	Elemental; Immune to Meteor Shower; Vulnerable to Lightning Bolt , Chain Lightning and Armageddon; Spellcaster ( Protection from Air ); Ranged attack
+conflux	waterElemental	115	Water Elemental	3	iceElemental	8	10	3	7	30	5	6	300	315	False	0	False	Elemental; Immune to to Ice Bolt and Frost Ring; Vulnerable to Armageddon , Fireball , Inferno
+conflux	iceElemental	123	Ice Elemental	3		8	10	3	7	30	6	6	375	380	True	24	False	Ranged attack; Elemental; Immune to to Ice Bolt and Frost Ring; Vulnerable to Armageddon , Fireball , Inferno
+conflux	fireElemental	114	Fire Elemental	4	energyElemental	10	8	4	6	35	6	5	350	345	False	0	False	Elemental; Immune to fire ( Magic Arrow included); Vulnerable to Ice Bolt and Frost Ring
+conflux	energyElemental	129	Energy Elemental	4		12	8	4	6	35	8	5	400	470	False	0	False	Elemental; Immune to fire ( Magic Arrow included); Vulnerable to Ice Bolt and Frost Ring; Spellcaster ( Protection from Fire )
+conflux	earthElemental	113	Earth Elemental	5	magmaElemental	10	10	4	8	40	4	4	400	330	False	0	False	Elemental; Immune to; Armageddon; Lightning Bolt; Chain Lightning; Vulnerable to Meteor Shower
+conflux	magmaElemental	125	Magma Elemental	5		11	11	6	10	40	6	4	500	490	False	0	False	Elemental; Immune to; Armageddon; Lightning Bolt; Chain Lightning; Vulnerable to Meteor Shower; Spellcaster ( Protection from Earth )
+conflux	psychicElemental	120	Psychic Elemental	6	magicElemental	15	13	10	20	75	7	2	750	1669	False	0	False	Elemental; No enemy retaliation; Attacks all adjacent hexes
+conflux	magicElemental	121	Magic Elemental	6		15	13	15	25	80	9	2	800	2012	False	0	False	Elemental; No enemy retaliation; Attacks all adjacent hexes; Immune to all magic
+conflux	firebird	130	Firebird	7	phoenix	18	18	30	40	150	15	2	1500	4547	False	0	True	Immune to fire ( Magic Arrow included); Breath attack
+conflux	phoenix	131	Phoenix	7		21	18	30	40	200	21	2	2000	6721	False	0	True	Immune to fire ( Magic Arrow included); Breath attack; Rebirth
