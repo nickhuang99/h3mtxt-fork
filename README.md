@@ -1,6 +1,9 @@
 ![JSON demo](doc/json_demo.png)
 
 # h3mtxt
+
+> Built with [gopi](https://github.com/nickhuang99/gopi) — a single Go binary coding agent that keeps work as a ledger row: a worker runs each row in its own git clone and the lesson is remembered.
+
 Command-line utility for converting .h3m/.h3c files (maps and campaigns for Heroes of Might and Magic 3) to a human-readable format (JSON) or vice versa.
 
 This tool is primarily intended for HoMM3 mapmakers who want to add [undocumented features](#undocumented-features) to their maps.
